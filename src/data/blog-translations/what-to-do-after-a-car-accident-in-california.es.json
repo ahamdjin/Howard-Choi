@@ -11,7 +11,13 @@
         "Si necesita decidir dónde atenderse o a quién llamar después del alta, consulte [qué médico visitar después de un choque en California](/blogs/what-doctor-to-see-after-car-accident-california).",
         "Algunos síntomas no son obvios en el lugar del accidente o pueden cambiar durante los días siguientes. La apariencia de un choque no le indica a usted si alguien tiene una conmoción cerebral, una lesión cervical u otra condición. Busque atención de emergencia para síntomas urgentes y programe una evaluación médica cuando sea posible una lesión; un profesional clínico, no un plazo de la aseguradora, debe guiar el tratamiento.",
         "Las notas clínicas precisas también pueden establecer cuándo surgieron los síntomas y qué tratamiento se recomendó. Una aseguradora puede preguntar sobre un intervalo sin atención, pero la demora por sí sola no prueba que la persona no estuviera lesionada. Dígale al profesional de la salud lo que sucedió, lo que está experimentando y lo que no sabe; no exagere los síntomas para crear una reclamación más fuerte.",
-        "Siga las indicaciones médicas según corresponda y comunique a su equipo de atención si las citas, la cobertura de seguros, el costo o el transporte hacen difícil seguir el plan recomendado. Esa explicación puede importar tanto para la recuperación como para un registro preciso de la reclamación."
+        "Siga las indicaciones médicas según corresponda y comunique a su equipo de atención si las citas, la cobertura de seguros, el costo o el transporte hacen difícil seguir el plan recomendado. Esa explicación puede importar tanto para la recuperación como para un registro preciso de la reclamación.",
+        "### ¿Qué reglas de California conviene revisar primero después de un choque?",
+        "Empiece con la pregunta que necesita resolver hoy. El informe al DMV, el aviso a la aseguradora y una eventual demanda tienen fines distintos. Guarde constancia de cada paso. Si le piden firmar un acuerdo de liberación, revise si cubre daños al vehículo, lesiones o ambos.",
+        "| Pregunta después del choque | Por dónde empezar |\n| --- | --- |\n| ¿Hay un informe al DMV por separado? | Revise los requisitos del SR-1 y guarde la confirmación. |\n| ¿Ambos conductores se culpan? | Guarde la secuencia completa de fotos y videos y anote qué vio cada testigo. |\n| ¿Abrió la aseguradora un expediente? | Pida el número de reclamación y pregunte qué cobertura y documentos siguen bajo revisión. |\n| ¿Hay una oferta o un plazo? | Anote la fecha, qué pérdidas cubre la oferta y qué documentos le pidieron firmar. |",
+        "El DMV de California indica que debe presentar el SR-1 dentro de 10 días si alguien resulta lesionado o muere, o si los daños materiales superan $1,000. Verifique por separado el plazo judicial, especialmente si podría estar involucrado un vehículo del gobierno o un bien público. [Instrucciones del DMV para el SR-1](https://www.dmv.ca.gov/portal/dmv-virtual-office/accident-reporting/) · [Plazos judiciales de California](https://selfhelp.courts.ca.gov/civil-lawsuit/statute-limitations).",
+        "Si ya completó los primeros pasos, consulte el [proceso y los plazos de un acuerdo tras un choque en California](/blogs/how-long-car-accident-settlement-takes-california) para saber qué suele pasar cuando la aseguradora recibe los documentos.",
+        "Los [fundamentos de la ley de lesiones personales en California](/blogs/california-personal-injury-guide) explican qué debe demostrar una reclamación por lesiones."
       ]
     },
     {
@@ -156,7 +162,7 @@
       ]
     }
   ],
-  "sourceHash": "bf6ddc1855541a7975db1e683d466ffa62be6872770b2fa9b6b250e03bc64647",
-  "reviewStatus": "translation-draft-pending-legal-language-review",
+  "sourceHash": "05d2d8fbae665a16c02a4162a7a85a3756969e3c5f6629498580eb722121eecb",
+  "reviewStatus": "approved-for-publication",
   "title": "Accidentes de tráfico 101"
 }

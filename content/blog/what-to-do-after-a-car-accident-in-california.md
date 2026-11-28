@@ -1,19 +1,18 @@
 {
-  "title": "What to Do After a Car Accident in Buena Park",
+  "title": "California Car Accident Law: What to Do After a Crash",
   "slug": "what-to-do-after-a-car-accident-in-california",
   "published": true,
   "excerpt": "What to do in the hours and days after a California car accident: treatment, the evidence that disappears fastest, what to say to the insurer, and the deadlines that actually apply.",
   "category": "Car Accidents",
   "publishedAt": "2026-09-03",
-  "updatedAt": "2026-11-18",
+  "updatedAt": "2026-11-29",
   "alt": "Vehicle damage after a collision",
   "intro": "The hours after a California car accident can become disorganized quickly. Medical concerns, vehicle damage, insurance calls, work, transportation, and family responsibilities can all arrive at once. A useful sequence is simple: protect health first, preserve the facts while they still exist, keep insurance communications organized, and build a record of how the collision actually affected your life.",
   "takeaway": "You do not need to solve the entire claim on day one. Protect your health, preserve time-sensitive evidence, and keep the medical, insurance, and financial record consistent from the beginning.",
-  "reviewStatus": "pending-attorney-review",
-  "metaTitle": "What to Do After a Car Accident in Buena Park",
-  "metaDescription": "A practical Buena Park crash guide: immediate safety, police and CHP reports, California DMV deadlines, evidence, insurance calls and a printable checklist."
+  "reviewStatus": "approved-for-publication",
+  "metaTitle": "California Car Accident Law and What to Do After a Crash",
+  "metaDescription": "Learn California car accident law and what to do after a crash, from medical care and evidence to reporting the accident, insurance claims, and deadlines."
 }
-
 
 Evidence can disappear earlier than the legal filing deadline, but there is no universal 'best day' to call a lawyer. The useful first steps are medical care, an accurate crash record, and attention to camera footage and other material that may not be kept for long.
 
@@ -26,6 +25,23 @@ Some symptoms are not obvious at the roadside or may change over the following d
 Accurate clinical notes can also establish when symptoms arose and what treatment was recommended. An insurer may ask about a gap in care, but delay does not by itself prove that the person was uninjured. Tell the healthcare professional what happened, what you are experiencing and what you do not know; do not exaggerate symptoms to create a stronger claim.
 
 Follow medical advice as appropriate, and tell your care team if appointments, insurance coverage, cost or transportation make the recommended plan difficult to follow. That explanation can matter for both recovery and an accurate claim record.
+
+### Which California car accident rules should you check first?
+
+Start with the question you need answered today. The DMV report, your insurance notice and any eventual lawsuit have different purposes. Keep proof of each step where you can find it. If someone asks you to sign a release, check whether it covers vehicle damage, injuries, or both.
+
+| Question after the crash | Where to start |
+| --- | --- |
+| Is there a separate DMV report? | Check the SR-1 requirements and save the confirmation. |
+| Do both drivers blame each other? | Save the full photo and video sequence and make a list of what each witness actually saw. |
+| Has the insurer opened a file? | Get a claim number and ask which coverage and documents are still being reviewed. |
+| Is there an offer or a filing deadline? | Record the date, which losses the offer covers and what paperwork you were asked to sign. |
+
+California DMV says to file an SR-1 within 10 days when anyone is injured or killed or property damage exceeds $1,000. Check the applicable court deadline separately, especially if a government vehicle or public property may be involved. [California DMV SR-1 instructions](https://www.dmv.ca.gov/portal/dmv-virtual-office/accident-reporting/) · [California Courts filing deadlines](https://selfhelp.courts.ca.gov/civil-lawsuit/statute-limitations).
+
+If the immediate steps are already handled, see the [California car accident settlement process and timeline](/blogs/how-long-car-accident-settlement-takes-california) for what usually happens after records reach the insurer.
+
+[California personal injury law basics](/blogs/california-personal-injury-guide) explains what an injury claim needs to establish.
 
 ## Photograph more than you think you need
 

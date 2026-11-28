@@ -1,14 +1,14 @@
 {
   "slug": "california-personal-injury-guide",
-  "title": "Personal Injury 101",
-  "metaTitle": "California Personal Injury Lawsuits: How a Case Works",
-  "metaDescription": "Learn how a California personal injury case works, from insurance claims and evidence to filing a complaint, settlement, and trial.",
+  "title": "Personal Injury Law Basics in California",
+  "metaTitle": "Personal Injury Law Basics in California",
+  "metaDescription": "Learn the basics of California personal injury law, including what makes a case, how to prove fault and damages, and what happens when you file a lawsuit.",
   "excerpt": "See what changes when a California injury claim becomes a lawsuit, which records matter, and which deadlines to check.",
   "category": "Guides",
   "image": "/blog-images/imported-drafts/howard-choi-reviewing-documents.jpg",
   "alt": "Documents being reviewed at a desk",
   "publishedAt": "2026-11-10",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-29",
   "intro": "A California personal injury lawsuit is a civil case asking a court to hold someone responsible for an injury and award compensation for proven losses. An insurance claim may resolve the dispute before suit. Start by identifying who may be responsible, saving evidence of what happened and what it cost you, and checking the earliest deadline that could apply.",
   "takeaway": "An insurance claim asks an insurer to pay. A lawsuit starts when you file a complaint in court. Track both separately and confirm the filing deadline even if the insurer is still talking to you.",
   "published": true,
@@ -24,6 +24,19 @@ A claim can begin with a report to an insurer and a request for payment. A civil
 For example, a driver with a broken wrist may start by sending medical and wage records to the other driver’s insurer. An open claim number shows that the carrier has a file. It gives no answer about whether the carrier accepts fault, whether the policy will cover the loss, or when a court complaint is due. Keep insurance correspondence and the court deadline in separate entries. If a crash also totaled the car, use the [California total-loss guide](/blogs/what-happens-when-car-is-totaled-california) to track the valuation, rental, and loan payoff separately.
 
 Once a lawsuit is filed, the parties may exchange information through discovery, take depositions, or ask a judge to resolve procedural or legal issues. Some disputes settle through negotiations or mediation. Others go to trial. You can still discuss settlement after filing. [California Courts guide to preparing a case](https://selfhelp.courts.ca.gov/civil-lawsuit/prepare-case)
+
+### Four questions that organize a personal injury claim
+
+Write down who may be responsible, what connects the event to your injury, what losses you can document and which deadline deserves attention first. Those questions help organize an insurance claim or a lawsuit even when some records are missing.
+
+1. **Who might be responsible?** Identify who controlled the vehicle, property, or activity when the injury occurred. Keep the names and records that show those relationships.
+2. **What links the injury to the event?** Put the event, symptoms and treatment in date order. Keep the original medical notes and documents showing what changed at work or home.
+3. **Which losses can you show?** Match each amount to a bill, payroll record, receipt or comparable document. Label future estimates separately.
+4. **Which deadline applies?** Identify who you may sue and ask about special claim requirements early. The date an insurer opens a file does not answer the filing question.
+
+If your case arose from a crash, start with the [California car accident reporting and evidence guide](/blogs/what-to-do-after-a-car-accident-in-california). The [guide to the four elements of negligence](/blogs/elements-of-negligence-california) explains the evidence that supports each element. [California Courts personal injury overview](https://selfhelp.courts.ca.gov/civil-lawsuit/personal-injury).
+
+If the insurer already has the records, the [California car accident settlement timeline](/blogs/how-long-car-accident-settlement-takes-california) explains what can happen between a demand, an offer and payment.
 
 ## How to file a personal injury claim in California
 
