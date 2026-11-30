@@ -96,4 +96,4 @@ A safety rule can matter if it applies to the people and harm involved. The evid
 
 ### What should I bring to the first conversation?
 
-Bring the event date and location, the best records of what happened, your first treatment record or appointment information, and an example of a bill or work change. Include any insurer letter that names a disputed issue or a response date. A short, dated list helps the reviewer see which of the four elements needs more proof.
+Bring the event date and location, the best records of what happened, your first treatment record or appointment information, and an example of a bill or work change. Include any insurer letter that names a disputed issue or a response date. A short, dated list helps the reviewer see which of the four elements needs more proof. The [Buena Park personal injury lawyer page](/practice-areas/personal-injury) explains how to prepare for a case review.

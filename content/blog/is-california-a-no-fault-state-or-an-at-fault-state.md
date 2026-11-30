@@ -124,7 +124,7 @@ If responsibility is disputed or injuries are significant, legal advice can help
 
 California personal injury claims generally have a two-year filing deadline, while property-damage claims generally have a three-year deadline. These are starting points, not universal rules. Claims involving public entities can require an administrative claim much earlier, often within six months. Different rules may apply to minors, delayed discovery, and other circumstances. [California Courts](https://selfhelp.courts.ca.gov/civil-lawsuit/statute-limitations)
 
-Do not assume ongoing insurance negotiations extend a filing deadline. An attorney can review the relevant dates and distinguish a personal injury claim from any other available action. For case-specific questions, contact an injury attorney in Fullerton or use the contact page for.
+Do not assume ongoing insurance negotiations extend a filing deadline. An attorney can review the relevant dates and distinguish a personal injury claim from any other available action. If your crash happened in or near Buena Park, see what to bring when you speak with a [Buena Park car accident lawyer](/practice-areas/car-accidents).
 
 ## Frequently Asked Questions
 
