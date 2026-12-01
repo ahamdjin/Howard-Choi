@@ -63,6 +63,51 @@ const nextGuideBySlug: Record<string, string> = {
 };
 
 const contextualArticleLinks: Record<string, { heading: string; target: string; paragraph: string }> = {
+  "california-bicycle-accident-guide": {
+    heading: "Know the Rules: Key California Laws for Cyclists",
+    target: "california-e-bike-laws",
+    paragraph: "If you ride an electric bicycle, use the [California e-bike laws guide](/blogs/california-e-bike-laws) to check its class, helmet requirements, and which routes permit it.",
+  },
+  "california-bicycle-accident-evidence-and-insurance": {
+    heading: "The bicycle, helmet and clothing can become evidence",
+    target: "california-e-bike-laws",
+    paragraph: "For an electric bicycle, save the frame label and any riding-mode records. Our [California e-bike rules and crash guide](/blogs/california-e-bike-laws) explains how to identify the class and what to preserve.",
+  },
+  "california-electric-scooter-accident-evidence": {
+    heading: "Which California scooter rules might matter after a crash?",
+    target: "california-e-bike-laws",
+    paragraph: "If the device involved was a pedal-equipped electric bicycle, check the [California e-bike classes and riding rules](/blogs/california-e-bike-laws) for the rules that apply to that type of vehicle.",
+  },
+  "is-california-a-no-fault-state-or-an-at-fault-state": {
+    heading: "What Compensation May Be Available?",
+    target: "california-proposition-213-uninsured-car-accident",
+    paragraph: "If you believe the other driver caused the crash and your own coverage is in question, see [what California Proposition 213 may limit](/blogs/california-proposition-213-uninsured-car-accident) and which records to check.",
+  },
+  "third-party-car-insurance-claim-california": {
+    heading: "When insurance is missing or the limits are low",
+    target: "california-proposition-213-uninsured-car-accident",
+    paragraph: "If the coverage question concerns your own vehicle or driving, the [California Proposition 213 guide for uninsured drivers](/blogs/california-proposition-213-uninsured-car-accident) explains which losses may still be considered.",
+  },
+  "what-to-do-after-a-car-accident-in-california": {
+    heading: "Be careful on the first insurance call",
+    target: "rental-car-accident-california",
+    paragraph: "Were you driving a rented vehicle? Our [California rental car accident checklist](/blogs/rental-car-accident-california) covers the rental company's incident report, towing instructions, and the documents a card benefit provider may request.",
+  },
+  "rental-car-reimbursement-after-accident-california": {
+    heading: "Two ways a rental may be paid",
+    target: "rental-car-accident-california",
+    paragraph: "If the rental vehicle itself was damaged in a new collision, follow [what to do after a rental car accident in California](/blogs/rental-car-accident-california) for the separate claim and damage bill.",
+  },
+  "does-car-insurance-follow-the-car-or-driver-california": {
+    heading: "What changes if the car belongs to an employer or rental company?",
+    target: "rental-car-accident-california",
+    paragraph: "If you crashed a rental car, see [what to do after a California rental car accident](/blogs/rental-car-accident-california) for whom to notify and how to check the rental company's damage bill.",
+  },
+  "california-uninsured-driver-hit-and-run-injury-claims": {
+    heading: "A hit-and-run and an uninsured motorist are not identical",
+    target: "california-proposition-213-uninsured-car-accident",
+    paragraph: "If your own vehicle or driving coverage was in question, see [how Proposition 213 can affect a California crash claim](/blogs/california-proposition-213-uninsured-car-accident) for the insurance records to request and the losses you can still document.",
+  },
   "california-dog-bite-accidents-guide": {
     heading: "California’s Strict Liability Dog Bite Laws Explained",
     target: "exotic-animal-laws-by-state",

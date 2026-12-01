@@ -1,4 +1,5 @@
 import { DeskIllustration } from "@/components/editorial/DeskIllustration";
+import { PublishedGuideLinks } from "@/components/blog/PublishedGuideLinks";
 import { PageReadingNote } from "@/components/editorial/PageReadingNote";
 import readingNotes from "../../../content/learning/page-reading-notes/locations.json";
 import { claimProcessCopy } from "@/data/claimProcessCopy";
@@ -177,6 +178,7 @@ export default function AnaheimLandingPage() {
     <section id="records" className="al-section al-shell">
       <SectionTitle eyebrow="Reports, agencies and evidence">Find the right record.<br />Keep the right details.</SectionTitle>
       <div className="al-record-grid"><div><h3>Who investigated the collision?</h3><p>{guide.records}</p><div className="al-source-links">{guide.sources.map(source=><a href={source.href} key={source.href} target="_blank" rel="noreferrer">{source.label}<ArrowUpRight size={16}/></a>)}</div></div><div><h3>What should you preserve?</h3><p>{guide.evidence}</p><a className="al-text-link" href="/blogs/what-to-do-after-a-car-accident-in-california">Your accident checklist <ArrowRight size={17}/></a></div></div>
+      <PublishedGuideLinks page="/locations/anaheim" />
     </section>
 
     <section className="al-section al-warm">

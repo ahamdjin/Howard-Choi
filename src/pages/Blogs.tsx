@@ -1,6 +1,7 @@
 import { useSyncExternalStore } from "react";
 import { blogTopics, comparisons } from "@/data/blogTopics";
 import { PageReadingNote } from "@/components/editorial/PageReadingNote";
+import { Button, buttonVariants } from "@/components/ui/button";
 import readingNotes from "../../content/learning/page-reading-notes/site.json";
 import { LearningLinks } from "@/pages/learning/LearningPages";
 import SiteDepthSection from "@/components/SiteDepthSection";
@@ -107,22 +108,25 @@ const Blogs = () => {
                   ))}
                 </div>
               </fieldset>
-              <div className="mt-4 flex flex-wrap items-center gap-x-5 border-t border-foreground/15 pt-3 text-sm">
+              <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-foreground/15 pt-3 text-sm">
                 <label className="flex min-h-11 items-center gap-2"><input type="checkbox" checked={compare} onChange={() => selectFilter(topic, !compare)} /> Comparisons only</label>
+                <Button type="button" variant="keyline" onClick={() => selectFilter(undefined, false)}>Clear filters</Button>
                 <span role="status">{posts.length} {posts.length === 1 ? "article" : "articles"}</span>
-                {(topic || compare) && <button className="min-h-11 underline underline-offset-4" onClick={() => selectFilter(undefined, false)}>Clear filters</button>}
               </div>
-              {posts.length === 0 && <p>No comparison guides in this topic yet. Choose All topics to see the available comparisons.</p>}
+              {posts.length === 0 && <p className="mt-4 text-sm text-muted-foreground">No articles match these filters. Clear filters to see all articles.</p>}
             </div>
 
             <div className="divide-y divide-foreground/12">
               {posts.map((post, index) => (
                 <motion.article key={post.slug} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.16 }} transition={{ duration: 0.65, delay: Math.min(index * 0.05, 0.15) }} className="py-7 md:py-9 lg:py-10">
-                  <Link to={`/blogs/${post.slug}`} className="group grid gap-7 lg:grid-cols-[0.72fr_1.28fr] lg:items-stretch lg:gap-10 xl:gap-14">
+                  <Link to={`/blogs/${post.slug}`} aria-label={`Read more about ${post.title}`} className="group grid gap-7 lg:grid-cols-[0.72fr_1.28fr] lg:items-stretch lg:gap-10 xl:gap-14">
                     <div className="relative min-h-[280px] overflow-hidden bg-[#17130f] md:min-h-[340px]"><img {...responsiveImageProps(post.image)} src={post.image} alt={post.alt} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.018]" /><div className="absolute inset-0 bg-[#17130f]/10 transition-colors duration-500 group-hover:bg-transparent" /></div>
                     <div className="flex min-h-[280px] flex-col justify-between py-1 md:min-h-[340px] lg:py-2">
                       <div><div className="mb-5 flex items-center gap-4 text-[10px] text-muted-foreground"><span>{String(index + 1).padStart(2, "0")}</span><span>{post.category}</span><span>·</span><span>{post.readingTime}</span></div><h2 className="editorial-serif max-w-[760px] text-[clamp(1.8rem,2.65vw,2.85rem)] leading-[1.15] tracking-[-0.018em]">{post.title}</h2><p className="mt-4 max-w-[650px] text-[16px] leading-[1.7] text-foreground/75">{post.excerpt}</p></div>
-                      <div className="mt-8 flex items-center justify-between border-t border-foreground/12 pt-4 text-[11px]"><span className="text-muted-foreground">{post.date}</span><span className="inline-flex items-center gap-2 transition-transform duration-300 group-hover:translate-x-1">Read guide <ArrowRight className="h-3.5 w-3.5" /></span></div>
+                      <div className="mt-8 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border-t border-foreground/12 pt-4 text-[11px]">
+                        <span className="text-muted-foreground">{post.date}</span>
+                        <span className={buttonVariants({ variant: "editorial" })}>Read more <ArrowRight aria-hidden="true" /></span>
+                      </div>
                     </div>
                   </Link>
                 </motion.article>

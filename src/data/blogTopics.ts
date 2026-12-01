@@ -2,6 +2,8 @@ export const blogTopics = {
   insurance: {
     label: "Insurance & Coverage",
     slugs: new Set([
+      "california-proposition-213-uninsured-car-accident",
+      "rental-car-accident-california",
       "california-motorcycle-insurance",
       "california-uninsured-driver-hit-and-run-injury-claims",
       "car-insurance-claim-denied-california",
@@ -27,6 +29,7 @@ export const blogTopics = {
   accidents: {
     label: "Accidents & Evidence",
     slugs: new Set([
+      "rental-car-accident-california",
       "right-of-way-accident-claims-california",
       "california-rear-end-collision-fault-evidence",
       "california-jaywalking-pedestrian-accident-fault",
@@ -73,6 +76,7 @@ export const blogTopics = {
   traffic: {
     label: "Traffic Laws & Safety",
     slugs: new Set([
+      "california-e-bike-laws",
       "california-basic-speed-law-driving-too-fast-for-conditions",
       "caltrans-quickmap-work-zone-lane-closures",
       "california-motorcycle-license-permit-requirements",

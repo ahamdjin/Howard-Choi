@@ -1,4 +1,5 @@
 import { SectionArt, guidanceArt } from "@/components/editorial/CrashSectionVisual";
+import { PublishedGuideLinks } from "@/components/blog/PublishedGuideLinks";
 import { PageReadingNote } from "@/components/editorial/PageReadingNote";
 import readingNotes from "../../../content/learning/page-reading-notes/learning.json";
 import { pageVisualAfter } from "@/data/pageVisualPlans";
@@ -45,7 +46,10 @@ export function LearningHubPage({ hub }: { hub: keyof typeof learningHubs }) {
   const item = learningHubs[hub];
   return <EditorialFrame locale="en"><main className="detail-guide learning-hub">
     <ResourceIntro title={item.title} description={item.description} />
-    <section className="site-shell py-8 md:py-12"><div><ResourceCards topics={item.topics} /></div></section>
+    <section className="site-shell py-8 md:py-12">
+      <div><ResourceCards topics={item.topics} /></div>
+      {hub === "guides" && <PublishedGuideLinks page="/blogs/guides" />}
+    </section>
     <PageReadingNote notes={readingNotes} />
     <ConsultationCta locale="en" />
   </main></EditorialFrame>;
@@ -84,6 +88,7 @@ export function LearningResourcePage({ resource: r }: { resource: LearningResour
       <ReadingSectionBlock id="resource-next" locale="en" kicker="Put the information to work" title="Know what to do next." Icon={ClipboardList}>
         <ol className="list-decimal space-y-4 pl-5 text-base leading-7"><li>Keep the incident details, correspondence, medical records and the questions you want answered.</li><li><a href={service ? "/attorney" : relatedPracticePath(r)} className="underline underline-offset-4">{service ? "Meet Howard Choi" : "Explore the relevant practice area"}</a> {service ? "and review the lawyer’s credentials." : "for the evidence and claim issues."}</li><li><a href="/contact" className="underline underline-offset-4">Request a free consultation</a> to discuss what happened with the office. No attorney fee unless there is a recovery.</li></ol>
         <div className="mt-8 space-y-3 border-t border-foreground/15 pt-6"><h3 className="text-lg font-semibold">Check the underlying rules</h3>{sources.map(s => <a key={s.href} href={s.href} target="_blank" rel="noopener noreferrer" className="block py-2 text-sm underline underline-offset-4">{s.label}</a>)}{r.slug === "dog-bites" && <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3342." target="_blank" rel="noopener noreferrer" className="block text-sm underline underline-offset-4">California Civil Code § 3342 · Dog bites</a>}</div>
+        <PublishedGuideLinks page={r.path} />
         <ArticleAuthorBio locale="en" />
       </ReadingSectionBlock>
     </ReadingLayout>

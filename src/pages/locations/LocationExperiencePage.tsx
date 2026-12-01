@@ -1,5 +1,6 @@
 import { guidanceArt, SectionArt } from "@/components/editorial/CrashSectionVisual";
 import { PageReadingNote } from "@/components/editorial/PageReadingNote";
+import { PublishedGuideLinks } from "@/components/blog/PublishedGuideLinks";
 import readingNotes from "../../../content/learning/page-reading-notes/locations.json";
 import { locationExperienceCopy, formatLocationText } from "@/data/locationExperienceCopy";
 import { localizedContentHref } from "@/lib/localized-path";
@@ -138,6 +139,7 @@ export default function LocationExperiencePage({ city, locale = "en" }: { city: 
             {section.items && <GuideDetails items={section.items} />}
             {section.link && <a className="experience-link" href={href(section.link.href)}>{section.link.label}{locale !== "en" && section.link.href.startsWith("/about/") && <span className="experience-resource-language">({t("englishResource")})</span>}<ArrowRight size={16} aria-hidden="true" /></a>}
             {section.links?.length ? <ul className="experience-resources">{section.links.map(link => <li key={link.href}><a href={href(link.href)}>{link.label}<ArrowUpRight size={16} aria-hidden="true" /></a></li>)}</ul> : null}
+            {section.id === "records" && locale === "en" && <PublishedGuideLinks page={`/locations/${city.slug}`} />}
             {section.id === "records" && <ul className="experience-resources">{city.sources.map(source => <li key={source.href}><a href={source.href} target="_blank" rel="noreferrer">{source.label}<ArrowUpRight size={16} aria-hidden="true" /></a></li>)}</ul>}
           </section>;
         })}

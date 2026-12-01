@@ -1,4 +1,5 @@
 import { DeskIllustration } from "@/components/editorial/DeskIllustration";
+import { PublishedGuideLinks } from "@/components/blog/PublishedGuideLinks";
 import { PageReadingNote } from "@/components/editorial/PageReadingNote";
 import readingNotes from "../../../content/learning/page-reading-notes/practice.json";
 import { practiceSourceContents } from "@/data/learningResourceContent";
@@ -111,6 +112,7 @@ export default function PersonalInjuryPage() {
             <li><a href="/blogs/how-much-is-my-personal-injury-case-worth-california">What information affects a personal injury case evaluation?</a></li>
             <li><a href="/blogs/california-personal-injury-deadlines">Questions about California injury-claim deadlines</a></li>
           </ul>
+          <PublishedGuideLinks page="/practice-areas/personal-injury" />
           <h3 className="mt-10 text-xl font-medium">Check the original sources</h3>
           <ul className="mt-5 space-y-4 text-sm underline underline-offset-4">
             <li><a href="https://apps.calbar.ca.gov/attorney/Licensee/Detail/284364" target="_blank" rel="noreferrer">California State Bar · Howard Jong-yol Choi, No. 284364</a></li>
