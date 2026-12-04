@@ -71,10 +71,9 @@ const Locations = ({ locale = "en" }: { locale?: SiteLocale }) => {
                 {media && (
                   <img
                     width={640} height={480} loading="lazy" decoding="async"
-                  data-deck-index={index}
-                    data-deck-src={media.src}
-                    data-deck-srcset={responsiveImageProps(media.src, "(max-width: 640px) 86vw, (max-width: 1024px) 47vw, 24vw").srcSet}
-                    data-deck-sizes="(max-width: 640px) 86vw, (max-width: 1024px) 47vw, 24vw"
+                    src={media.src}
+                    srcSet={responsiveImageProps(media.src, "(max-width: 640px) 86vw, (max-width: 1024px) 47vw, 24vw").srcSet}
+                    sizes="(max-width: 640px) 86vw, (max-width: 1024px) 47vw, 24vw"
                     alt={media.alt}
                     className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.035]"
                   />

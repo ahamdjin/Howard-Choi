@@ -90,8 +90,7 @@ const HomeServiceAreas = ({ locale = "en" }: { locale?: SiteLocale }) => {
               >
                 <img
                   width={640} height={480} loading="lazy" decoding="async"
-                  data-deck-index={index}
-                  data-deck-src={photo.src}
+                  src={photo.src}
                   data-deck-fallback={fallbackPhotos[index % fallbackPhotos.length]}
                   onError={(event) => { const image = event.currentTarget; const fallback = image.dataset.deckFallback; if (fallback && !image.dataset.deckFailed) { image.dataset.deckFailed = "true"; image.alt = ""; image.removeAttribute("srcset"); image.src = fallback; } }}
                   alt={photo.alt}
@@ -108,7 +107,7 @@ const HomeServiceAreas = ({ locale = "en" }: { locale?: SiteLocale }) => {
                   </h3>
                   <p className="mt-2 text-[12px] text-white/85">{location.county}</p>
                   <div className="mt-5 border-t border-white/30 pt-4 text-[12px] leading-[1.6] text-white/85">
-                    {ko ? `${location.ots.year}년 보고된 사고 ${location.ots.total.toLocaleString()}건` : es ? `${location.ots.total.toLocaleString()} colisiones registradas en ${location.ots.year}` : `${location.ots.total.toLocaleString()} reported collisions · ${location.ots.year}`}
+                    {ko ? `${location.ots.year}년 교통사고 사망·부상자 ${location.ots.total.toLocaleString()}명` : es ? `${location.ots.total.toLocaleString()} personas fallecidas o lesionadas en siniestros de tránsito en ${location.ots.year}` : `${location.ots.total.toLocaleString()} people killed or injured in crashes · ${location.ots.year}`}
                     <span className="mt-1 block text-[11px] text-white/65">California OTS</span>
                   </div>
                   <span className="mt-4 inline-flex items-center gap-2 border-b border-white/50 pb-1 text-[12px] font-medium">

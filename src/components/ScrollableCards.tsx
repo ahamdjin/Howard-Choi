@@ -65,6 +65,7 @@ export default function ScrollableCards({
 }) {
   const cards = Children.toArray(children).filter(isValidElement) as ReactElement<SlideProps>[];
   const total = cards.length;
+  const [enhanced, setEnhanced] = useState(false);
   const [active, setActive] = useState(0);
   const [visible, setVisible] = useState(false);
   const [hovered, setHovered] = useState(false);
@@ -77,6 +78,7 @@ export default function ScrollableCards({
   const swipeRef = useRef(false);
 
   useEffect(() => {
+    setEnhanced(true);
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
     const width = window.matchMedia("(max-width: 767px)");
     const update = () => {
@@ -164,6 +166,7 @@ export default function ScrollableCards({
       aria-roledescription="carousel"
       aria-label={label}
       className="showcase-deck"
+      data-enhanced={enhanced}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
       onFocusCapture={() => setFocused(true)}
@@ -217,7 +220,7 @@ export default function ScrollableCards({
           // The card just passed (-1) and the fifth card ahead (+4) recede
           // behind the three-card deck. Unused cards fade into the back.
           const slot = ahead === total - 1 ? -1 : ahead <= 4 ? ahead : -2;
-          const accessible = mobile ? slot === 0 : slot >= 0 && slot <= 2;
+          const accessible = !enhanced || (mobile ? slot === 0 : slot >= 0 && slot <= 2);
           return cloneElement(card, {
             className: [card.props.className, "showcase-deck__card"].filter(Boolean).join(" "),
             "data-slot": slot,

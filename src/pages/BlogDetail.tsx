@@ -63,6 +63,21 @@ const nextGuideBySlug: Record<string, string> = {
 };
 
 const contextualArticleLinks: Record<string, { heading: string; target: string; paragraph: string }> = {
+  "cumulative-trauma-workers-comp-california": {
+    heading: "What to keep if your hours, employer or duties change",
+    target: "what-does-a-disability-attorney-do-california",
+    paragraph: "If a separate disability benefits notice arrives, check who issued it. This guide explains [what a disability attorney can do with a denial or appeal](/blogs/what-does-a-disability-attorney-do-california).",
+  },
+  "prove-lost-wages-after-car-accident-california": {
+    heading: "Keep income loss, paid leave, and benefits on separate lines",
+    target: "what-does-a-disability-attorney-do-california",
+    paragraph: "A denial of disability benefits raises a different question from how much pay you missed. See [who can help with a disability benefits appeal](/blogs/what-does-a-disability-attorney-do-california) before responding to the notice.",
+  },
+  "what-does-a-disability-attorney-do-california": {
+    heading: "Does a disability benefits claim replace a personal injury claim?",
+    target: "prove-lost-wages-after-car-accident-california",
+    paragraph: "If a crash interrupted your work, [match missed shifts to your pay records](/blogs/prove-lost-wages-after-car-accident-california) to document the income loss separately from benefit payments.",
+  },
   "california-bicycle-accident-guide": {
     heading: "Know the Rules: Key California Laws for Cyclists",
     target: "california-e-bike-laws",
@@ -98,6 +113,11 @@ const contextualArticleLinks: Record<string, { heading: string; target: string; 
     target: "rental-car-accident-california",
     paragraph: "If the rental vehicle itself was damaged in a new collision, follow [what to do after a rental car accident in California](/blogs/rental-car-accident-california) for the separate claim and damage bill.",
   },
+  "california-personal-injury-deadlines": {
+    heading: "The general rule",
+    target: "intentional-infliction-of-emotional-distress-california",
+    paragraph: "If the claim concerns severe distress caused by deliberate conduct, the [California guide to intentional infliction of emotional distress](/blogs/intentional-infliction-of-emotional-distress-california) explains what you would need to document and which dates to save.",
+  },
   "does-car-insurance-follow-the-car-or-driver-california": {
     heading: "What changes if the car belongs to an employer or rental company?",
     target: "rental-car-accident-california",
@@ -107,6 +127,16 @@ const contextualArticleLinks: Record<string, { heading: string; target: string; 
     heading: "A hit-and-run and an uninsured motorist are not identical",
     target: "california-proposition-213-uninsured-car-accident",
     paragraph: "If your own vehicle or driving coverage was in question, see [how Proposition 213 can affect a California crash claim](/blogs/california-proposition-213-uninsured-car-accident) for the insurance records to request and the losses you can still document.",
+  },
+  "elements-of-negligence-california": {
+    heading: "Damages are the losses you can describe and support",
+    target: "prove-lost-wages-after-car-accident-california",
+    paragraph: "If the crash interrupted your work, see [how to document lost wages after a California car accident](/blogs/prove-lost-wages-after-car-accident-california) with schedules, pay records, and medical work restrictions.",
+  },
+  "how-much-is-my-personal-injury-case-worth-california": {
+    heading: "What a loss-of-income record should look like",
+    target: "prove-lost-wages-after-car-accident-california",
+    paragraph: "For examples of documenting missed shifts, reduced hours, and canceled client work, see the [guide to proving lost wages after a car accident](/blogs/prove-lost-wages-after-car-accident-california).",
   },
   "california-dog-bite-accidents-guide": {
     heading: "California’s Strict Liability Dog Bite Laws Explained",
@@ -361,7 +391,7 @@ const BlogDetail = () => {
                   </nav>
                 </details>
                 )}
-                <motion.div initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.68 }}>
+                <motion.div initial={false} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.68 }}>
                   <div className="mb-5 flex items-center gap-3 text-[11px] text-foreground/42 lg:hidden"><span>{post.category}</span><span>·</span><span>{post.readingTime}</span></div>
                   <ArticleParagraph className="article-introduction text-foreground/90" text={post.intro} />
                 </motion.div>
@@ -400,14 +430,14 @@ const BlogDetail = () => {
                   </div>
                 )}
 
-                <motion.blockquote id="article-key-takeaway" initial={{ opacity: 0, y: 12 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.35 }} transition={{ duration: 0.62 }} className="my-10 border-l-4 border-[#987652] bg-[#f3efe8] px-5 py-7 text-[#302a25] sm:px-8 md:my-12 md:px-10 md:py-9">
+                <motion.blockquote id="article-key-takeaway" initial={false} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.35 }} transition={{ duration: 0.62 }} className="my-10 border-l-4 border-[#987652] bg-[#f3efe8] px-5 py-7 text-[#302a25] sm:px-8 md:my-12 md:px-10 md:py-9">
                   <div className="mb-3 text-xs font-semibold uppercase tracking-[0.12em] text-[#715538]">Key point</div>
                   <p className="article-key-point editorial-serif max-w-[680px]">“{post.takeaway}”</p>
                 </motion.blockquote>
 
                 <div className="border-t border-foreground/12">
                   {post.sections.map((section, index) => (
-                    <motion.section id={`article-section-${index + 1}`} key={section.heading} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.16 }} transition={{ duration: 0.62 }} className={claimGuidanceSections[section.heading] ? "article-guidance scroll-mt-28" : "scroll-mt-28 border-b border-foreground/10 py-10 last:border-b-0 md:py-12"}>
+                    <motion.section id={`article-section-${index + 1}`} key={section.heading} initial={false} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.16 }} transition={{ duration: 0.62 }} className={claimGuidanceSections[section.heading] ? "article-guidance scroll-mt-28" : "scroll-mt-28 border-b border-foreground/10 py-10 last:border-b-0 md:py-12"}>
 
                       {sectionArt[index] && <SectionArt visual={sectionArt[index]} />}
                       <h2 className="editorial-serif max-w-[700px] text-[clamp(2.05rem,3vw,3.15rem)] leading-[0.98] tracking-[-0.022em] text-foreground">{section.heading}</h2>

@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import Index from "@/pages/Index";
+import ApprovedHomepage from "@/components/home/ApprovedHomepage";
 import { absoluteUrl, buildSeo } from "@/lib/seo";
 
 export const Route = createFileRoute("/")({
@@ -31,5 +31,5 @@ export const Route = createFileRoute("/")({
       }],
     };
   },
-  component: Index,
+  component: ApprovedHomepage,
 });
