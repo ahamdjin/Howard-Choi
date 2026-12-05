@@ -209,3 +209,13 @@ We are available for a [free consultation](/contact) whenever you are ready.
 If an insurer asks about the rider’s helmet, save the helmet and any photographs showing its condition. The [California helmet law guide](/blogs/california-motorcycle-helmet-laws-after-crash) explains what to preserve and which questions concern the crash itself.
 
 For the underlying rules, see [California Courts: personal injury cases](https://selfhelp.courts.ca.gov/civil-lawsuit/personal-injury) and [government claim requirements](https://selfhelp.courts.ca.gov/civil-lawsuit/government-claim).
+
+## Questions after a California motorcycle crash
+
+### The driver says my motorcycle was invisible during a left turn. How can I document the sight line?
+
+Identify the direction each vehicle was traveling and any vehicle or object between you. A witness facing the rider may have seen a different part of the approach than someone behind the turning car. Keep original footage from before the turn. [California DMV guidance on sharing the road](https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/).
+
+### The insurer asked for my helmet. What should I record before handing it over?
+
+Photograph the shell, interior, retention strap and manufacturer labels, and note where the helmet struck the ground if you know. Ask who is collecting it and obtain a dated receipt. Keep these records with the evidence about the collision itself. [California motorcycle helmet guide](/blogs/california-motorcycle-helmet-laws-after-crash).

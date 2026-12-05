@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { brand } from "@/data/injurySite";
+import { cn } from "@/lib/utils";
 import { ArrowLeft, ArrowRight, ArrowUpRight, Check, Clock, LoaderCircle, Mail, MapPin, Phone, UserRound } from "lucide-react";
 
 type GHLCalendarProps = {
@@ -18,6 +19,7 @@ const BUSINESS_CLOSE_MINUTES = 17 * 60;
 // Canonical NAP lives in injurySite.ts; this card previously dropped "Suite 216".
 const OFFICE_ADDRESS = brand.address;
 const MAPS_URL = "https://share.google/LBJ1C8zWrZFjJBkVe";
+const calendarButtonFeedback = "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2b241e] motion-safe:transition-colors motion-safe:duration-150";
 
 const pad = (value: number) => String(value).padStart(2, "0");
 const dateKey = (date: Date) => `${date.getUTCFullYear()}-${pad(date.getUTCMonth() + 1)}-${pad(date.getUTCDate())}`;
@@ -121,7 +123,7 @@ const GHLCalendar = ({ locale = "en" }: GHLCalendarProps) => {
     timeZone: "UTC",
   }).format(month);
 
-  const dayFormatter = new Intl.DateTimeFormat(isKorean ? "ko-KR" : "en-US", {
+  const dayFormatter = new Intl.DateTimeFormat(isKorean ? "ko-KR" : isSpanish ? "es-US" : "en-US", {
     month: "short",
     day: "numeric",
     weekday: "long",
@@ -144,6 +146,8 @@ const GHLCalendar = ({ locale = "en" }: GHLCalendarProps) => {
 
   const weekdays = isKorean ? ["일", "월", "화", "수", "목", "금", "토"] : isSpanish ? ["Dom", "Lun", "Mar", "Mié", "Jue", "Vie", "Sáb"] : ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
   const attorneyHref = isKorean ? "/ko/attorney" : isSpanish ? "/es/attorney" : "/attorney";
+  const phoneLabel = isKorean ? "전화번호 (필수)" : isSpanish ? "Teléfono (obligatorio)" : "Phone number (required)";
+  const unavailableLabel = isKorean ? "예약 불가" : isSpanish ? "No disponible" : "Unavailable";
 
   useEffect(() => {
     let active = true;
@@ -267,6 +271,11 @@ const GHLCalendar = ({ locale = "en" }: GHLCalendarProps) => {
   const handleBook = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     if (!selectedSlot || !consent || booking) return;
+    const phone = details.phone.trim();
+    if (!phone) {
+      setError(isKorean ? "전화번호를 입력해 주세요." : isSpanish ? "Ingrese su número de teléfono." : "Enter your phone number.");
+      return;
+    }
     setBooking(true);
     setError("");
 
@@ -280,7 +289,7 @@ const GHLCalendar = ({ locale = "en" }: GHLCalendarProps) => {
           firstName: details.firstName.trim(),
           lastName: details.lastName.trim(),
           email: details.email.trim(),
-          phone: details.phone.trim(),
+          phone,
           notes: details.notes.trim(),
           selectedSlot,
           selectedTimezone: PACIFIC_TIMEZONE,
@@ -323,7 +332,7 @@ const GHLCalendar = ({ locale = "en" }: GHLCalendarProps) => {
                 type="button"
                 onClick={() => canGoBack && setMonth((value) => shiftMonth(value, -1))}
                 disabled={!canGoBack || loading}
-                className="flex h-9 w-9 items-center justify-center border border-[#1e1c1a]/10 disabled:opacity-25"
+                className={cn(calendarButtonFeedback, "flex size-9 items-center justify-center border border-[#1e1c1a]/10 enabled:cursor-pointer enabled:hover:bg-[#e9e2d7] disabled:opacity-25")}
                 aria-label={isKorean ? "이전 달" : isSpanish ? "Mes anterior" : "Previous month"}
               >
                 <ArrowLeft className="h-3.5 w-3.5" />
@@ -332,7 +341,7 @@ const GHLCalendar = ({ locale = "en" }: GHLCalendarProps) => {
                 type="button"
                 onClick={() => setMonth((value) => shiftMonth(value, 1))}
                 disabled={loading}
-                className="flex h-9 w-9 items-center justify-center border border-[#1e1c1a]/10"
+                className={cn(calendarButtonFeedback, "flex size-9 items-center justify-center border border-[#1e1c1a]/10 enabled:cursor-pointer enabled:hover:bg-[#e9e2d7] disabled:opacity-25")}
                 aria-label={isKorean ? "다음 달" : isSpanish ? "Mes siguiente" : "Next month"}
               >
                 <ArrowRight className="h-3.5 w-3.5" />
@@ -350,27 +359,30 @@ const GHLCalendar = ({ locale = "en" }: GHLCalendarProps) => {
               const key = dateKey(day);
               const inMonth = sameMonth(day, month);
               const daySlots = getSlotsForDate(availability, key);
-              const available = inMonth && key >= todayKey && daySlots.length > 0;
-              const selected = key === selectedDate;
+              const available = !loading && !loadError && inMonth && key >= todayKey && daySlots.length > 0;
+              const selected = available && key === selectedDate;
+              const label = dayFormatter.format(day);
               return (
                 <button
                   type="button"
                   key={key}
-                  disabled={!available || loading}
+                  disabled={!available}
+                  aria-label={inMonth && !available && !loading && !loadError ? `${label}, ${unavailableLabel}` : label}
+                  aria-pressed={available ? selected : undefined}
                   onClick={() => {
                     setSelectedDate(key);
                     setSelectedSlot("");
                     setError("");
                   }}
-                  className={`mx-auto flex h-10 w-10 items-center justify-center rounded-full text-[12px] transition-colors ${
-                    selected
-                      ? "bg-[#2b241e] text-[#f3eee5]"
-                      : available
-                        ? "text-[#1e1c1a] hover:bg-[#2b241e]/8"
-                        : inMonth
-                          ? "text-[#1e1c1a]/22"
-                          : "text-[#1e1c1a]/10"
-                  }`}
+                  className={cn(
+                    calendarButtonFeedback,
+                    "mx-auto flex aspect-square w-full max-w-10 items-center justify-center rounded-full text-[12px] tabular-nums",
+                    selected && "cursor-pointer bg-[#2b241e] text-[#f3eee5] hover:bg-[#44372c]",
+                    available && !selected && "cursor-pointer bg-[#f1eee8] font-medium text-[#1e1c1a] hover:bg-[#e4dbcd]",
+                    !available && inMonth && "cursor-not-allowed text-[#1e1c1a]/40",
+                    !available && inMonth && !loading && !loadError && "line-through",
+                    !inMonth && "cursor-default text-[#1e1c1a]/20",
+                  )}
                 >
                   {day.getUTCDate()}
                 </button>
@@ -426,11 +438,12 @@ const GHLCalendar = ({ locale = "en" }: GHLCalendarProps) => {
                       setSelectedSlot(slot);
                       setError("");
                     }}
-                    className={`flex items-center justify-center gap-2 border px-3 py-3 text-[11px] transition-colors ${
+                    aria-pressed={selectedSlot === slot}
+                    className={cn(calendarButtonFeedback, "flex cursor-pointer items-center justify-center gap-2 border px-3 py-3 text-[11px] tabular-nums",
                       selectedSlot === slot
-                        ? "border-[#2b241e] bg-[#2b241e] text-[#f3eee5]"
-                        : "border-[#1e1c1a]/10 bg-[#f9f8f6] hover:border-[#1e1c1a]/28"
-                    }`}
+                        ? "border-[#2b241e] bg-[#2b241e] text-[#f3eee5] hover:bg-[#44372c]"
+                        : "border-[#1e1c1a]/10 bg-[#f9f8f6] hover:border-[#1e1c1a]/35 hover:bg-[#e9e2d7]",
+                    )}
                   >
                     <Clock className="h-3 w-3" />
                     {timeFormatter.format(new Date(slot))}
@@ -476,12 +489,14 @@ const GHLCalendar = ({ locale = "en" }: GHLCalendarProps) => {
                         className="h-11 w-full border border-[#1e1c1a]/10 bg-[#f9f8f6] px-3.5 text-[12px] outline-none transition-colors placeholder:text-[#1e1c1a]/30 focus:border-[#1e1c1a]/35"
                       />
                       <input
+                        required
                         type="tel"
                         name="phone"
                         autoComplete="tel"
                         value={details.phone}
                         onChange={(event) => setDetails((value) => ({ ...value, phone: event.target.value }))}
-                        placeholder={isKorean ? "전화번호" : isSpanish ? "Teléfono" : "Phone"}
+                        aria-label={phoneLabel}
+                        placeholder={phoneLabel}
                         className="h-11 w-full border border-[#1e1c1a]/10 bg-[#f9f8f6] px-3.5 text-[12px] outline-none transition-colors placeholder:text-[#1e1c1a]/30 focus:border-[#1e1c1a]/35"
                       />
                     </div>

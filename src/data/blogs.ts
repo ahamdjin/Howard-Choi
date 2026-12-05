@@ -1,3 +1,6 @@
+import { splitJsonFrontmatter } from "../lib/blog-frontmatter";
+import searchMetadata from "./blogSearchMetadata.json";
+
 import care from "@/assets/law-firm/medical-care.jpg";
 import crossing from "@/assets/law-firm/pedestrian-crossing.jpg";
 import truck from "@/assets/law-firm/truck-highway.jpg";
@@ -9,6 +12,8 @@ import heroCityBoardroom from "@/assets/law-firm/hero-city-boardroom.webp";
 import heroLawOffice from "@/assets/law-firm/hero-law-office.webp";
 import heroJusticeLibrary from "@/assets/law-firm/hero-justice-library.webp";
 import heroCourthouse from "@/assets/law-firm/hero-courthouse.webp";
+
+const englishSearchMetadata: Partial<Record<string, { title: string; description: string }>> = searchMetadata;
 
 export type BlogSection = { heading: string; paragraphs: string[] };
 export type BlogPost = {
@@ -79,55 +84,10 @@ const legacyImages: Record<string, string> = {
 
 // Vite expands this at build time. Pages CMS never ships to the public website.
 const markdownModules = import.meta.glob("../../content/blog/*.md", {
-  query: "?raw",
+  query: "?published-blog",
   import: "default",
   eager: true,
-}) as Record<string, string>;
-
-const splitJsonFrontmatter = (raw: string): { data: BlogFrontmatter; body: string } => {
-  const source = raw.trimStart();
-  if (!source.startsWith("{")) {
-    throw new Error("Blog content must start with JSON frontmatter.");
-  }
-
-  let depth = 0;
-  let inString = false;
-  let escaped = false;
-  let end = -1;
-
-  for (let index = 0; index < source.length; index += 1) {
-    const character = source[index];
-
-    if (inString) {
-      if (escaped) escaped = false;
-      else if (character === "\\") escaped = true;
-      else if (character === '"') inString = false;
-      continue;
-    }
-
-    if (character === '"') {
-      inString = true;
-      continue;
-    }
-
-    if (character === "{") depth += 1;
-    if (character === "}") {
-      depth -= 1;
-      if (depth === 0) {
-        end = index;
-        break;
-      }
-    }
-  }
-
-  if (end === -1) {
-    throw new Error("Blog JSON frontmatter is not closed.");
-  }
-
-  const data = JSON.parse(source.slice(0, end + 1)) as BlogFrontmatter;
-  const body = source.slice(end + 1).trim();
-  return { data, body };
-};
+}) as Record<string, string | null>;
 
 const parseSections = (body: string): { leadParagraphs: string[]; sections: BlogSection[] } => {
   const leadParagraphs: string[] = [];
@@ -180,7 +140,7 @@ const estimateReadingTime = (intro: string, body: string) => {
 };
 
 const parseBlog = (raw: string): BlogPost | null => {
-  const { data, body } = splitJsonFrontmatter(raw);
+  const { data, body } = splitJsonFrontmatter<BlogFrontmatter>(raw);
   if (data.published === false) return null;
 
   const { leadParagraphs, sections } = parseSections(body);
@@ -192,9 +152,9 @@ const parseBlog = (raw: string): BlogPost | null => {
 
   return {
     slug: data.slug,
-    title: data.title,
-    metaTitle: data.metaTitle?.trim() || undefined,
-    metaDescription: data.metaDescription?.trim() || undefined,
+    title: englishSearchMetadata[data.slug]?.title || data.title,
+    metaTitle: englishSearchMetadata[data.slug]?.title || data.metaTitle?.trim() || undefined,
+    metaDescription: englishSearchMetadata[data.slug]?.description || data.metaDescription?.trim() || undefined,
     reviewStatus: data.reviewStatus,
     reviewedBy: data.reviewedBy,
     excerpt: data.excerpt,
@@ -213,6 +173,7 @@ const parseBlog = (raw: string): BlogPost | null => {
 };
 
 export const blogPosts: BlogPost[] = Object.values(markdownModules)
+  .filter((raw): raw is string => raw !== null)
   .map(parseBlog)
   .filter((post): post is BlogPost => Boolean(post))
   .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));

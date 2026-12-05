@@ -198,3 +198,13 @@ At Buena Park Injury Lawyer, we understand how overwhelming this process can be�
 For a first review, organize the dog owner’s identifying information, any animal-control incident number, and your treatment records. Use the [dog bite practice page](/practice-areas/dog-bites) to see which facts the firm asks about when the owner or account of the incident is disputed.
 
 For the underlying rules, see [California Courts: personal injury cases](https://selfhelp.courts.ca.gov/civil-lawsuit/personal-injury) and [government claim requirements](https://selfhelp.courts.ca.gov/civil-lawsuit/government-claim).
+
+## Questions after a dog bite in California
+
+### The owner says this was the dog’s first bite. Do I have to find an earlier victim?
+
+California’s dog-bite statute generally applies to the owner even without a previous bite when the person bitten was in public or lawfully on private property. Identify the owner, the place and why you were there. There are exceptions, including certain police dog cases. [California Civil Code section 3342](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=3342.&lawCode=CIV).
+
+### I was delivering a package when the dog bit me. How can I document why I was at the door?
+
+Keep the delivery assignment, timestamp and any entry instructions from the resident. They can help establish where you were invited or authorized to go. Record whether the bite happened on the path to the door or somewhere else on the property.

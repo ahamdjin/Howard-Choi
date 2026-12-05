@@ -116,7 +116,7 @@
         "¿Abrir un reclamo con State Farm u otra aseguradora cuenta como presentar una demanda? No. Contactar a una aseguradora puede ser necesario bajo una póliza, pero no es lo mismo que iniciar una acción civil ante el tribunal.",
         "¿El silencio de una agencia gubernamental significa que el reclamo está aprobado? No. Los Tribunales de California describen reglas separadas para la respuesta de la agencia y el período para demandar después de diferentes tipos de respuesta. La consecuencia exacta depende del proceso de la agencia y los hechos; el silencio no debe tratarse como una promesa de pago o renuncia.",
         "¿Qué pasa si el choque ocurrió fuera de Buena Park? La ley que rige el evento y los demandados relevantes importan más que qué ciudad alberga a su abogado. Si el incidente ocurrió fuera de California, pueden aplicar reglas de otro estado; no trasplanten estos ejemplos de California.",
-        "¿Qué orientación oficial debo leer? Las páginas de los Tribunales de California sobre prescripciones y reclamos gubernamentales son los puntos de partida principales; las últimas remiten a los artículos 905 y 911.2 del Código Gubernamental de California. Usen esos materiales para hacer las preguntas correctas, luego obtengan una determinación específica del plazo."
+        "La ciudad rechazó mi reclamación por escrito. ¿Qué fecha debe revisar mi abogado? Guarde la carta, el sobre y cualquier constancia de entrega. La fecha de envío o entrega puede iniciar un plazo distinto para presentar la demanda. Pida que revisen pronto el aviso y la forma de notificación. [Guía de los tribunales de California](https://selfhelp.courts.ca.gov/small-claims/ask-for-money/government-agency)."
       ]
     },
     {
@@ -127,6 +127,6 @@
       ]
     }
   ],
-  "sourceHash": "1f3b426ca45e7d7758c65fe34336aa63c7f062230cacfb8495e627a922d2d340",
-  "reviewStatus": "translation-draft-pending-legal-language-review"
+  "sourceHash": "a6b1bed1d8450f258661ecd7f2e2130a51ce358259634ee1e6dad4c6a0113208",
+  "reviewStatus": "approved-for-publication"
 }

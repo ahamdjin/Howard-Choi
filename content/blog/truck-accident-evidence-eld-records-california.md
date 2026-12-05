@@ -9,7 +9,7 @@
   "alt": "Law office used for commercial truck accident evidence review",
   "intro": "A commercial-truck crash can create evidence that does not exist in an ordinary two-car collision. Electronic logging devices, driver qualification files, maintenance records, dispatch information, onboard cameras, inspection materials, and company communications may help explain what happened before impact. Some of that evidence is retained for limited periods, which makes early preservation an important part of a serious truck-accident investigation.",
   "takeaway": "Truck cases can depend on records held by the carrier, not just evidence at the scene. Identifying those records early can prevent an important part of the crash history from disappearing.",
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "metaTitle": "California Truck Accident Evidence: ELDs & Company Records",
   "metaDescription": "Learn which records matter after a California truck crash, including ELDs, driver hours, maintenance records, onboard video and company documents."
 }
@@ -127,7 +127,7 @@ Can you demand the ELD record directly from the driver at the scene? You may ask
 
 Does the truck's insurance policy establish the value of an injury? No. Coverage, legal responsibility, medical causation and supported damages are separate questions. Multiple policy layers may be relevant but should be confirmed, not guessed.
 
-What original sources support this discussion? FMCSA's ELD technical FAQs, its six-month ELD retention guidance, the summary of hours-of-service rules, and the federal motor-carrier maintenance records guidance. Those source links accompany this guide for independent review.
+Can the electronic log show exactly where a truck was at impact? Required location entries are recorded at intervals and certain events. If the crash fell between entries, compare the log with timestamped video and the crash diagram before placing the truck in a particular lane. [FMCSA’s list of recorded ELD data](https://www.fmcsa.dot.gov/hours-service/elds/eld-functions-faqs).
 
 
 ## Match the requested record to the disputed question

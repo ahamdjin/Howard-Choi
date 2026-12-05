@@ -2,7 +2,7 @@
   "title": "What Doctor Should I See After a Car Accident in California?",
   "slug": "what-doctor-to-see-after-car-accident-california",
   "published": true,
-  "reviewStatus": "pending-attorney-review",
+  "reviewStatus": "approved-for-publication",
   "author": "Howard Choi",
   "metaTitle": "What Doctor Should I See After a Car Accident in California?",
   "metaDescription": "Understand when to seek emergency care after a crash, how to arrange follow-up and which records to keep for a California injury claim.",
@@ -84,6 +84,6 @@ For an emergency, use emergency services. For a non-emergency follow-up, ask the
 
 A bill shows that a service was charged. A radiology report records an interpretation; the images are a separate part of the medical record. Ask your clinician what the next provider needs and how the records can be transferred. Keep the contact details for the facility that performed the study, especially if it was separate from your regular office.
 
-### What should I keep for an injury consultation?
+### What should I tell my follow-up doctor if dizziness started the day after the crash?
 
-Bring the medical timeline, provider names, outstanding bills, written restrictions and insurance correspondence you already have. You can identify missing items without delaying medical care to collect them. If someone disputes what happened in the collision, keep the scene evidence separately. The [Buena Park car accident practice page](/practice-areas/car-accidents) covers the incident records that complement the medical file.
+Give the time you first noticed it, what you were doing and whether it is worsening. Bring the discharge instructions and any restrictions from the first visit. A worsening headache, repeated vomiting or new weakness after a head injury calls for emergency care. [CDC concussion symptoms and danger signs](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html).

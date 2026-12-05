@@ -2,7 +2,7 @@
   "title": "Fullerton Uber & Lyft Accident Attorney",
   "slug": "fullerton-uber-lyft-accident-lawyer",
   "published": true,
-  "reviewStatus": "pending-attorney-review",
+  "reviewStatus": "approved-for-publication",
   "author": "Howard Choi",
   "excerpt": "Injured in a Fullerton Uber or Lyft crash? Learn how insurance phases, California’s 2026 coverage changes, evidence, damages, and filing deadlines affect your claim.",
   "metaTitle": "Fullerton Uber & Lyft Accident Lawyer",
@@ -178,14 +178,14 @@ That is a separate insurance period from an accepted trip. The driver’s person
 
 UM/UIM coverage may be relevant, but coverage eligibility and limits require review. Our [uninsured-driver and hit-and-run claims guide](/blogs/california-uninsured-driver-hit-and-run-injury-claims) explains the separate coverage and evidence questions. California’s 2026 changes mean older descriptions may be inaccurate. Obtain the policy covering the trip and check any other potentially applicable insurance.
 
-### Can I recover damages if I was partly at fault?
+### Can two drivers share fault if my Fullerton rideshare was hit during a turn?
 
-Possibly. California comparative fault can reduce damages according to the injured person’s share of responsibility. It does not establish liability or guarantee payment. Evidence about how the collision occurred remains essential.
+Yes. Preserve the trip receipt to identify the ride and any footage or witness account showing the turn and the other car’s approach. The receipt can help establish that you were a passenger. It does not establish which driver caused the collision. [California jury instruction on comparative fault](https://www.justia.com/trials-litigation/docs/caci/400/405/).
 
-### Should I accept the insurer’s first settlement offer?
+### Does accepting payment from one driver release the other driver or the rideshare company?
 
-Evaluate it against documented losses, unresolved medical needs, disputed liability, and available coverage. A settlement commonly requires a release of claims. Understand what rights you are giving up before signing, particularly if your prognosis is uncertain.
+Read the names and claims in the proposed release before signing. Check for language covering other drivers, insurers or unknown parties, and whether the payment resolves injury or property damage. Ask for clarification in writing if the release is broader than the adjuster’s description.
 
-### How soon should I speak with a lawyer?
+### What if my Fullerton trip receipt ends a minute before the collision?
 
-Promptly, especially if injuries are significant, coverage is disputed, or a government entity may be involved. Early advice can help preserve evidence and identify deadlines. Do not assume that ongoing insurance discussions extend the time to file a lawsuit.
+Save the receipt, your crash report and any message showing when you actually got out. Record whether you were still in the car at impact. The CPUC distinguishes waiting for a match, driving to pickup and carrying a passenger through exit. A receipt timestamp is one piece of that timeline. [CPUC’s rideshare insurance guide](https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/transportation-network-companies/tnc-insurance-requirements).

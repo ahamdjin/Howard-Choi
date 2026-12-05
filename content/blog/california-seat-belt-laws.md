@@ -2,7 +2,7 @@
   "title": "California Seat Belt Laws",
   "slug": "california-seat-belt-laws",
   "published": true,
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "author": "Howard Choi",
   "excerpt": "Learn who must wear a seat belt in California, how fines and child restraints differ, and how belt use may matter in a crash claim.",
   "metaTitle": "California Seat Belt Laws",
@@ -57,6 +57,8 @@ If an insurer raises belt use, ask which injury it believes the belt affected an
 A passenger can buckle up in a few seconds, but it takes a separate check to see whether the belt sits correctly. Ask the person to sit back, let the belt retract, and look at both straps. The lap belt should rest low across the hips and upper thighs. The shoulder strap should run across the chest and shoulder. Keep it in front of the body and away from the neck. A twisted strap or a shoulder strap tucked under an arm is a reason to stop and adjust the fit before driving.
 
 For a child, try the fit in each vehicle the family uses. A child who can sit upright in a smaller car may slide forward in a deeper seat to bend their knees. That change can move the lap belt up toward the stomach. The restraint needs to work throughout the trip, including when the child gets tired and shifts around. Check the car seat or booster instructions, along with the vehicle manual, before moving to a different seating position.
+
+If your child sits comfortably at first but slides forward on the ride home, repeat the fit check in that same seat. Bring the booster, the vehicle manual and the child restraint manual to a fitting appointment. Ask a child passenger safety technician to watch how the belt sits when your child buckles up without help.
 
 ## What the five-step fit check looks like in practice
 

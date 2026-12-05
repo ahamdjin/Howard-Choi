@@ -136,9 +136,9 @@ Choose Buena Park Injury Lawyer—because you deserve a team that knows how to w
 
 ## Rideshare Accident FAQs
 
-### Can I sue Uber or Lyft directly?
+### Does the platform’s insurance mean the platform itself caused my rideshare crash?
 
-In most cases, you cannot sue Uber or Lyft directly because their drivers are classified as independent contractors, not employees. This legal distinction shields the companies from direct liability for driver negligence. However, Uber and Lyft’s insurance coverage still applies depending on the driver’s activity status in the app at the time of the accident. In rare cases involving company negligence (such as failing to conduct proper background checks), direct claims may be possible.
+No. The trip stage helps identify insurance that may apply. A claim against the platform itself requires a separate factual and legal basis. Save the trip record and describe which driver or company action you believe contributed to the injury. [CPUC’s rideshare insurance guide](https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/transportation-network-companies/tnc-insurance-requirements).
 
 ### What if I was a passenger in the rideshare vehicle?
 
@@ -152,21 +152,21 @@ It depends on the driver’s app status and applicable policy. When a ride is ac
 
 For a California crash on or after January 1, 2026, the CPUC lists required uninsured and underinsured motorist coverage of $60,000 per person and $300,000 per incident during Period 3, from passenger entry to exit. This is a separate requirement from the $1 million commercial liability coverage. Ask for the policy in effect on the crash date and check whether another applicable policy offers coverage. [Current CPUC insurance requirements](https://www.cpuc.ca.gov/tncinsurance)
 
-### What happens if I’m injured while driving for Uber or Lyft?
+### If I was the rideshare driver, does passenger liability coverage pay to repair my car?
 
-If you’re a rideshare driver and the accident occurs while you’re online or during an active ride, Uber and Lyft’s insurance may cover your medical expenses and vehicle damage. However, this coverage is subject to deductibles (often $1,000–$2,500 for collision) and specific coverage limits. Your personal auto insurance may also play a role, so it’s important to understand how both policies interact.
+Third-party liability coverage addresses injury or damage you cause to others. Ask separately about collision coverage for your own vehicle, any personal-policy requirements and the deductible for that trip. Keep the declarations and the trip-stage decision from the insurer. [California Department of Insurance auto guide](https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/auto101.cfm).
 
-### Why can’t I sue Uber or Lyft like a normal employer?
+### My friend booked the ride. How can I show I was a passenger?
 
-Uber and Lyft classify their drivers as independent contractors rather than employees. Under this classification, the companies are generally not held vicariously liable for the actions of their drivers the way a traditional employer would be. This has been a contentious legal issue, with ongoing lawsuits challenging this classification, but for now, it remains the standard in most states, including California.
+Ask the person who booked it for the trip receipt and driver details. Keep your own messages about pickup and identify anyone who saw you in the car. Uber also accepts reports from guest riders through its [crash reporting guide](https://www.uber.com/us/en/safety/what-to-do-in-a-crash/).
 
-### Who is liable for your injuries in a rideshare accident?
+### The rideshare driver and the other driver blame each other. Which claim number should I keep?
 
-Liability in a rideshare accident can fall on multiple parties depending on the circumstances. The rideshare driver may be liable if their negligence caused the crash. Another motorist could be at fault if they hit the rideshare vehicle. In some cases, a vehicle manufacturer may be liable if a defect contributed to the accident, or a government entity may be liable if poor road conditions played a role. An experienced attorney can investigate all potential sources of liability to maximize your recovery.
+Keep both, plus the platform incident number. Label each with the insurer, driver and loss it covers. Submit the same accurate trip timeline to each and retain every written determination. The platform’s incident acknowledgment alone does not decide liability.
 
-### How do I choose a lawyer for a rideshare accident case?
+### Do I need the app’s crash report as well as my ride receipt?
 
-Look for an attorney with specific experience handling Uber and Lyft claims—these cases involve unique insurance structures and liability issues that general personal injury lawyers may not fully understand. Ask about their track record with rideshare cases, whether they’ve taken cases to trial (not just settled), and confirm they work on contingency so you don’t pay unless you win. A good rideshare accident lawyer should also be familiar with California’s TNC regulations and insurance requirements.
+Save both if available. The receipt identifies the trip. The crash acknowledgment records when you reported the event and may include a reference number for follow-up. Keep your own copy even if the app later closes the support conversation.
 
 ## You’re Not Alone – Buena Park Injury Lawyer Fights for Rideshare Victims
 

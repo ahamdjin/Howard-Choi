@@ -307,13 +307,13 @@ A person or entity who commits a tort. In personal injury cases, the tortfeasor 
 
 An insurer’s claim number and a court case number represent different events. Check when a civil complaint must be filed even if the insurer is reviewing records or discussing settlement. The [California Courts deadline guide](https://selfhelp.courts.ca.gov/civil-lawsuit/statute-limitations) lists the usual injury deadline and explains that different rules apply in cases involving government agencies.
 
-### What if a city vehicle or public property was involved?
+### I opened an insurance file after a city bus crash. Have I also filed a government claim?
 
-Identify the agency, the date of injury, and what the agency owned or operated. A public-entity claim can require an administrative submission before a lawsuit. A police report, maintenance complaint, or phone call to the agency can leave that separate step outstanding. Verify the required recipient, form, deadline, and proof of delivery. [California Courts government claims guide](https://selfhelp.courts.ca.gov/civil-lawsuit/government-claim)
+Check for a separate filing with the correct public entity and written evidence of receipt. An adjuster’s claim number alone does not establish that you presented a government claim. Preserve the bus operator, route, incident date and any rejection letter. [California Courts’ public-agency claim guide](https://selfhelp.courts.ca.gov/small-claims/ask-for-money/government-agency).
 
-### Do I need all the records before filing?
+### The hospital has not released my final bills. Should I wait to check the deadline to sue?
 
-California Courts explains that you can start a case before you have every piece of proof. Identify the parties, the facts that support your claim, and which records may be withheld or overwritten. Save what you already have and get help with time-sensitive evidence and filing decisions. [California Courts before-filing guide](https://selfhelp.courts.ca.gov/civil-lawsuit/before-sue)
+Check the filing deadline now. Medical billing and the court filing deadline run on different schedules. List the providers and dates you already know, identify the records still pending and ask how to meet the deadline while obtaining them. [California Courts’ filing deadline guide](https://selfhelp.courts.ca.gov/civil-lawsuit/statute-limitations).
 
 ### Can we still settle after a lawsuit is filed?
 

@@ -2,10 +2,10 @@
   "title": "Diminished Value Claim, California",
   "slug": "diminished-value-claim-california",
   "published": true,
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "author": "Howard Choi",
   "excerpt": "Learn how California diminished value claims work, what evidence supports lost vehicle value, how insurance coverage differs, and which deadlines may apply.",
-  "metaTitle": "Diminished Value Claim California",
+  "metaTitle": "California Diminished Value Claims: How to Prove Lost Value",
   "category": "Auto Insurance",
   "publishedAt": "2026-11-05",
   "updatedAt": "2026-11-24",
@@ -13,7 +13,8 @@
   "alt": "Vehicle with windshield and front-end collision damage",
   "intro": "A repaired car can look right, drive well, and still sell for less because of its accident history. A diminished value claim seeks compensation for that remaining loss in market value. The challenge is showing how much value the collision took away and identifying a legally responsible party or applicable insurance coverage.",
   "takeaway": "Learn how California diminished value claims work, what evidence supports lost vehicle value, how insurance coverage differs, and which deadlines may apply.",
-  "requiredTranslations": []
+  "requiredTranslations": [],
+  "metaDescription": "See how to document what your repaired car lost in market value, compare written dealer offers and decide whether an independent appraisal is worth the cost."
 }
 
 Before paying for an appraisal, check three things.
@@ -156,6 +157,8 @@ Before hiring an appraiser, ask whether the fee includes an inspection, response
 Keep offers, valuation reports, coverage letters, claim numbers, and copies of everything submitted. After a consequential telephone call, send a short written summary and invite corrections.
 
 Match expert evidence to the issue. Repair-quality disputes call for relevant technical findings. Market-value disputes call for a reasoned valuation. A professional title alone does not explain why the conclusion is sound.
+
+Ask the dealer to separate its offer for your repaired car from any trade-in bonus tied to buying another vehicle. Save both written figures and the dealer’s explanation of any deduction for the accident history. Otherwise, two offers for the same car can appear hundreds of dollars apart simply because one includes a purchase incentive.
 
 ## Steps to pursue a diminished value claim
 

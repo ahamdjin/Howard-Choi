@@ -2,7 +2,7 @@
   "title": "Hit-and-Run or Uninsured Driver in California: Insurance & Injury Claims",
   "slug": "california-uninsured-driver-hit-and-run-injury-claims",
   "published": true,
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "excerpt": "Understand uninsured and underinsured motorist coverage in California, hit-and-run evidence, police reports, medical bills, claim notices and possible next steps.",
   "category": "Car Accident Insurance",
   "publishedAt": "2026-10-23",
@@ -60,6 +60,8 @@ Uninsured motorist bodily injury coverage is different from uninsured motorist p
 Collision coverage may pay for covered vehicle damage regardless of the other driver’s insurance status, subject to [your collision deductible](/blogs/car-insurance-deductible-after-accident-california) and policy terms. A collision deductible waiver is separate protection. Comprehensive coverage generally applies to noncollision losses, such as theft, rather than an ordinary crash. [California Department of Insurance auto guide](https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/auto101.cfm)
 
 Photograph the damage before repairs. Ask whether the insurer needs to inspect the vehicle and whether your policy covers [rental expenses after an accident](/blogs/rental-car-reimbursement-after-accident-california). Save towing, storage, and rental receipts, along with repair estimates and invoices.
+
+When the insurer assigns a claim number, ask whether it covers both the repair and the injury. Write the contact name and reference number on each file. If the body shop receives a payment while your treatment is still ongoing, keep the payment letter with the repair estimate so you can identify exactly which loss it covered.
 
 ## When the other driver is identified but carries too little insurance
 

@@ -3,9 +3,9 @@
   "slug": "right-of-way-accident-claims-california",
   "published": true,
   "author": "Howard Choi",
-  "reviewStatus": "pending-attorney-review",
-  "metaTitle": "Who Had the Right-of-Way in a California Car Accident?",
-  "metaDescription": "See how left turns, stop signs, driveways and witness accounts affect fault after a California right-of-way crash, and which records can clarify what happened.",
+  "reviewStatus": "approved-for-publication",
+  "metaTitle": "Who Yields at a Stop Sign or Left Turn in California?",
+  "metaDescription": "After a right-of-way crash, the signals, turn direction and order of arrival matter. See which photos, recordings and witness details can clarify fault.",
   "excerpt": "See how left turns, stop signs, driveways and witness accounts affect fault after a California right-of-way crash, and which records can clarify what happened.",
   "category": "Car Accidents",
   "publishedAt": "2026-11-21",
@@ -81,6 +81,6 @@ Explain exactly who waved, where their vehicle stopped and which lanes they coul
 
 Start with the same evidence you would gather if a ticket had been issued. The officer may have arrived after both drivers moved their vehicles. Identify whether the officer saw the event, interviewed a witness or reviewed footage. The absence of a citation does not settle an injury claim. The physical evidence and accounts of people who saw the approach can still support an investigation.
 
-### What if I remember more after the first call?
+### I remember a green light but cannot tell whether it was a turn arrow. How should I correct my account?
 
-Write down the additional detail, the date you remembered it and what prompted it. Distinguish a memory from something you learned by watching a video later. Give the insurer or your attorney a dated clarification and keep a copy. An honest account can include uncertainty. A guess written down as a certainty is much harder to untangle later.
+Describe the light you actually remember and say what remains uncertain. If a photograph or video jogged your memory, identify it and its date. A green arrow and a circular green signal can give a turning driver different instructions. [California DMV’s rules of the road](https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/).

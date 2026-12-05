@@ -9,9 +9,9 @@
   "alt": "California courthouse used to explain personal injury filing deadlines",
   "intro": "Deadlines are one of the few parts of an injury claim that can end the legal case regardless of how strong the evidence may otherwise be. California has general limitation periods for personal injury and property damage, but the correct deadline can change because of the defendant, the type of claim, the age or status of a party, delayed discovery, government involvement, and other exceptions.",
   "takeaway": "The general rule is useful for orientation, but the safe deadline is the one calculated from the actual facts. Government claims and other exceptions can require action much earlier than two years.",
-  "reviewStatus": "approved",
-  "metaTitle": "California Personal Injury Deadlines: When to File",
-  "metaDescription": "Understand California injury filing deadlines, government claims, minors and delayed discovery, plus why evidence may need attention sooner."
+  "reviewStatus": "approved-for-publication",
+  "metaTitle": "California Personal Injury Statute of Limitations and Exceptions",
+  "metaDescription": "How long do you have to file an injury lawsuit in California? Learn the general two-year rule and how government claims, minors and delayed discovery can change the deadline."
 }
 
 
@@ -116,7 +116,7 @@ Does a government agency's silence mean the claim is approved? No. California Co
 
 What if the collision happened outside Buena Park? The law governing the event and the relevant defendants matters more than which city houses your lawyer. If the incident took place outside California, a different state's rules may apply; do not transplant these California examples.
 
-Which official guidance should I read? California Courts' pages on statutes of limitations and government claims are the primary starting points; the latter points readers to California Government Code sections 905 and 911.2. Use those materials to ask the right questions, then obtain a specific deadline determination.
+I received a written rejection from a city. Which date should I show my lawyer? Keep the rejection, the envelope and any delivery record. The date the notice was mailed or delivered can start a separate period to file suit. Have counsel check the notice and the method of service promptly. [California Courts’ government claim guide](https://selfhelp.courts.ca.gov/small-claims/ask-for-money/government-agency).
 
 
 ## Build a deadline register that explains its assumptions

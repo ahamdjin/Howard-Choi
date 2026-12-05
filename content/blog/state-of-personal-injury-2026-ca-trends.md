@@ -2,7 +2,7 @@
   "title": "State of Personal Injury 2026 | 10 Trends Shaping an Industry",
   "slug": "state-of-personal-injury-2026-ca-trends",
   "published": true,
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "author": "Howard Choi",
   "metaTitle": "State of Personal Injury 2026: 10 Trends for Californians",
   "metaDescription": "Private equity, robotaxis, and a $77M ballot measure are reshaping California personal injury law in 2026. Here's what it means if you get hurt.",
@@ -15,7 +15,6 @@
   "takeaway": "Explore ten personal injury issues involving funding, technology, legal reform, and insurance, with practical questions to ask before signing or settling.",
   "requiredTranslations": [],
   "updatedAt": "2026-11-12",
-  "reviewedBy": "howard-choi",
   "reviewConfirmationDate": "2026-11-15"
 }
 
@@ -144,9 +143,9 @@ No. The investigation must identify what happened and which conduct or condition
 
 A tool cannot replace review of the actual records, legal rules, and circumstances. Use it cautiously for organization, and verify consequential legal conclusions with an appropriate professional.
 
-### What is the most useful question to ask about a proposed settlement?
+### I took a lawsuit cash advance. How can I tell how much of an offer I would receive?
 
-Ask what you will receive after the identified deductions and which claims the release closes. Obtain the written breakdown and identify any unresolved medical or reimbursement issue before deciding.
+Ask the funding company for a dated written payoff and whether the amount changes if payment arrives later. Compare that figure with the settlement statement, fees, case costs and any medical reimbursement claims. The offer is the gross figure. The deductions determine what reaches you.
 
 ## Related guides
 

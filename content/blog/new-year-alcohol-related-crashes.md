@@ -2,7 +2,7 @@
   "title": "New Year’s Holiday and Drunk Driving Crashes",
   "slug": "new-year-alcohol-related-crashes",
   "published": true,
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "author": "Howard Choi",
   "excerpt": "Plan a sober ride for New Year’s Eve, learn how alcohol affects driving, and know what to document if a collision occurs.",
   "metaTitle": "New Year’s Drunk Driving Crash Statistics and Safety",
@@ -91,9 +91,9 @@ Use your backup plan. Call a sober friend, use available transit, or wait in a s
 
 If the situation is dangerous, contact law enforcement from a safe place. Describe observable conduct and the vehicle’s location.
 
-### What should a host plan ahead of time?
+### What if my New Year’s Eve designated driver starts drinking?
 
-Share transport options, make a clear pickup plan, and help guests arrange a ride with someone sober.
+Choose another sober driver before anyone leaves. Arrange a taxi or a sober pickup, or have the guest stay overnight. Plan the return trip before midnight so it does not depend on one person or an available rideshare. [NHTSA impaired-driving prevention](https://www.nhtsa.gov/risky-driving/drunk-driving).
 
 ### What if I have footage of the collision?
 

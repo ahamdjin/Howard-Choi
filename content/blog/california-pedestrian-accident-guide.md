@@ -194,3 +194,13 @@ After a pedestrian accident, prioritizing your health should be your only concer
 Write down where the pedestrian entered the road, what the traffic signal showed, and which direction the vehicle was turning. If the crossing location is disputed, the [California jaywalking and fault guide](/blogs/california-jaywalking-pedestrian-accident-fault) explains why those details matter.
 
 For the underlying rules, see [California Courts: personal injury cases](https://selfhelp.courts.ca.gov/civil-lawsuit/personal-injury) and [government claim requirements](https://selfhelp.courts.ca.gov/civil-lawsuit/government-claim).
+
+## Questions after a California pedestrian collision
+
+### The intersection had no painted stripes. Could I still have been in a crosswalk?
+
+Yes. California recognizes unmarked crosswalks at intersections. Save the precise crossing path, curb layout, signs and signal phase so the location can be evaluated. A lack of painted lines alone does not decide fault. [California DMV’s rules of the road](https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/).
+
+### A driver stopped for me but a second vehicle in the next lane struck me. Which witness should I look for?
+
+Try to identify the stopped driver and anyone who saw the second vehicle approach. Record where the first vehicle stopped, how far you had crossed and what each driver could see. Those details help explain the hazard of passing a vehicle stopped at a crosswalk. [California DMV’s rules of the road](https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/).

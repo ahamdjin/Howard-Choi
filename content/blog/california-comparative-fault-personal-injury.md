@@ -9,7 +9,7 @@
   "alt": "California courthouse interior",
   "intro": "A personal injury claim does not automatically disappear because the injured person may have contributed to an accident. California uses comparative fault, which allows responsibility to be divided among the people or entities involved. The practical question is therefore not only whether someone was partly at fault, but how responsibility is supported by the evidence and how the assigned percentage changes the damages that can be recovered.",
   "takeaway": "Shared fault can reduce a recovery without necessarily eliminating the claim. The percentage matters, and the evidence used to assign that percentage can matter just as much.",
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "metaTitle": "California Comparative Fault: What If You Were Partly at Fault?"
 }
 
@@ -113,7 +113,7 @@ What if a pedestrian or bicyclist is involved? Duties can apply to multiple road
 
 Can an insurer reduce the offer even if the injuries are real? It may dispute liability as well as damages. Those are separate questions. An injury record does not itself establish who caused the event, just as a disputed lane movement does not by itself disprove a diagnosed injury.
 
-Where does the rule come from? The California Judicial Council publishes CACI No. 405 on comparative fault and CACI No. 406 on allocating responsibility. The California Courts' personal-injury guide explains the basic negligence litigation process. The sources listed with this article link to these original materials.
+If the jury assigns me 20% of the fault, what happens to the damages it finds? Under CACI 405, the court reduces the damages by your share. If the jury finds $10,000 in damages and assigns you 20%, the result is $8,000 before any other applicable adjustments.
 
 
 ## Build two timelines instead of arguing over one percentage

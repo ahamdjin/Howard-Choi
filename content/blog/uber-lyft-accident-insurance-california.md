@@ -9,7 +9,7 @@
   "alt": "Law firm boardroom used for rideshare insurance review",
   "intro": "Which insurance pays after an Uber or Lyft accident in California depends on who caused the crash and what the rideshare driver was doing in the app. Were they waiting for a request, driving to pickup, or carrying a passenger? Start with the crash date and app status, then check the limits for that stage and the policies of the drivers involved.",
   "takeaway": "Identify who may be at fault and the driver’s app status at impact. California rideshare liability coverage and passenger uninsured motorist coverage apply to different situations.",
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "metaTitle": "Uber & Lyft Accident Insurance in California: Coverage Guide",
   "metaDescription": "See which insurance may cover an Uber or Lyft accident in California, compare passenger and driver coverage, and learn how to report a crash."
 }
@@ -121,6 +121,6 @@ Is Uber or Lyft automatically at fault for every collision involving its driver?
 
 Can you rely on one screenshot showing that a ride was accepted? It is a useful piece of the timeline, but it may not establish all critical events or whether the status changed. Preserve originals and seek corroborating information where available.
 
-Where do the stated limits come from? CPUC explains the trip periods, while current legislation and the trip-date policy must be checked for later coverage changes. California Courts explains personal-injury and deadline concepts. Use these as starting points; a legacy regulatory summary is not proof of current policy terms.
+My driver had accepted the trip but had not picked me up. Which coverage period was that? California calls this the trip-to-pickup period. Keep the acceptance time and the time of impact. Ask the insurer which liability coverage applied on that date and whether any separate uninsured motorist coverage applies to the injured person. [CPUC’s rideshare insurance guide](https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/transportation-network-companies/tnc-insurance-requirements).
 
 Can I report an Uber accident without an Uber account? Uber offers a separate reporting path for guest riders, people in another vehicle, pedestrians and witnesses. Start on [Uber’s official crash reporting page](https://www.uber.com/us/en/safety/what-to-do-in-a-crash/) and select the option for another party if it matches your role. Keep the vehicle identifier, crash time and location ready.

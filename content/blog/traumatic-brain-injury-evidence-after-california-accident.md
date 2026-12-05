@@ -2,7 +2,7 @@
   "title": "Traumatic Brain Injuries",
   "slug": "traumatic-brain-injury-evidence-after-california-accident",
   "published": true,
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "requiredTranslations": [],
   "excerpt": "How to document a traumatic brain injury after a California crash: symptoms, clinical records, daily limitations, rehabilitation, future care and legal evidence.",
   "category": "Brain & Catastrophic Injuries",
@@ -103,3 +103,17 @@ Bring the collision or incident details, available photos and reports, insurance
 Ask how the firm handles communication with healthcare providers, whether it has appropriate expert resources for the medical issues, how case costs and contingency fees are set out in the written agreement, and how settlement decisions are explained. No lawyer can responsibly guarantee a brain-injury outcome or dollar figure from a short intake call.
 
 For individuals near Buena Park who want to understand the firm's scope, the related Serious Injuries practice page explains how long-term care and functional loss fit into an accident claim. This guide is general education, not medical diagnosis or individual legal advice.
+
+## Questions about brain injury records after a crash
+
+### My emergency CT was normal. Can the follow-up visit still document a concussion?
+
+Yes. A CT can help look for bleeding, while a clinician can assess a concussion from symptoms, history and examination. Bring the emergency discharge note and describe changes in memory, balance or sleep since the crash. [CDC guidance on mild TBI](https://www.cdc.gov/traumatic-brain-injury/about/index.html).
+
+### My family noticed confusion after I came home. What should they do?
+
+New or worsening confusion after a head injury can be a danger sign. Get emergency care right away, especially if the person cannot recognize familiar places or people, has repeated vomiting or is difficult to wake. Tell clinicians when the change began. [CDC concussion symptoms and danger signs](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html).
+
+### I tried returning to work but could not finish the shift. What should I record?
+
+Write down the task, when symptoms began and which duties you stopped. Tell the treating clinician and ask for written instructions about returning to work. Keep the instructions with the schedule showing the hours you actually worked. [CDC return-to-activities guidance](https://www.cdc.gov/heads-up/hcp/clinical-guidance/index.html).

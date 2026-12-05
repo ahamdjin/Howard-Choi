@@ -1,3 +1,4 @@
+import counselPortrait from "@/assets/law-firm/responsive/lead-counsel-96.webp";
 import { PracticeSectionVisual } from "@/components/editorial/CrashSectionVisual";
 import { ConsultationCard } from "@/components/editorial/ConsultationCard";
 import { responsiveImageProps } from "@/lib/responsive-images";
@@ -43,6 +44,11 @@ type EditorialHeroProps = {
 
 export const EditorialHero = ({ locale, eyebrow, title, description, image, detail = false, imageAlt = "", imageFallback, imageCaption, imagePosition }: EditorialHeroProps) => {
   const [imageFailed, setImageFailed] = useState(false);
+  const heroPhoto = useRef<HTMLImageElement>(null);
+  useEffect(() => {
+    const photo = heroPhoto.current;
+    if (imageFallback && photo?.complete && photo.naturalWidth === 0) setImageFailed(true);
+  }, [image, imageFallback]);
   const displayImage = imageFailed && imageFallback ? imageFallback : image;
 
   if (detail) {
@@ -69,16 +75,20 @@ export const EditorialHero = ({ locale, eyebrow, title, description, image, deta
                 <Phone aria-hidden="true" className="mr-2 h-4 w-4" />{brand.phoneDisplay}
               </a>
             </div>
-            <div className="mt-10 border-t border-[#1E1C1A]/15 pt-4 text-[11px] leading-5 text-[#655B52]">
+            <div className="detail-counsel">
+              <img src={counselPortrait} width={48} height={48} alt="" />
+              <div>
               {isKo(locale) ? "담당 변호사 Howard Choi · 캘리포니아 변호사 등록번호 284364" : isEs(locale) ? "Abogado Howard Choi · Colegio de Abogados de California n.º 284364" : "Personal Injury Lawyer Howard Choi · California State Bar No. 284364"}
               <span className="mx-2" aria-hidden="true">·</span>
               <a href={`${localePrefix(locale)}/attorney`} className="font-semibold underline underline-offset-4">
                 {isKo(locale) ? "변호사 소개" : isEs(locale) ? "Conocer al abogado" : "Meet your lawyer"}
               </a>
+              </div>
             </div>
           </div>
           <figure className="relative min-h-[330px] bg-[#25201A] lg:min-h-[620px]">
             <img
+              ref={heroPhoto}
               {...responsiveImageProps(displayImage, "(max-width: 1023px) 100vw, 48vw")}
               src={displayImage}
               alt={imageFailed ? "" : imageAlt}

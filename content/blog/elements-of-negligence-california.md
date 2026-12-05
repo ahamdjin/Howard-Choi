@@ -94,6 +94,6 @@ Write down when you first noticed each symptom, when you sought help, and any ot
 
 A safety rule can matter if it applies to the people and harm involved. The evidence still has to address whether it contributed to the injury and what losses resulted. A lawyer can check whether the facts support using California’s negligence-per-se instruction, CACI No. 418. [Judicial Council civil jury instructions](https://courts.ca.gov/partners/california-jury-instructions/civil-jury-instructions-resource-center/civil-jury-instructions)
 
-### What should I bring to the first conversation?
+### My bills show an injury. What evidence can show who caused it?
 
-Bring the event date and location, the best records of what happened, your first treatment record or appointment information, and an example of a bill or work change. Include any insurer letter that names a disputed issue or a response date. A short, dated list helps the reviewer see which of the four elements needs more proof. The [Buena Park personal injury lawyer page](/practice-areas/personal-injury) explains how to prepare for a case review.
+Pair the treatment timeline with a source that describes the event itself, such as a witness who saw the impact or video showing the unsafe act. A medical bill shows a charge. By itself it cannot identify who acted carelessly or connect that act to a particular injury. [California Courts’ personal injury guide](https://selfhelp.courts.ca.gov/civil-lawsuit/personal-injury).

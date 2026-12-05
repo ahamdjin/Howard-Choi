@@ -10,7 +10,7 @@
   "publishedAt": "2026-12-05",
   "published": true,
   "requiredTranslations": [],
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "intro": "In California, intentional infliction of emotional distress, or IIED, is a civil claim based on extreme and outrageous conduct that causes severe emotional distress. The person bringing the claim must also establish the required intent or reckless disregard. Rude, insulting or upsetting conduct by itself usually falls short.",
   "takeaway": "Keep a dated record of what happened and what changed in your daily life. Preserve original messages and witness details, and have the filing deadline checked early."
 }
@@ -93,6 +93,6 @@ Record what the friend saw or heard, whom the conduct targeted, and when it was 
 
 An insult alone usually falls short of the outrageousness standard. Preserve the full context if there are additional facts, such as repeated threats, a pattern of conduct or misuse of authority. The court evaluates how severe the behavior was under the circumstances. [California civil jury instructions, CACI No. 1602](https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf).
 
-### What should I bring if I want my case evaluated?
+### Can a screenshot of the last message show how severe a course of harassment was?
 
-Bring a one-page chronology, the clearest original records of the conduct, the earliest record of its effects and any notices with a deadline. List the most important unanswered questions. You can then discuss which existing evidence is useful and what should be requested before it is lost.
+Keep the original conversation, including surrounding messages, dates and recipients. Separately document how the conduct affected sleep, work or treatment. The thread can show what was said. The effects help address the separate question of severe distress.

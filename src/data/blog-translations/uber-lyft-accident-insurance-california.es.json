@@ -108,11 +108,11 @@
       "paragraphs": [
         "¿Es Uber o Lyft automáticamente responsable por cada choque que involucra a su conductor? No. La responsabilidad depende de la conducta, las relaciones legales y las reglas aplicables. Una póliza de empresa de red de transporte es una pregunta de cobertura, no un hallazgo automático de negligencia corporativa.",
         "¿Puede confiar en una sola captura de pantalla que muestra que se aceptó un viaje? Es una pieza útil de la línea de tiempo, pero puede no establecer todos los eventos críticos o si el estado cambió. Preserve los originales y busque información corroborante donde esté disponible.",
-        "¿De dónde provienen los límites indicados? CPUC explica las fases del viaje, mientras que la legislación vigente y la póliza aplicable deben revisarse para identificar cambios posteriores. California Courts explica las lesiones personales y los plazos. Son puntos de partida; un resumen regulatorio antiguo no demuestra las condiciones actuales de una póliza.",
+        "El conductor aceptó el viaje pero todavía no me había recogido. ¿Qué período corresponde? California distingue el trayecto hacia el punto de recogida. Guarde la hora de aceptación y la del choque. Pregunte qué cobertura de responsabilidad estaba vigente ese día y si hay cobertura separada para la persona lesionada por un conductor sin seguro. [Guía de la CPUC](https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/transportation-network-companies/tnc-insurance-requirements).",
         "¿Puedo reportar un choque de Uber sin tener una cuenta? Uber ofrece una vía de reporte para pasajeros invitados, ocupantes de otro vehículo, peatones y testigos. Abra la [página oficial de Uber para reportar choques](https://www.uber.com/us/en/safety/what-to-do-in-a-crash/) y seleccione la opción para otras personas involucradas si corresponde. Tenga a mano la identificación del vehículo y la hora y lugar del choque."
       ]
     }
   ],
-  "sourceHash": "2c50696ff5c37ae467da16710b427407994e4323b7f6cd7d3bc845592757fc3b",
+  "sourceHash": "02c1bc15db95fed710ebbf4b89d0c4bc066d0a856ef4336ccba6cc264de484a1",
   "reviewStatus": "approved-for-publication"
 }

@@ -2,7 +2,7 @@
   "title": "OWI vs DUI (2026): What’s the Difference in CA, FL, NY & More",
   "slug": "owi-vs-dui-in-the-us",
   "published": true,
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "author": "Howard Choi",
   "metaTitle": "OWI vs DUI: What's the Difference? | State-by-State Guide",
   "metaDescription": "OWI and DUI both mean drunk driving, but the terminology varies by state. Learn which states use OWI vs DUI and when the distinction actually matters.",
@@ -15,7 +15,6 @@
   "takeaway": "Understand OWI and DUI terminology, the difference between criminal charges and civil claims, and the evidence to preserve after an impaired-driving crash.",
   "requiredTranslations": [],
   "updatedAt": "2026-11-12",
-  "reviewedBy": "howard-choi",
   "reviewConfirmationDate": "2026-11-15"
 }
 
@@ -206,9 +205,9 @@ Now suppose the driver later enters a plea. Save the complete court disposition,
 
 No. Compare the charged conduct and the jurisdiction’s law, not the acronym. Prior offenses, injuries, alcohol allegations, and other facts can change the case substantially.
 
-### Does an arrest guarantee compensation?
+### Can an OWI arrest report prove the driver caused my particular collision?
 
-No. The civil claim still requires proof of responsibility, causation, and loss. Insurance terms and available payment sources are separate questions.
+An arrest can explain why police investigated impairment. To connect the driver to your injury, look for observations about the collision, such as a witness seeing the vehicle cross the centerline. Preserve the incident number and distinguish the arrest from any later court disposition. [California Courts’ personal injury guide](https://selfhelp.courts.ca.gov/civil-lawsuit/personal-injury).
 
 ### Should I wait for the criminal case to end?
 

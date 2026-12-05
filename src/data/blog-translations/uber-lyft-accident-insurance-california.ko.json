@@ -108,11 +108,11 @@
       "paragraphs": [
         "Uber 또는 Lyft 가 해당 운전자가 관여하는 모든 충돌에 대해 자동으로 과실입니까? 아닙니다. 책임은 행위, 법적 관계 및 적용 가능한 규칙에 따라 달라집니다. 교통네트워크회사 정책은 보장 문제이지 기업의 과실에 대한 자동 발견이 아닙니다.",
         "승차가 승인되었음을 보여주는 하나의 스크린샷을 신뢰할 수 있습니까? 그것은 타임라인의 유용한 조각이지만 모든 중요한 사건을 입증하거나 상태가 변경되었는지를 확인하지 못할 수 있습니다. 원본을 보존하고 사용 가능한 경우 교차 검증 정보를 구하십시오.",
-        "명시된 한도는 어디에서 확인합니까? CPUC는 운행 단계를 설명하지만 이후 보장 변경은 현행 법률과 사고일의 보험약관으로 확인해야 합니다. California Courts는 개인상해와 기한의 기본 개념을 설명합니다. 이러한 자료는 출발점이며 과거 규제 요약은 현재 약관의 증거가 아닙니다.",
+        "기사가 호출을 수락했지만 아직 승객을 태우기 전이었습니다. 어느 보험 구간인가요? 캘리포니아는 승객을 태우러 가는 구간을 별도로 구분합니다. 호출 수락 시각과 충돌 시각을 보관하세요. 사고일에 적용된 배상책임보험과 부상자에게 적용되는 별도 무보험차 보장이 있는지 보험사에 확인하세요. [캘리포니아 공공사업위원회 보험 안내](https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/transportation-network-companies/tnc-insurance-requirements).",
         "Uber 계정이 없어도 사고를 신고할 수 있나요? Uber는 동승자, 다른 차량 탑승자, 보행자와 목격자를 위한 별도 신고 경로를 제공합니다. [Uber 공식 사고 신고 페이지](https://www.uber.com/us/en/safety/what-to-do-in-a-crash/)에서 해당되는 경우 다른 사고 관련자 옵션을 선택하세요. 차량 식별 정보와 사고 시각 및 장소를 준비하세요."
       ]
     }
   ],
-  "sourceHash": "2c50696ff5c37ae467da16710b427407994e4323b7f6cd7d3bc845592757fc3b",
+  "sourceHash": "02c1bc15db95fed710ebbf4b89d0c4bc066d0a856ef4336ccba6cc264de484a1",
   "reviewStatus": "approved-for-publication"
 }

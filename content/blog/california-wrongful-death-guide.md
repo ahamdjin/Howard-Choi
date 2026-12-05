@@ -208,17 +208,21 @@ We don’t treat your case like a file number—we treat it like the life it rep
 
 ## Frequently Asked Questions About California Wrongful Death Law
 
-** Q: Can multiple family members file separately?**A: No. Eligible claimants must join together in one wrongful death lawsuit.
+### What if two branches of the family want to bring separate wrongful death cases?
 
-** Q: How is a wrongful death settlement divided?**A: Either by mutual agreement between the claimants or, if there’s a dispute, the court may allocate the funds based on each party’s loss.
+Identify all potentially eligible claimants before filing or signing a release. California generally treats the heirs’ wrongful death claim as a single action. Give counsel the family relationships and information about any existing case. [California Code of Civil Procedure section 377.60](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=377.60&lawCode=CCP).
 
-** Q: What if my loved one was partially at fault?**A: California follows comparative fault, meaning damages may be reduced by the deceased’s percentage of fault but not eliminated entirely.
+### Must a wrongful death recovery be split equally among surviving family members?
 
-** Q: Are punitive damages available?**A: Punitive damages are only available in survival actions, not wrongful death claims. They are awarded in rare cases of intentional misconduct or gross negligence.
+An equal split is not automatic. The loss experienced by each eligible claimant matters. In a court award, the court determines the claimants’ respective rights. [California Code of Civil Procedure section 377.61](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=377.61&lawCode=CCP).
 
-** Q: How often do wrongful death cases go to court?**A: Most wrongful death cases in California are resolved through settlement negotiations and do not go to trial. However, if the parties cannot agree on liability or damages, the case may proceed to court.
+### What if the insurer says my loved one helped cause the fatal crash?
 
-Howard Choi offers a free consultation. There is no attorney fee unless there is a recovery. Review the written fee agreement before representation begins.
+Ask which conduct the insurer attributes to your loved one and what evidence supports it. Contributing fault can reduce recovery. A traffic allegation alone does not establish the percentage of responsibility. [California jury instruction on comparative fault](https://www.justia.com/trials-litigation/docs/caci/400/405/).
+
+### Can a homicide conviction change whether the family can seek punitive damages?
+
+Yes. Punitive damages generally are unavailable in a wrongful death claim, but Civil Code section 3294(d) addresses a death resulting from a homicide for which the defendant was convicted of a felony. A pending charge is different from a conviction. Bring the criminal disposition to counsel. [California Civil Code section 3294](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=3294.&lawCode=CIV).
 
 ## Let Buena Park Injury Lawyer Fight for Justice on Your Loved One’s Behalf
 

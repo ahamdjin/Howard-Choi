@@ -2,7 +2,7 @@
   "title": "Who Is at Fault in a California Rear-End Collision? What Evidence to Save",
   "slug": "california-rear-end-collision-fault-evidence",
   "published": true,
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "author": "Howard Choi",
   "metaTitle": "California Rear-End Collision Fault and Evidence",
   "metaDescription": "Learn what can establish fault after a California rear-end collision, including sudden stops, lane changes and chain reactions. See what evidence to save.",
@@ -82,9 +82,9 @@ California DMV requires a separate SR-1 report within 10 days if someone is inju
 
 Save the original file anyway. Note the apparent offset and use a separate record to anchor the timing, such as the dispatch call, a pharmacy receipt, or a witness’s message. Keep your explanation separate from the original recording so someone reviewing it can see how you reached your estimate.
 
-### What is the most useful thing to bring if I only have a few records?
+### Which photos help show the order of impacts in a rear-end pileup?
 
-Bring a short timeline with the exact location, the movements you remember before the first impact, and the point you want help clarifying. Add the report number, original photos and any insurer letter you already received. The [Buena Park car accident page](/practice-areas/car-accidents) explains how those records fit into an initial case review.
+Keep original photos of both ends of each vehicle you can identify. Match them to the vehicle positions in the report and note whether cars had already moved. A photograph of damage can help explain contact, but a witness or recording may be needed to tell which impact came first.
 
 ### What if the bumper looks fine but the repair estimate lists hidden damage?
 

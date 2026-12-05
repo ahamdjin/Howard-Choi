@@ -167,9 +167,9 @@ Keep a document index rather than repeating sensitive medical details in multipl
 
 ## Questions about building and filing a crash claim
 
-### What are useful tips to build a strong car accident claim in California?
+### My photos and the crash report show different times. How should I document the discrepancy?
 
-Keep a clear chain from each statement to its supporting record. Match the collision date and location across your photographs, report request and insurer correspondence. Describe what you saw separately from information supplied later. For the injury, keep a dated treatment and work timeline. If a document changes, preserve the earlier version and identify the correction. More files help only when a reviewer can understand what each one shows and which question remains unanswered.
+Keep the original files and the report as received. Check whether the report gives the dispatch or arrival time while the photo records when someone took it. If a device clock was wrong, record how you discovered the difference. Send a dated explanation with copies and keep the originals intact.
 
 ### Does opening an insurance claim mean I have filed a lawsuit?
 

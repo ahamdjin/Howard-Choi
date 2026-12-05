@@ -184,43 +184,21 @@ Our attorneys represent those who have suffered the following [catastrophic inju
 
 ## Frequently Asked Questions About Truck Accidents in California
 
-** How can an attorney help me?**
+### The police report lists the truck driver. How do I identify the motor carrier?
 
-In the aftermath of a [truck accident](/faqs/personal-injury), you may be dealing with physical injuries, emotional trauma, and financial stress. Making mistakes or overlooking important details that could impact your case is easy. An experienced attorney can guide you through the process, protect your rights, and handle the legal complexities on your behalf.
+Look for a USDOT number on photographs of the tractor door or in the report. Search that number in [FMCSA’s Company Snapshot](https://safer.fmcsa.dot.gov/CompanySnapshot.aspx). Keep the carrier name, the tractor number and the trailer markings separately. A logo on a trailer alone does not establish who operated the tractor.
 
-An attorney can assist you with investigation and evidence gathering, negotiate with the at-fault driver’s insurance company, and represent you in court if necessary.
+### Can the driver’s electronic log tell me whether the truck braked before impact?
 
-** How much do attorneys charge?**
+An electronic logging device records duty-status information and specified vehicle data. Its required data do not include brake application. If braking is disputed, identify onboard video, other vehicle data and witnesses separately in a preservation request. [FMCSA’s list of recorded ELD data](https://www.fmcsa.dot.gov/hours-service/elds/eld-functions-faqs).
 
-Truck accident attorneys typically charge a contingency fee for their services in personal injury cases, including truck accidents.
+### The trailer was taken away before I photographed it. What can still identify it?
 
-This means you can pursue your truck accident case without worrying about how to afford legal representation. With a contingency fee arrangement, your attorney only gets paid if they win your case. If your attorney doesn’t win your claim, you won’t pay any legal fees.
+Check the incident report, tow paperwork and original witness photographs for a trailer unit number or plate. Note which number belongs to the tractor. A carrier can use another company’s trailer, so keep the identifiers separate when asking for inspection or maintenance records.
 
-** When should I hire an attorney after a truck accident?**
+### The trucking insurer offered to pay for my car. Would signing also settle my injury?
 
-It’s crucial to hire an attorney as soon as possible after a truck accident to protect your legal rights and maximize your chances of obtaining fair compensation.
-
-The statute of limitations is typically two years from the date of the accident. Failing to file a lawsuit within this timeframe can result in the loss of your right to seek compensation.
-
-Evidence is crucial in proving liability and damages in a truck accident claim. By hiring an attorney promptly, you give them the opportunity to preserve and gather evidence before it’s lost.
-
-** What is my truck accident case worth?**
-
-Determining the value of your truck accident case depends on various factors, including the severity of your injuries, the extent of property damage, and the impact of the accident on your life.
-
-Settlement amounts vary, typically ranging from $10,000 to over $1 million. Factors include injury severity, medical costs, lost wages, and available insurance coverage. An experienced truck accident attorney can help you identify and quantify your damages and pursue full and fair compensation.
-
-** What compensation can I receive for a truck accident?**
-
-- ** Economic Damages**: Economic damages are tangible losses that can be objectively measured. This can include medical expenses, lost wages, property damage, and other out-of-pocket expenses related to the accident.
-- ** Non-Economic Damages**: Non-economic damages are more subjective losses that do not have a precise monetary value. These damages can include emotional distress, loss of consortium, and pain and suffering.
-- ** Punitive Damages**: In some cases, punitive damages may be awarded to the plaintiff to punish the at-fault party for their egregious conduct.
-
-** Will I have to go to court for a truck accident case?**
-
-While many truck accident cases are settled out of court, some cases may require litigation if the at-fault party’s insurance company is unwilling to offer a fair settlement.
-
-Buena Park Injury Lawyer will work to negotiate a settlement that fairly compensates you for your injuries and damages without the need for litigation. However, if the insurance company refuses to offer a fair settlement, litigation may be necessary to pursue the compensation you deserve.
+Ask for the proposed release and compare the named parties and losses with the estimate. A document limited to vehicle damage has a different scope from one releasing all claims from the collision. Get the scope clarified before signing if treatment is ongoing.
 
 ## Ready to Fight for Your Recovery – Get a Free Consultation
 

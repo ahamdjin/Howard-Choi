@@ -229,15 +229,17 @@ The earlier you involve an attorney, the better your chances of securing importa
 
 ## Slip and Fall FAQs: Quick Answers for California Victims
 
-** Q: What if the fall happened in a store or public place?**
+### The store cleaned up the spill before I took a photo. How can I show how long it was there?
 
-A: If you were injured in a commercial property—like a grocery store, restaurant, or shopping center—the business owner or property manager may be held liable if they failed to address a dangerous condition in a reasonable amount of time. Businesses often have insurance for these claims, but that doesn’t mean they’ll pay fairly without a fight.
+Write down who saw the spill before you fell and when. Ask the store to preserve camera footage and inspection or cleanup logs for the aisle, including the period before the fall. The sequence can help show whether staff had a reasonable chance to discover the hazard. [California jury instruction on notice of a dangerous condition](https://www.justia.com/trials-litigation/docs/caci/1000/1011/).
 
-** Q: Do I still have a case if I was partially at fault?**
+### Does a wet-floor sign at the end of the aisle defeat my claim?
 
-** Q: How long do these cases typically take?**
+Where the sign stood matters. Photograph the route you took, what blocked your view and where the sign was relative to the spill. An adequate warning and your own care are separate questions. [California jury instruction on notice of a dangerous condition](https://www.justia.com/trials-litigation/docs/caci/1000/1011/); [California jury instruction on comparative fault](https://www.justia.com/trials-litigation/docs/caci/400/405/).
 
-A: Every case is different, but many slip and fall claims settle within several months. Complex cases—especially those with serious injuries or disputed liability—may take a year or more, particularly if a lawsuit is filed. Your attorney can give you a more accurate timeline based on your specific circumstances.
+### I fell on the sidewalk outside a shop. Should I send a claim to the city or the shop?
+
+Identify the exact spot and who owned, controlled or maintained it. A sidewalk outside a shop can raise questions about both public and private responsibility. If a public entity may be involved, check its claim procedure promptly. [California Courts’ government claim guide](https://selfhelp.courts.ca.gov/small-claims/ask-for-money/government-agency).
 
 ## Buena Park Injury Lawyer Will Fight for You After a Slip and Fall Injury
 

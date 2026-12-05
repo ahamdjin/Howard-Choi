@@ -2,7 +2,7 @@
   "title": "Car Insurance Claim Denied in California: What to Do Next",
   "slug": "car-insurance-claim-denied-california",
   "published": true,
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "author": "Howard Choi",
   "metaTitle": "Car Insurance Claim Denied in California: Next Steps",
   "metaDescription": "Learn what to do after a California car insurance claim denial: check the reason, organize evidence, request reconsideration and protect deadlines.",
@@ -105,6 +105,6 @@ No. California generally requires a decision within 40 days after proof of claim
 
 Do not assume so. Check the applicable deadline independently and obtain advice about any action required to preserve the claim. Keep the complaint confirmation, but do not use its pending status as a substitute for that review.
 
-### What should I bring when asking a lawyer to review a denial?
+### The denial quotes a policy exclusion. Which version of the policy should I check?
 
-Bring the full decision, policy and endorsements, claim correspondence, original evidence and a short chronology. Include what you sent, when it was received, any release or payment, and the date of the next requested response. Identify missing documents honestly so the review can address them.
+Ask for the policy in effect on the crash date, including its declarations and endorsements. Compare the exact wording quoted in the denial with that copy and flag any fact in the letter that you dispute. A renewal issued after the collision may have different terms. [California Department of Insurance auto guide](https://www.insurance.ca.gov/01-consumers/105-type/95-guides/01-auto/auto101.cfm).

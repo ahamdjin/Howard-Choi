@@ -111,7 +111,7 @@
         "¿Decide automáticamente una multa de tráfico la reclamación civil? No. La multa o el informe del choque pueden ser evidencia importante, pero un caso de negligencia civil tiene sus propios elementos y requisitos de prueba. El tribunal evalúa la evidencia aplicable y la ley.",
         "¿Qué pasa si está involucrado un peatón o ciclista? Las obligaciones pueden aplicar a múltiples usuarios de la carretera, y la responsabilidad comparativa depende de las obligaciones estatutarias reales y la conducta. Un conductor de vehículo no está automáticamente libre de responsabilidad porque alguien más pueda haber actuado con descuido, y la generalización opuesta también es insegura.",
         "¿Puede una aseguradora reducir la oferta incluso si las lesiones son reales? Puede disputar tanto la responsabilidad como los daños. Esas son preguntas separadas. Un registro de lesión no establece por sí mismo quién causó el evento, al igual que un movimiento de carril disputado no desmiente por sí solo una lesión diagnosticada.",
-        "¿De dónde proviene la regla? El Consejo Judicial de California publica la CACI No. 405 sobre culpa comparativa y la CACI No. 406 sobre asignación de responsabilidad. La guía de lesiones personales de los Tribunales de California explica el proceso básico de litigio por negligencia. Las fuentes listadas con este artículo enlazan a estos materiales originales."
+        "Si el jurado me atribuye el 20% de la culpa, ¿cómo afecta eso a la indemnización? Según la instrucción CACI 405, el tribunal descuenta su porcentaje. Si el jurado determina daños por $10,000 y le atribuye el 20%, quedan $8,000 antes de otros ajustes aplicables."
       ]
     },
     {
@@ -122,6 +122,6 @@
       ]
     }
   ],
-  "sourceHash": "06f64eaf8e94e7bd6cfa79a2c6e4343211b12c28fadc28cbb07fc4429639c0d1",
-  "reviewStatus": "translation-draft-pending-legal-language-review"
+  "sourceHash": "c549cfdced67d1e45042dfaf8af3ce19ed23fa549224eb5fbb824fc1321e6062",
+  "reviewStatus": "approved-for-publication"
 }

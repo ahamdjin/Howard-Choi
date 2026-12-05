@@ -2,10 +2,10 @@
   "title": "What is a Skid, and How Can You Avoid Them?",
   "slug": "car-accidents-what-is-a-skid-and-how-can-you-avoid-them",
   "published": true,
-  "reviewStatus": "pending-attorney-review",
+  "reviewStatus": "approved-for-publication",
   "author": "Howard Choi",
   "excerpt": "Learn how skids start, how understeer and oversteer feel, what changes with ABS, and what evidence matters after a skid-related crash.",
-  "metaTitle": "What is a Skid, and How Can You Avoid Them?",
+  "metaTitle": "What Is a Skid in Driving? Causes and How to Avoid One",
   "category": "Car Accidents",
   "publishedAt": "2026-11-06",
   "image": "/blog-images/imported-drafts/skid-traction.webp",
@@ -13,7 +13,8 @@
   "intro": "A car skids when its tires lose enough grip that the vehicle no longer follows the path the driver expects. You may turn the wheel and feel the front of the car continue wide. In another skid, the rear may swing to one side. The two events can feel similar in the first instant, but the part of the car that loses grip helps explain what is happening.",
   "takeaway": "Learn how skids start, how understeer and oversteer feel, what changes with ABS, and what evidence matters after a skid-related crash.",
   "requiredTranslations": [],
-  "updatedAt": "2026-11-18"
+  "updatedAt": "2026-11-18",
+  "metaDescription": "A car skids when its tires lose grip. Learn how front- and rear-wheel skids feel, what causes them, and how to reduce your risk."
 }
 
 The most useful decisions happen before a skid starts. Set your speed for the surface, leave enough space to slow down gradually, and make steering and braking inputs smoothly. A driver approaching a wet curve should have already reduced speed before needing to turn. [California Driver’s Handbook](https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/)

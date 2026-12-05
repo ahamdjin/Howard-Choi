@@ -486,13 +486,13 @@ nav + .relative > .sticky.top-0.h-\[100svh\] > section {
   line-height: 1;
 }
 
-.detail-guide > section:first-child img {
+.detail-guide > section:first-child :is(figure img, img.absolute) {
   object-position: 50% 35%;
   opacity: 0.8;
 }
 
 @media (min-width: 1024px) {
-  .detail-guide > section:first-child img {
+  .detail-guide > section:first-child :is(figure img, img.absolute) {
     left: auto;
     width: 50%;
     opacity: 1;

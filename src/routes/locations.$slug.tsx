@@ -1,3 +1,4 @@
+import { englishLocationSearch } from "@/data/englishLocationSearch";
 import { experienceLocationSlugs } from "@/data/locationLocaleAvailability";
 import { getLocationExperience } from "@/data/locationExperiences";
 import LocationExperiencePage from "@/pages/locations/LocationExperiencePage";
@@ -24,9 +25,10 @@ export const Route = createFileRoute("/locations/$slug")({
     const additional = additionalLocations.find(city => city.slug === loaderData.slug);
     const experience = getLocationExperience(loaderData.slug, "en");
     const citySeo = locationGuidesEn[loaderData.slug];
+    const searchCopy = englishLocationSearch[loaderData.slug];
     const seo = buildSeo({
-      title: experience?.seoTitle ?? (additional ? additional.seoTitle ?? (additional.heading ?? additional.name + " Personal Injury & Car Accident Lawyer") + " | Howard Choi" : loaderData.slug === "anaheim" ? anaheimSeo.title : `${citySearchFocus[loaderData.slug].heading} | Howard Choi`),
-      description: experience?.seoDescription ?? (additional ? additional.seoDescription ?? additional.lead : loaderData.slug === "anaheim" ? anaheimSeo.description : citySeo.seoDescription),
+      title: searchCopy?.title ?? experience?.seoTitle ?? (additional ? additional.seoTitle ?? (additional.heading ?? additional.name + " Personal Injury & Car Accident Lawyer") + " | Howard Choi" : loaderData.slug === "anaheim" ? anaheimSeo.title : `${citySearchFocus[loaderData.slug].heading} | Howard Choi`),
+      description: searchCopy?.description ?? experience?.seoDescription ?? (additional ? additional.seoDescription ?? additional.lead : loaderData.slug === "anaheim" ? anaheimSeo.description : citySeo.seoDescription),
       path,
       alternatePath: additional ? undefined : `/ko/locations/${loaderData.slug}`,
       locale: "en-US",

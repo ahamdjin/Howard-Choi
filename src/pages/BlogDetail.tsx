@@ -113,10 +113,35 @@ const contextualArticleLinks: Record<string, { heading: string; target: string; 
     target: "rental-car-accident-california",
     paragraph: "If the rental vehicle itself was damaged in a new collision, follow [what to do after a rental car accident in California](/blogs/rental-car-accident-california) for the separate claim and damage bill.",
   },
+  "intentional-torts-california": {
+    heading: "How to organize an incident with more than one possible claim",
+    target: "intentional-infliction-of-emotional-distress-california",
+    paragraph: "If the same incident caused severe emotional distress, the [California guide to intentional infliction of emotional distress](/blogs/intentional-infliction-of-emotional-distress-california) explains what a separate claim would need to show and which records can help.",
+  },
+  "intentional-infliction-of-emotional-distress-california": {
+    heading: "How IIED differs from negligence, defamation and emotional distress damages",
+    target: "invasion-of-privacy-california",
+    paragraph: "If the conduct involved a private recording or disclosure, see the [California invasion of privacy guide](/blogs/invasion-of-privacy-california) for what to save about how the material was obtained and who received it.",
+  },
+  "invasion-of-privacy-california": {
+    heading: "Intrusion into private affairs",
+    target: "intentional-torts-california",
+    paragraph: "If the incident also involved unwanted physical contact or someone preventing you from leaving, the [California intentional torts guide](/blogs/intentional-torts-california) explains how civil battery and false imprisonment address those facts.",
+  },
   "california-personal-injury-deadlines": {
     heading: "The general rule",
     target: "intentional-infliction-of-emotional-distress-california",
     paragraph: "If the claim concerns severe distress caused by deliberate conduct, the [California guide to intentional infliction of emotional distress](/blogs/intentional-infliction-of-emotional-distress-california) explains what you would need to document and which dates to save.",
+  },
+  "california-defamation-libel-slander-basics": {
+    heading: "Libel vs. slander: What counts as defamation in California?",
+    target: "invasion-of-privacy-california",
+    paragraph: "If the issue is that someone obtained or disclosed private material, see the [California invasion of privacy guide](/blogs/invasion-of-privacy-california) for the records that can help distinguish the different claims.",
+  },
+  "blunt-force-trauma-determining-liability-in-blunt-trauma-lawsuits": {
+    heading: "Identifying the responsible parties",
+    target: "intentional-torts-california",
+    paragraph: "When the injury followed deliberate contact or a confrontation, the [California intentional torts guide](/blogs/intentional-torts-california) explains how civil assault, battery, and negligence differ.",
   },
   "does-car-insurance-follow-the-car-or-driver-california": {
     heading: "What changes if the car belongs to an employer or rental company?",

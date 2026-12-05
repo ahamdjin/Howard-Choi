@@ -2,7 +2,7 @@
   "title": "Determining Liability in Blunt Trauma Lawsuits",
   "slug": "blunt-force-trauma-determining-liability-in-blunt-trauma-lawsuits",
   "published": true,
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "author": "Howard Choi",
   "excerpt": "Learn how California blunt trauma claims address fault, medical evidence, damages, filing deadlines, and injuries from crashes, falls, assaults, and sports.",
   "metaTitle": "Determining Liability in Blunt Trauma Lawsuits",
@@ -155,13 +155,13 @@ Yes. Internal injuries can occur without obvious bruising or external bleeding. 
 
 No. A diagnosis helps establish the injury. Liability requires evidence connecting the defendant’s legally wrongful conduct to that harm. A medical explanation of how an injury occurred does not, by itself, establish who is legally responsible.
 
-### Can I pursue a claim if I was partly at fault?
+### Can the insurer blame me for a second impact during the same fall?
 
-Potentially. California comparative fault can reduce compensation according to your share of responsibility. You must still prove the claim. Questions about causation, damages, and insurance coverage may remain even after fault percentages are determined.
+Ask which action the insurer believes contributed to your injury. A second impact can explain the injury pattern without showing that you acted carelessly. California’s comparative-fault instruction asks whether your negligence contributed to the harm. [California jury instruction on comparative fault](https://www.justia.com/trials-litigation/docs/caci/400/405/).
 
-### What should I bring to an initial legal consultation?
+### Which records connect a blunt-force injury to the impact that caused it?
 
-Bring available reports, photographs, witness information, medical records, bills, insurance correspondence, and wage-loss documents. A short chronology can help explain the incident, treatment, and ongoing limitations. Do not delay seeking advice because some records are missing.
+Start with the earliest account of the impact and the first examination. For example, a witness may remember where the seat belt struck you, while the emergency department recorded tenderness in that same area. Keep both records and tell your clinician about any earlier injury there. [California Courts’ personal injury guide](https://selfhelp.courts.ca.gov/civil-lawsuit/personal-injury).
 
 ### Will a settlement cover future medical care?
 
@@ -171,6 +171,6 @@ That depends on the agreement. A settlement release may resolve future claims ar
 
 A two-year period often applies to California personal injury claims, but exceptions and earlier claim requirements can apply. Public-entity involvement, delayed discovery, age, and the type of claim can affect the deadline. Obtain an individualized assessment promptly.
 
-### Does every blunt trauma claim go to trial?
+### The scan confirms a fracture. Why is the insurer still asking how the impact happened?
 
-No. Some claims settle before a lawsuit is filed. Others settle during litigation. Whether trial becomes necessary depends on disputed facts, legal issues, and settlement positions. Neither a settlement nor a favorable verdict can be guaranteed.
+The scan shows the fracture. A photograph of the damaged door, a witness who saw it strike you, or a treating clinician’s explanation can help connect it to this incident. Keep the original files and distinguish what you remember from what someone later told you.

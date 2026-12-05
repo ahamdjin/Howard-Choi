@@ -206,3 +206,13 @@ When you call Buena Park Injury Lawyer, you’re not just hiring a lawyer. You�
 If a driver, road defect, or insurance dispute is involved, use the [bicycle crash evidence guide](/blogs/california-bicycle-accident-evidence-and-insurance) to identify the records that fit what happened. Start with your route, the crash location, and any video that may be overwritten.
 
 For the underlying rules, see [California Courts: personal injury cases](https://selfhelp.courts.ca.gov/civil-lawsuit/personal-injury) and [government claim requirements](https://selfhelp.courts.ca.gov/civil-lawsuit/government-claim).
+
+## Questions after a California bicycle crash
+
+### A parked driver opened a door into my bike lane. What details will matter?
+
+Record which door opened, where the car was parked and the space available to pass. A witness who saw when the door opened may answer a question that a photo of a bent wheel cannot. [California DMV’s bicyclist safety guide](https://www.dmv.ca.gov/portal/driver-education-and-safety/special-interest-driver-guides/bicyclists-pedestrians/).
+
+### Should I let the bike shop straighten the wheel before the insurer sees it?
+
+Photograph both sides of the bike and the damaged parts first. Ask the shop for a written estimate and whether it can retain parts it removes. Discuss inspection with the insurer before authorizing repairs, and keep the work order with the original photographs.

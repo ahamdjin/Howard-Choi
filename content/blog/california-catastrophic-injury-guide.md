@@ -255,21 +255,21 @@ Keep current treatment bills together and make a separate list of recommended eq
 
 Catastrophic injuries are severe injuries that result in long-term or permanent disability, disfigurement, or significant disruption to a person’s ability to work or engage in normal life activities. Common examples include traumatic brain injuries (TBI), spinal cord injuries resulting in paralysis, severe burns, amputations, and organ damage. These injuries typically require prolonged hospitalization, multiple surgeries, extensive rehabilitation, and often lifelong care or assistive devices.
 
-### What is considered a catastrophic injury for health insurance?
+### My discharge papers say “catastrophic injury.” Does that mean insurance will pay for inpatient rehabilitation?
 
-For health insurance purposes in California, catastrophic injuries are defined by their severity, lasting physical or cognitive impact, and substantial medical costs. Health insurance policies may have specific language, but generally include: traumatic brain injuries, spinal cord injuries resulting in paralysis, severe burns covering large portions of the body, loss of limbs, multiple fractures with lasting impairment, and severe organ damage. The key factor is whether the injury causes permanent impairment and requires extensive, ongoing medical treatment or lifelong care.
+The label alone does not tell you which facility, length of stay or services your plan will cover. Ask the plan for the rehabilitation benefit, network requirements and any prior authorization decision in writing. Compare that decision with the discharge recommendation. [HealthCare.gov’s summary of benefits and coverage](https://www.healthcare.gov/glossary/summary-of-benefits-and-coverage/).
 
 ### Is a broken arm considered a catastrophic injury?
 
 A standard broken arm is generally not considered a catastrophic injury. While painful and temporarily debilitating, most broken arms are treatable with expected full recovery and do not result in lifelong impairment. Catastrophic injuries, by definition, cause permanent loss of function, severe disfigurement, or enduring disability. However, a complex fracture that results in permanent nerve damage, loss of mobility, or requires amputation could potentially qualify as catastrophic depending on the long-term outcome.
 
-### Does a catastrophic injury settlement cover pain and suffering?
+### If I can no longer dress or bathe independently, how do I document that loss beyond the medical bills?
 
-Yes. Catastrophic injury settlements in California routinely include compensation for pain and suffering as part of “non-economic damages.” This covers the physical pain, emotional distress, anxiety, depression, PTSD, and loss of enjoyment of life caused by the injury. Because catastrophic injuries result in profound, lifelong impacts, pain and suffering damages can be substantial—often representing a significant portion of the total settlement. California law allows for these damages, and they are a standard component of catastrophic injury cases.
+Describe which tasks you could do before the injury and the help you need now. Therapy assessments, a caregiver’s observations and dated examples can document limitations that a bill alone cannot show. Keep paid assistance costs separately. The scope and amount of a settlement depend on the claim and release. [California Courts’ personal injury guide](https://selfhelp.courts.ca.gov/civil-lawsuit/personal-injury).
 
-### How do I choose a law firm for a catastrophic injury case?
+### How can we document the help someone now needs at home after a disabling injury?
 
-Look for a firm with proven experience handling catastrophic injury cases specifically, not just general personal injury. These cases involve complex medical evidence, life care planning, and high-stakes negotiations with insurance companies. Ask about their track record with similar cases, whether they have relationships with medical and economic experts, and if they’re prepared to go to trial if necessary. A good catastrophic injury firm should work on contingency (no fee unless you win) and offer a free initial consultation to evaluate your case.
+Record the task, who performs it and how often it is needed. For example, distinguish help transferring from bed each morning from a weekly ride to therapy. Keep the discharge plan and ask the treating team which tasks are expected to continue. [California Courts’ personal injury guide](https://selfhelp.courts.ca.gov/civil-lawsuit/personal-injury).
 
 ## Get the Legal Support You Deserve
 

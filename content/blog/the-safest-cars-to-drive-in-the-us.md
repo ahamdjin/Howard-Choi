@@ -2,7 +2,7 @@
   "title": "The Safest Cars to Drive in The US",
   "slug": "the-safest-cars-to-drive-in-the-us",
   "published": true,
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "author": "Howard Choi",
   "excerpt": "Compare vehicle safety ratings, explore nine major brands, and learn what to check before buying a car and what to do after a California crash.",
   "metaTitle": "The Safest Cars to Drive in The US",
@@ -139,9 +139,9 @@ For a crash involving injuries, our [car accident practice page](/practice-areas
 
 ## Frequently asked questions
 
-### Which car brand is safest overall?
+### Do five stars for one model year carry over to the same car after a redesign?
 
-There is no reliable brand-wide answer. Compare the exact model, year, configuration, and equipment. Vehicles from the same manufacturer can have different test results, and older awards may reflect different testing requirements.
+Look up the year, model and body style you are considering. A rating on a listing may describe a different configuration. If the exact vehicle has no published rating, use the test information available for it and check its recall history separately. [NHTSA ratings lookup](https://www.nhtsa.gov/ratings).
 
 ### Is a five-star NHTSA rating the same as an IIHS award?
 
@@ -159,6 +159,6 @@ No. Assistance systems may not detect or respond to every hazard. Follow the veh
 
 Confirm the award year, required equipment, and any build-date restriction. Review the vehicle’s condition and repair history, then check its VIN for open recalls. Recall status is separate from crash-test performance.
 
-### Can I pursue a California injury claim if I was partly at fault?
+### Can I compare a five-star sedan with a five-star SUV for frontal crash protection?
 
-Potentially. Comparative fault may reduce recoverable damages, but it does not establish entitlement to payment. Evidence, injuries, coverage, and filing requirements still matter. Obtain advice about your circumstances rather than relying on a general deadline or an assumption about compensation.
+Check the class and curb weight first. NHTSA limits comparisons of frontal and overall scores to vehicles in the same class within 250 pounds of each other. Side-crash and rollover ratings can be compared across classes. [NHTSA’s vehicle ratings guide](https://www.nhtsa.gov/ratings).

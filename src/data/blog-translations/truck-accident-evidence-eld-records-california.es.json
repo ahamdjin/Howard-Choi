@@ -125,7 +125,7 @@
       "paragraphs": [
         "¿Puede exigir el registro ELD directamente al conductor en la escena? Puede preguntar qué información existe, pero el acceso y las obligaciones de preservación están gobernados por la ley aplicable y el procedimiento. Nunca acceda a la cuenta electrónica o equipo de otra parte sin autorización.",
         "¿Establece la póliza de seguro del camión el valor de una lesión? No. La cobertura, la responsabilidad legal, la causalidad médica y los daños apoyados son preguntas separadas. Múltiples capas de pólizas pueden ser relevantes pero deben confirmarse, no adivinarse.",
-        "¿Qué fuentes originales respaldan esta discusión? Las preguntas frecuentes técnicas sobre ELD de la FMCSA, su orientación sobre retención de ELD de seis meses, el resumen de las reglas de horas de servicio y la orientación federal sobre registros de mantenimiento de transportistas motorizados. Esos enlaces de fuente acompañan a esta guía para revisión independiente."
+        "¿El registro electrónico muestra exactamente dónde estaba el camión al chocar? La ubicación se registra a intervalos y cuando ocurren ciertos eventos. Si el choque ocurrió entre anotaciones, compare el registro con el video con hora y el croquis antes de situar el camión en un carril. [Datos del registro según la FMCSA](https://www.fmcsa.dot.gov/hours-service/elds/eld-functions-faqs)."
       ]
     },
     {
@@ -136,6 +136,6 @@
       ]
     }
   ],
-  "sourceHash": "30825f552cf077e780f3e76fcc00e7457170c90fc1e77ddc2e6635a6d1188036",
-  "reviewStatus": "translation-draft-pending-legal-language-review"
+  "sourceHash": "160f74c6bf75273f098537f33a14cf766a2e446ee13de67c332f4423789547f3",
+  "reviewStatus": "approved-for-publication"
 }

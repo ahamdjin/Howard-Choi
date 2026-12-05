@@ -96,3 +96,46 @@ body.inner-site-page main :is(section,nav,figure)[class*="border-t"],body.inner-
 .site-typography .editorial-reading-content .editorial-reading-section__body { max-width: none; }
 .site-typography .editorial-reading-section__body > p { max-width: 76ch; }
 .site-typography .editorial-reading-section > .editorial-reading-section__intro { max-width: 84ch; }
+
+.detail-counsel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 1.6rem;
+  padding-top: 1rem;
+  border-top: 1px solid currentColor;
+  color: inherit;
+  font: 500 .8rem/1.65 Inter,sans-serif;
+}
+.detail-hero--split .detail-counsel img {
+  position: static;
+  width: 48px;
+  height: 48px;
+  flex: none;
+  object-fit: cover;
+  border-radius: 50%;
+  opacity: 1;
+}
+.site-typography .editorial-reading-section + .editorial-reading-section {
+  border-top: 1px solid #d6cabc !important;
+}
+.site-typography .editorial-reading-section__kicker { color: #725139; }
+
+.consultation-card__person { display: flex; align-items: center; gap: 12px; }
+.consultation-card__person img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+.site-typography .consultation-card .consultation-card__phone {
+  background: transparent;
+  color: #f4ebdf;
+  justify-content: center;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.site-typography .consultation-card small { margin-top: 0; }
+.site-typography .editorial-reading-section--warm {
+  background: #f0ebe2;
+  padding-inline: clamp(1rem,3vw,2.5rem);
+  border-radius: 4px;
+}
+@media (min-width:1024px) {
+  .site-typography :is(.article-reading-tools,.editorial-reading-rail__inner) { overflow-y: auto; scrollbar-width: thin; }
+}

@@ -2,7 +2,7 @@
   "title": "Buena Park Wrongful Death Attorney",
   "slug": "buena-park-wrongful-death-attorney",
   "published": true,
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "author": "Howard Choi",
   "excerpt": "Understand who may bring a California wrongful death claim, what evidence to preserve, and how a Buena Park attorney can help a family evaluate its options.",
   "metaTitle": "Buena Park Wrongful Death Lawyer | Wrongful Death Claims",
@@ -103,6 +103,6 @@ Criminal and civil proceedings address different questions. Ask counsel about th
 
 Tell counsel as early as possible. Public entity claims can have separate notice rules and shorter deadlines.
 
-### Can I speak with a lawyer before receiving every record?
+### Do we have to wait for the coroner’s final report before discussing a Buena Park death?
 
-Yes. Bring what you have, identify what is missing, and note any approaching response dates. A lawyer can help prioritize the records that are likely to matter. You can [request a consultation](/contact) with the records currently available.
+You can start with the date of death, the investigating agency and its case number. Identify what is still pending. If a government vehicle or property was involved, check the claim deadline while the investigation continues. [California Courts’ deadline guide](https://selfhelp.courts.ca.gov/civil-lawsuit/statute-limitations).

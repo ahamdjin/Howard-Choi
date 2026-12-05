@@ -2,7 +2,7 @@
   "title": "Who Is at Fault in an Unsafe Lane Change Accident in California?",
   "slug": "unsafe-lane-change-accident-fault-california",
   "published": true,
-  "reviewStatus": "pending-attorney-review",
+  "reviewStatus": "approved-for-publication",
   "author": "Howard Choi",
   "metaTitle": "Who Is at Fault in an Unsafe Lane Change Accident in California?",
   "metaDescription": "Learn how California Vehicle Code 22107 applies to lane changes and what video, lane markings, witness accounts and vehicle damage can establish.",
@@ -84,6 +84,6 @@ Yes, if their observations address a disputed fact. A person who saw the approac
 
 An adjuster’s allocation states the company’s position. Ask for its explanation and what evidence would address the point in dispute. Preserve any proposed agreement or release before responding. The [insurance adjuster guide](/blogs/what-is-an-insurance-adjuster-car-accident) explains how to identify who is evaluating the claim and how to keep a record of the conversation.
 
-### What should I bring to a first conversation about a sideswipe?
+### Can scrape marks alone show which driver crossed the lane line?
 
-Bring the original footage, photos labeled by vehicle, the collision report if available, witness details and your diagram. Include insurer correspondence, repair information and records of injury or missed work if relevant. If you have been discharged and are unsure whom to call next, see [how to arrange follow-up care after a crash](/blogs/what-doctor-to-see-after-car-accident-california). Flag any recording that might soon be erased. The [Buena Park car accident page](/practice-areas/car-accidents) explains how those records fit into the wider review of an injury claim.
+They can show where two vehicles touched. To establish which vehicle moved, look for a recording that shows the lane markings before contact, or a witness who saw both vehicles approaching. Photograph the full side of each vehicle as well as the scrape.

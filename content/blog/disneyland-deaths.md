@@ -259,6 +259,6 @@ Yes. A woman in her 60s died after a reported medical emergency in October 2025.
 
 Yes. Permanent amusement rides in California are subject to safety requirements, including inspections, maintenance records, and specified incident reporting procedures.
 
-### Can a family bring a wrongful death claim?
+### Does a report of a death at Disneyland establish that a ride caused it?
 
-A family may have legal options if there is evidence that negligence or another legally wrongful act caused the death. Whether a claim is possible depends on the circumstances and California law.
+No. Check what the report actually establishes: the location, the cause of death, or a finding about how a ride operated. A medical event on park grounds and a documented ride malfunction support different conclusions. Look for the investigating agency’s findings before attributing a death to an attraction. [Cal/OSHA Amusement Ride and Tramway Unit](https://www.dir.ca.gov/dosh/ARoffices.htm).

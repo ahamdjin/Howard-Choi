@@ -2,7 +2,7 @@
   "title": "California’s Minimum Speed Law",
   "slug": "californias-minimum-speed-law",
   "published": true,
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "author": "Howard Choi",
   "excerpt": "Learn how California’s minimum speed law works, when slower driving is justified, and what to consider if you receive a citation or are involved in a crash.",
   "metaTitle": "California’s Minimum Speed Law",
@@ -150,6 +150,6 @@ Maintain control, communicate your intentions, and reach a safe location if poss
 
 Not automatically. Following distance, visibility, braking, and each driver’s conduct still require investigation. Preserve footage, photographs, witness details, and relevant records so responsibility can be assessed from the evidence.
 
-### What should I bring to a lawyer reviewing my citation?
+### I slowed down because my engine lost power. Which records could explain a minimum-speed citation?
 
-Bring the citation, court notices, your written account, footage, photographs, and witness details. Include repair or towing records if mechanical trouble contributed. Ask about deadlines, procedures, fees, and realistic outcomes. An assessment should not promise dismissal before reviewing the facts.
+Keep the tow receipt and the mechanic’s findings with the citation. Record where the problem started, whether there was a safe turnout and whether traffic backed up. California’s minimum-speed rule makes allowances when reduced speed is necessary for safe operation. [California Vehicle Code section 22400](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22400.&lawCode=VEH).

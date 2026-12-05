@@ -2,7 +2,7 @@
   "title": "What Happens If You Drive Without a License in California (2026 Guide)",
   "slug": "what-happens-if-you-drive-without-a-license-california",
   "published": true,
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "author": "Howard Choi",
   "metaTitle": "What Happens If You Drive Without a License in California?",
   "metaDescription": "What happens if you drive without a license in California? Learn penalties, impound rules, and what to do after a ticket or crash. Free case review.",
@@ -15,7 +15,6 @@
   "takeaway": "Understand California license violations, court and impound records, separate insurance questions, and practical steps after a citation or collision.",
   "requiredTranslations": [],
   "updatedAt": "2026-11-12",
-  "reviewedBy": "howard-choi",
   "reviewConfirmationDate": "2026-11-15"
 }
 
@@ -146,49 +145,25 @@ For general traffic ticket guidance, the California Courts Self-Help Center is t
 
 ## Frequently Asked Questions
 
-### Is driving without a license a felony in California?
+### I had a valid license but left it at home. Which charge appears on the ticket?
 
-No. Driving without a license under § 12500 is never a felony on its own. It’s punishable as either an infraction (up to $250 base fine) or a misdemeanor (up to 6 months in county jail and a $1,000 fine). Felony charges only arise through related laws like vehicular manslaughter, hit-and-run causing injury, or fraudulent license use.
+Look for Vehicle Code section 12951(a), which concerns carrying a valid license, or section 12500(a), which concerns driving without a valid license. Check the violation listed and the court’s proof-of-correction instructions. Getting licensed later is different from showing your license was valid on the stop date. [California Courts’ traffic guide](https://selfhelp.courts.ca.gov/traffic).
 
-### What is the maximum fine for a first conviction of driving without a valid driver’s license?
+### My teenager has a permit and was driving alone. Is that the same as never having a license?
 
-The statutory maximum is $250 as an infraction or $1,000 as a misdemeanor. With penalty assessments and court fees included, the total must be checked against the current court schedule and case notice. A statutory maximum and a scheduled bail amount are not interchangeable.
+Bring the permit, its restrictions and the citation to the court or counsel. Driving beyond permit restrictions and never having a permit are different facts. Use the charge and appearance instructions on the notice to determine how to respond. [DMV instruction permits](https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/instruction-permits/).
 
-### Can you drive without a license in California?
+### Can I tell what I owe from the dollar amount listed online for an unlicensed-driving ticket?
 
-No. California law requires every driver on a California highway to hold a valid driver’s license. Limited exceptions apply to non-residents with valid out-of-state or international licenses, drivers on private property, and certain government and farm equipment operators. New California residents have 10 days to obtain a California license.
+Use the issuing court’s notice. Confirm the code section, whether an appearance is required and any applicable assessments. A quoted base fine does not tell you the total or whether this particular charge can be corrected. [California Courts’ traffic guide](https://selfhelp.courts.ca.gov/traffic).
 
-### How much is a no-license ticket in California?
+### The police towed my car. Does paying the traffic ticket release it?
 
-For a § 12500 charge filed as an infraction, obtain the current scheduled amount and any applicable assessments from the court. Charged as a misdemeanor, the total typically runs $1,500 to $2,500. A § 12951 ticket for not carrying your license is dismissed on a $25 transaction fee if you bring a valid license to court.
+Contact the agency named on the impound notice for its release or hearing procedure. The tow yard can identify storage charges and what paperwork it requires. Keep the citation and tow notice together, but track their deadlines separately.
 
-### Is it illegal to drive without your driver’s license on your person?
+### Can someone without proof of lawful presence apply for a California driver’s license?
 
-Yes, but it’s a minor “fix-it” infraction. The maximum base fine is $250, and the court must dismiss the charge if you produce a license that was valid at the time of arrest. The administrative cost is a $25 transaction fee. This is different from § 12500, which applies when there’s no valid license at all.
-
-### What happens if you get caught driving without a license under 18 in California?
-
-A minor cited for driving without ever having been licensed is typically heard in juvenile traffic court. The vehicle can be impounded for 30 days. The DMV can delay license eligibility for up to one year. The parent who signed the license application is jointly liable for negligent driving damages, and a parent who permits an unlicensed minor to drive is liable even without signing any DMV paperwork.
-
-### What happens if a minor is caught driving without a license in California?
-
-The minor is cited under § 12500, and the case is heard in juvenile court. Penalties can include fines, community service, probation, and delayed license eligibility through the DMV. The vehicle can be impounded for 30 days. Parents face civil liability under §§ 17707, 17708, and Civil Code § 1714.1, and may also face negligent entrustment claims if they provided vehicle access to an unlicensed minor.
-
-### What happens if you get pulled over without a license under 18?
-
-Officers cannot stop a vehicle solely to check provisional license restrictions, but if a minor is stopped for another reason and cannot produce a license, they can be cited under § 12500, and the vehicle impounded. The minor must appear in juvenile traffic court.
-
-### Will my car be impounded if I drive without a license?
-
-It can be, for up to 30 days. Recovery costs typically range from $1,500 to $2,500, including tow, storage, and administrative fees. Under the federal court ruling in Brewster v. Beck, continued impoundment can raise constitutional questions once the justification for keeping the vehicle has ended, so legal owners often have earlier release rights than the 30-day rule suggests.
-
-### Can undocumented immigrants drive in California?
-
-Yes. Under AB 60, the DMV issues “Federal Limits Apply” driver’s licenses to applicants who can’t prove federal lawful presence but meet California’s other licensing requirements. The DMV has issued over one million AB 60 licenses since the program launched in 2015. California law also prohibits peace officers from detaining or arresting a driver solely on the belief that the driver is unlicensed, unless the officer has reasonable cause to believe the driver is under 16.
-
-### Did California change the laws on driving without a license in 2026?
-
-No. The substantive penalty structure has not changed in 2024, 2025, or 2026. For the current classification, consult the statute and the actual charge rather than an uncited summary of a bill.
+Yes. California’s AB 60 application process is available to eligible residents who cannot provide proof of legal presence. Applicants must establish identity and California residency and meet licensing requirements. Applying does not itself authorize driving. [DMV’s AB 60 application guide](https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/assembly-bill-ab-60-driver-licenses/).
 
 ## When Driving Without a License Becomes a Bigger Problem
 

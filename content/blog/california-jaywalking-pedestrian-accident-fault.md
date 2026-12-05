@@ -3,7 +3,7 @@
   "slug": "california-jaywalking-pedestrian-accident-fault",
   "published": true,
   "author": "Howard Choi",
-  "reviewStatus": "pending-attorney-review",
+  "reviewStatus": "approved-for-publication",
   "metaTitle": "Jaywalking in California: Who Is at Fault After a Pedestrian Crash?",
   "metaDescription": "Learn how California crossing rules, unmarked crosswalks, visibility and comparative fault affect an injury claim when a pedestrian is accused of jaywalking.",
   "excerpt": "Learn how California crossing rules, unmarked crosswalks, visibility and comparative fault affect an injury claim when a pedestrian is accused of jaywalking.",
@@ -79,6 +79,6 @@ No. Some intersections have unmarked crosswalks. Record the layout of the sidewa
 
 Tell the person asking which part you remember and where the gap begins. A companion, independent witness or recording may help establish the missing sequence. Keep accounts from other people separate from your own memory. When you later review footage, note that the new detail came from the recording. You can still describe your injuries and care even when the crossing itself is uncertain.
 
-### What should my family bring to a first conversation?
+### What can my family document if I cannot remember crossing the street?
 
-Bring the event number if available, any notice from an insurer, witness contacts, and a brief description of the crossing and current needs. A map with the start point and direction marked can help even if the distances are approximate. Identify which materials you already have and which are still pending. Our [California pedestrian accident guide](/blogs/california-pedestrian-accident-guide) covers the wider claim process beyond the crossing issue.
+Ask witnesses to identify the curb you left, the direction you were walking and which signal they could see. Keep their accounts separate. A photograph taken later can show the intersection layout, but record when it was taken so it is clear whether it shows the lighting at the time of the crash.

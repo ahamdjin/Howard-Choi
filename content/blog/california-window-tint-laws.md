@@ -2,7 +2,7 @@
   "title": "California Tint Laws (2026) | Is Your Window Tint Legal?",
   "slug": "california-window-tint-laws",
   "published": true,
-  "reviewStatus": "approved",
+  "reviewStatus": "approved-for-publication",
   "author": "Howard Choi",
   "metaTitle": "California Window Tint Laws 2026: Legal VLT Limits Explained",
   "metaDescription": "California requires 70% VLT on front windows but allows any darkness on rear windows. Learn the legal limits, medical exemptions, and penalties for illegal tint.",
@@ -15,7 +15,6 @@
   "takeaway": "Understand California tint requirements, film versus finished-window transmission, installation records, medical exceptions, and post-crash evidence.",
   "requiredTranslations": [],
   "updatedAt": "2026-11-12",
-  "reviewedBy": "howard-choi",
   "reviewConfirmationDate": "2026-11-15"
 }
 
@@ -160,27 +159,27 @@ For the most accurate, current fee schedules, check the California Courts site.
 
 ## FAQ: Common Tint Questions
 
-### Is 35% tint legal in California?
+### Does a 35% film label make it legal on my front side windows?
 
-On the front side windows? No. 35% is significantly darker than the 70% limit. On the back windows? Yes, 35% is perfectly legal.
+No. The front side windows have a specific exception for qualifying clear material. The film has its own light-transmission requirement, and the film plus original glass must meet a separate finished-window standard. A rear-window installation does not establish that the same film is lawful in front. [California Vehicle Code section 26708](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=26708.&lawCode=VEH).
 
-### Is ceramic tint legal?
+### The installer calls the film ceramic. What should the certificate tell me?
 
-Yes. “Ceramic” refers to the technology of the film, not the darkness. Ceramic tint is actually great for California because it blocks a huge amount of heat (infrared light) even at very light shades. You can have a legal 70% ceramic tint that blocks more heat than a cheap 5% dyed tint.
+Ceramic describes the product, not its legal status. Ask for the material identification and the installer’s certificate of compliance for the front side windows. Check the light-transmission requirements for both the material and the finished window. [California Vehicle Code section 26708](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=26708.&lawCode=VEH).
 
 ### Can I tint my front windshield?
 
 Check the topmost-windshield conditions in section 26708(c), including the specified measurement from the driver’s seat. A medical-material exception is separate and should not be treated as permission for an ordinary dark windshield film.
 
-### Does California really enforce tint laws?
+### If I have qualifying clear film on my front side windows, where should I keep the certificate?
 
-Yes. Enforcement varies by city and county, but the California Highway Patrol (CHP) is known for being strict about front window tint. It is an easy reason for them to initiate a traffic stop.
+The front-side-window exception requires the driver to have the qualifying installer or manufacturer certificate in their possession while driving. Ask for the signed certificate when the film is installed. A sales receipt alone may omit the information the statute requires. [California Vehicle Code section 26708](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=26708.&lawCode=VEH).
 
 ## The Bottom Line
 
 California tint laws are actually pretty simple once you strip away the confusion.
 
-Keep the front windows light (basically clear), and you can do whatever you want with the back windows.
+Check each window separately. Rear glazing is subject to different conditions, including a mirror requirement for material on the rear window.
 
 If you are going to tint your car, your best bet is to invest in high-quality ceramic tint. It gives you the heat rejection you need for the California summer without forcing you to go dark on the front windows and risk a ticket.
 

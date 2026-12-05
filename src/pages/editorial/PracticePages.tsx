@@ -160,12 +160,12 @@ const practiceEnhancements: Record<string, PracticeEnhancement> = {
     ],
   },
   "rideshare-accidents": {
-    fromAttorney: "Screenshot your trip before you do anything else. I know that sounds like a strange first instruction after a crash. But people spend weeks getting bounced between the driver's insurer and the rideshare company's, and it usually comes down to what the app said at the moment of impact, which nobody thought to capture.",
+    fromAttorney: "Once you are safe and urgent medical needs have been addressed, save the trip receipt. If two insurers give different answers, ask each one which trip stage it used and what record supports that decision.",
     headings: { understand: "The question only rideshare cases have.", issues: "Where Uber and Lyft claims stall.", value: "What a rideshare claim can cover.", insurance: "App status decides the coverage." },
     damages: ["Medical treatment and future care", "Lost wages and diminished earning capacity", "Pain, limitations, and disruption to everyday life", "Other accident-related economic losses supported by the record"],
     deadlineNote: "California injury deadlines still apply, but a rideshare case has another time-sensitive issue: preserving the trip and app-status record. Screenshots, receipts, driver information, and the status of the ride at the time of impact can help identify which insurance layer needs to be evaluated.",
     faqs: [
-      ["Why does the driver's app status matter?", "California's transportation-network-company insurance requirements change depending on whether the driver is waiting for a request, has accepted a trip, or is transporting a passenger. The exact facts determine which coverage should be reviewed."],
+      ["Why does the driver's app status matter?", "An accepted ride triggers commercial liability coverage even before pickup. Whether a passenger was inside also matters if another driver caused the crash and lacked sufficient insurance. Save the acceptance, pickup and drop-off times alongside the time of impact."],
       ["What if I was a passenger in the Uber or Lyft?", "Passenger claims still require evidence of the crash and injury, but the rideshare trip record can make the insurance analysis different from an ordinary private-vehicle collision."],
       ["What if another driver caused the rideshare crash?", "A third-party driver may be primarily responsible while rideshare-related coverage may still need to be examined. The correct analysis depends on the driver status, available policies, and the facts of the collision."],
     ],
@@ -203,7 +203,7 @@ const practiceEnhancements: Record<string, PracticeEnhancement> = {
     damages: ["Loss of financial support and household contributions", "Funeral and burial-related losses where recoverable", "Loss of companionship, care, and guidance", "Other losses available under California wrongful-death law based on the relationship and facts"],
     deadlineNote: "Wrongful-death deadlines depend on the underlying facts, defendants, and applicable law. California's civil statutes identify who may bring a wrongful-death action, while separate timing rules can apply to the lawsuit or an earlier government claim. The deadline should be checked from the specific date and parties involved.",
     faqs: [
-      ["Who can bring a wrongful-death claim in California?", "California law identifies categories of people who may have standing to bring a wrongful-death action. The analysis depends on the family relationship and circumstances, so eligibility should be checked before assuming who can file."],
+      ["Who can bring a wrongful-death claim in California?", "A surviving spouse, registered domestic partner or child may qualify. Other relatives may qualify through inheritance or dependency rules. Tell the lawyer about children from earlier relationships and any relatives who depended on the person who died."],
       ["Is wrongful death the same as a survival action?", "No. They address different legal losses. A wrongful-death claim generally focuses on losses suffered by eligible family members, while a survival claim can involve claims that belonged to the person who died."],
       ["What evidence matters in a fatal-accident case?", "Responsibility evidence remains central, along with insurance, medical and death records, financial-support information, household contributions, family relationships, and other evidence needed to explain the loss."],
     ],
