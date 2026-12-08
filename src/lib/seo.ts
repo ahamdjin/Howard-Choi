@@ -214,7 +214,7 @@ export const articleJsonLd = ({
       "@id": `${SITE_URL}/#${author.id}`,
       name: author.name,
       url: absoluteUrl(authorProfilePath(author, language)),
-      image: absoluteUrl(author.image),
+      image: author.image ? absoluteUrl(author.image) : undefined,
       jobTitle: author.role[language],
       description: author.bio[language],
       sameAs: author.sameAs,

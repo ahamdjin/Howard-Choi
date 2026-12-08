@@ -71,7 +71,7 @@ California hospitals must maintain financial-assistance policies for qualifying 
 
 ## Understand a proposed medical lien before signing
 
-A provider may propose an agreement involving payment from a later recovery. Read the actual terms rather than treating the word “lien” as a promise that treatment is free. Ask how charges are calculated, whether insurance will be billed, and what you could owe if the claim produces less money than expected or no recovery.
+A provider may propose an agreement involving payment from a later recovery. Read the actual terms rather than treating the word “lien” as a promise that treatment is free. Ask how charges are calculated, whether insurance will be billed, and what you could owe if the claim produces less money than expected or no recovery. If you are asked to sign away part of a future recovery, see [how medical liens affect a California injury settlement](/blogs/medical-liens-california-injury-settlements).
 
 Ask for a copy before agreeing. Identify which provider, services and dates it covers and whether other offices would require separate agreements. Compare it with available insurance and financial-assistance options. Have the legal consequences reviewed if the language or potential obligation is unclear.
 

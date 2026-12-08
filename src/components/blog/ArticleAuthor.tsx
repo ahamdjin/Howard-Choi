@@ -18,7 +18,7 @@ export function ArticleAuthorBio({ slug, locale }: Props) {
   return <aside aria-label={labels[locale].about} className="article-author-bio mt-10 rounded-[3px] bg-[#e9e6e1] p-7 md:p-8">
     <p className="text-xs font-medium uppercase">{labels[locale].about}</p>
     <div className="mt-4 flex items-start gap-4">
-      <img {...responsiveImageProps(author.image, "64px")} src={author.image} alt={author.name} width={64} height={64} loading="lazy" decoding="async" className="h-16 w-16 shrink-0 rounded-full object-cover" />
+      {author.image && <img {...responsiveImageProps(author.image, "64px")} src={author.image} alt={author.name} width={64} height={64} loading="lazy" decoding="async" className="h-16 w-16 shrink-0 rounded-full object-cover" />}
       <div className="min-w-0">
         <Link to={authorProfilePath(author, locale)} rel="author" className="font-medium underline underline-offset-4">{author.name}</Link>
         <div className="mt-1 text-sm text-foreground/70">{author.role[locale]}</div>

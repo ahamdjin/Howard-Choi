@@ -71,7 +71,7 @@ If your insurer did not recover the deductible, find out whether it closed the m
 
 ### When more than one payer wants money back
 
-Medical bills paid by an auto insurer, a health plan, or another benefit can raise different repayment issues. Ask each payer to identify the policy, agreement or rule it relies on and the payments it wants repaid. Compare those payments with the provider’s ledger. A request from a health plan should not be added to a vehicle deductible worksheet. Keep the amounts and their supporting documents together by payer so any overlap is visible before a settlement is distributed.
+Medical bills paid by an auto insurer, a health plan, or another benefit can raise different repayment issues. Ask each payer to identify the policy, agreement or rule it relies on and the payments it wants repaid. Compare those payments with the provider’s ledger. A request from a health plan should not be added to a vehicle deductible worksheet. Keep the amounts and their supporting documents together by payer so any overlap is visible before a settlement is distributed. For a provider or Medi-Cal demand, see [how to compare a medical lien with your itemized statement](/blogs/medical-liens-california-injury-settlements).
 
 ## Put four questions in your next status request
 

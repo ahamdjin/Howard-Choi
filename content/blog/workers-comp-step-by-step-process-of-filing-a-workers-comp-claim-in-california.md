@@ -20,7 +20,7 @@ Start with the reporting and filing steps below. Treatment, disability payments,
 
 ## Is this a workers' compensation claim or a personal injury claim?
 
-This article explains how to file a workers' compensation claim in California. That process includes the DWC 1 claim form and communication with the employer and claims administrator. The [California Division of Workers' Compensation filing instructions](https://www.dir.ca.gov/dwc/FileAClaim.htm) explain where that form goes and why you should keep a completed copy.
+This article explains how to file a workers' compensation claim in California. That process includes the DWC 1 claim form and communication with the employer and claims administrator. The [California Division of Workers' Compensation filing instructions](https://www.dir.ca.gov/dwc/FileAClaim.htm) explain where that form goes and why you should keep a completed copy. If another crew operated the equipment, see [what to document after a California construction accident](/blogs/california-construction-accident-claims).
 
 If you meant “how to file a personal injury claim in California” after a road collision, a fall or another injury, start with the [general personal injury filing walkthrough](/blogs/california-personal-injury-guide). Sending a workplace claim form is not the same as notifying another person's insurer or starting a civil lawsuit. If a work injury also involved a different business or driver, keep that person's details and identify both possible processes during the consultation. Do not assume that an employer's incident report completes every claim or protects every deadline.
 

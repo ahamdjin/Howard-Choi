@@ -87,7 +87,7 @@ Personal injury law allows you to seek financial compensation when another perso
 
 ## Common Types of Personal Injury Cases
 
-Personal injury law covers a wide range of incidents where someone’s negligence causes bodily injury and financial loss. These are some of the most common and often most life-altering cases we see at our firm.
+Personal injury law covers a wide range of incidents where someone’s negligence causes bodily injury and financial loss. These are some of the most common and often most life-altering cases we see at our firm. If an item broke during ordinary use, see [which parts, labels and repair records to keep before returning a defective product](/blogs/california-defective-product-injury-claims).
 
 ### Motorcycle Accidents
 

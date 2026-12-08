@@ -13,6 +13,16 @@ export type BlogAuthor = {
 };
 
 export const blogAuthors: Record<string, BlogAuthor> = {
+  "neil-shouse": {
+    id: "neil-shouse",
+    name: "Neil Shouse",
+    profilePath: "https://www.shouselaw.com/ca/personal-injury/attorneys/neil-shouse/",
+    image: "",
+    role: { en: "Shouse Law Group", es: "Shouse Law Group", ko: "Shouse Law Group" },
+    bio: { en: "Original article reproduced with permission from Shouse Law Group.", es: "Artículo original de Shouse Law Group.", ko: "Shouse Law Group 원문." },
+    credentials: [],
+    sameAs: [],
+  },
   "howard-choi": {
     id: "howard-choi",
     name: "Howard Choi",
@@ -32,7 +42,11 @@ export const blogAuthors: Record<string, BlogAuthor> = {
 export const DEFAULT_BLOG_AUTHOR_ID = "howard-choi";
 // Assign a different registered author by article slug here. Translations inherit
 // the same identity. Never infer authorship or review from an update timestamp.
-export const articleAuthorIds: Record<string, string> = {};
+export const articleAuthorIds: Record<string, string> = {
+  "california-construction-accident-claims": "neil-shouse",
+  "medical-liens-california-injury-settlements": "neil-shouse",
+  "california-defective-product-injury-claims": "neil-shouse",
+};
 
 export function getBlogAuthor(slug?: string): BlogAuthor {
   const id = (slug && articleAuthorIds[slug]) || DEFAULT_BLOG_AUTHOR_ID;
@@ -42,4 +56,4 @@ export function getBlogAuthor(slug?: string): BlogAuthor {
 }
 
 export const authorProfilePath = (author: BlogAuthor, locale: SiteLocale) =>
-  (locale === "en" ? "" : `/${locale}`) + author.profilePath;
+  (locale === "en" || author.profilePath.startsWith("https://") ? "" : `/${locale}`) + author.profilePath;
