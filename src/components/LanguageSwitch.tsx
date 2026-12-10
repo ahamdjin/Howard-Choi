@@ -8,7 +8,7 @@ type LanguageSwitchProps = {
 const LanguageSwitch = ({ className = "" }: LanguageSwitchProps) => {
   const location = useLocation();
   const basePath = location.pathname.replace(/^\/(?:ko|es)(?=\/|$)/, "") || "/";
-  const englishPath = basePath;
+  const englishPath = localizedPath(basePath, "en");
   const koreanPath = localizedPath(basePath, "ko");
   const spanishPath = localizedPath(basePath, "es");
   const current = location.pathname === "/ko" || location.pathname.startsWith("/ko/")

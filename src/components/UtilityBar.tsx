@@ -8,7 +8,7 @@ export default function UtilityBar({ locale }: { locale: SiteLocale }) {
   const ko = locale === "ko";
   const es = locale === "es";
   const basePath = pathname.replace(/^\/(?:ko|es)(?=\/|$)/, "") || "/";
-  const englishPath = basePath;
+  const englishPath = localizedPath(basePath, "en");
   const koreanPath = localizedPath(basePath, "ko");
   const spanishPath = localizedPath(basePath, "es");
   const suffix = (searchStr || "") + (hash ? `#${hash.replace(/^#/, "")}` : "");
