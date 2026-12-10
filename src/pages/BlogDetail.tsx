@@ -10,6 +10,7 @@ import { withEnglishSourceDepth } from "@/lib/english-source-depth";
 import { ClaimVisualStory } from "@/components/editorial/ClaimVisualStory";
 import { ContentBlocks } from "@/components/editorial/ContentBlocks";
 import { ContentPhoto } from "@/components/editorial/ContentPhoto";
+import { ArticleOpeningLink } from "@/components/blog/ArticleOpeningLink";
 import { ArticleParagraph } from "@/components/blog/ArticleParagraph";
 import { ArticleAuthorBio } from "@/components/blog/ArticleAuthor";
 import { ARTICLE_READING_LAYOUT, ArticleHero, ArticleReadingSidebar } from "@/components/blog/ArticleReadingLayout";
@@ -333,8 +334,8 @@ const BlogDetail = () => {
       </div>
     );
   }
-  const rolloverGuide = getBlogBySlug("california-suv-rollover-accident");
 
+  const rolloverGuide = getBlogBySlug("california-suv-rollover-accident");
   const related = contextualOnlyArticles.has(post.slug) ? undefined : (
     getBlogBySlug(nextGuideBySlug[post.slug])
     ?? blogPosts.find((item) => item.slug !== post.slug && !contextualOnlyArticles.has(item.slug) && item.category === post.category)
@@ -421,6 +422,8 @@ const BlogDetail = () => {
                   <div className="mb-5 flex items-center gap-3 text-[11px] text-foreground/42 lg:hidden"><span>{post.category}</span><span>·</span><span>{post.readingTime}</span></div>
                   <ArticleParagraph className="article-introduction text-foreground/90" text={post.intro} />
                 </motion.div>
+
+                <ArticleOpeningLink slug={post.slug} locale="en" />
 
                 {skid && <SkidComparison />}
 

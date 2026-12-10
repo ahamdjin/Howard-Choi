@@ -1,6 +1,7 @@
 import { DeskIllustration } from "@/components/editorial/DeskIllustration";
 import { PageReadingNote } from "@/components/editorial/PageReadingNote";
 import readingNotes from "../../../content/learning/page-reading-notes/articles-es.json";
+import { ArticleOpeningLink } from "@/components/blog/ArticleOpeningLink";
 import { ArticleParagraph } from "@/components/blog/ArticleParagraph";
 import { ArticleAuthorBio } from "@/components/blog/ArticleAuthor";
 import { ARTICLE_READING_LAYOUT, ArticleHero, ArticleReadingSidebar } from "@/components/blog/ArticleReadingLayout";
@@ -94,8 +95,8 @@ const EsBlogDetail = () => {
       </div>
     );
   }
-  const rolloverGuide = getSpanishBlogBySlug("volcadura-suv-california");
 
+  const rolloverGuide = getSpanishBlogBySlug("volcadura-suv-california");
   const related = esBlogPosts.find((item) => item.slug !== post.slug);
   const support = articleSupport[post.slug];
 
@@ -145,6 +146,8 @@ const EsBlogDetail = () => {
                   <div className="mb-5 flex items-center gap-3 text-[11px] text-foreground/42 lg:hidden"><span>{post.category}</span><span>·</span><span>{post.readingTime}</span></div>
                   <p className="editorial-serif text-[clamp(1.62rem,2.2vw,2.18rem)] leading-[1.17] tracking-[-0.014em] text-foreground/94">{post.intro}</p>
                 </motion.div>
+
+                <ArticleOpeningLink slug={post.slug} locale="es" />
 
                 {post.leadParagraphs?.map((paragraph) => <ArticleParagraph key={paragraph} text={paragraph} className="mb-6 text-[17px] leading-8 text-foreground/80" />)}
 

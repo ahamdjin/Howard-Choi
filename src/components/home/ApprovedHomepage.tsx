@@ -2,6 +2,7 @@ import { Phone } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import FAQ from "@/components/FAQ";
+import ClientSuccessFeature from "@/components/ClientSuccessFeature";
 import HomeServiceAreas from "@/components/HomeServiceAreas";
 import Locations from "@/components/Locations";
 import TrustBadges from "@/components/TrustBadges";
@@ -39,16 +40,17 @@ export default function ApprovedHomepage() {
       <main id="home-main" tabIndex={-1}>
         <section id="home-hero">
           <div className="home-hero-panel">
-            <p className="hero-brand">Buena Park Injury Lawyer</p>
+            <p className="hero-brand">Personal Injury</p>
             <h1>
-              Buena Park Personal Injury{" "}
+              Buena Park{" "}
               <br />
-              <em>&amp; Car Accident Lawyer</em>
+              <em>Personal Injury Lawyer</em>
             </h1>
             <p className="hero-intro">
-              Howard Choi helps injured people across Orange and Los Angeles
-              counties. In a free consultation, you can ask what to do about an
-              insurance offer, medical bills or time away from work.
+              After a <a className="underline underline-offset-4" href="/practice-areas/car-accidents">car crash</a>{" "}
+              or other serious injury, Howard Choi helps you understand what
+              evidence to keep, how to respond to the insurer, and what to do
+              next. Schedule a free consultation with his Buena Park office.
             </p>
             <div className="hero-recognition">
               <img
@@ -77,6 +79,9 @@ export default function ApprovedHomepage() {
                 Schedule a consultation
               </ButtonLink>
             </div>
+            <a className="mt-4 inline-block text-sm underline underline-offset-4" href="#reviews">
+              Read client reviews
+            </a>
           </div>
         </section>
         <HomepageResults />
@@ -93,7 +98,11 @@ export default function ApprovedHomepage() {
                 For a free consultation, have the offer handy. Tell Howard what
                 it covers, what you’re still waiting on, and whether the insurer
                 sent a release to sign. If the letter gives you a response date,
-                mention it first.
+                mention it first. If the offer follows a collision, see{" "}
+                <a className="underline underline-offset-4" href="/practice-areas/car-accidents">
+                  how we review Buena Park car accident claims
+                </a>{" "}
+                for the records that can help explain the crash and your losses.
               </p>
               <div className="wp-block-button is-style-button-phone">
                 <a className="bp-action" href="/contact">
@@ -566,7 +575,11 @@ export default function ApprovedHomepage() {
                 <p>
                   Howard opened his independent practice in Buena Park in 2015.
                   He represents injured people across Orange and Los Angeles
-                  counties from his office on Beach Boulevard.
+                  counties from his{" "}
+                  <a className="underline underline-offset-4" href="/locations/buena-park">
+                    office on Beach Boulevard
+                  </a>
+                  .
                 </p>
                 <p>
                   When you bring him an insurance letter or a settlement offer,
@@ -599,6 +612,7 @@ export default function ApprovedHomepage() {
             </div>
           </div>
         </section>
+        <ClientSuccessFeature />
         <section className="bp-section bp-paper" id="visit-the-office">
           <div className="choi-inner">
             <div className="bp-split">

@@ -991,3 +991,10 @@
     display: none;
   }
 }
+html:has(.approved-homepage #reviews:target) {
+  scroll-behavior: auto;
+}
+
+.approved-homepage #reviews {
+  scroll-margin-top: 5rem;
+}

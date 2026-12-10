@@ -60,7 +60,7 @@ Concrete examples also help describe effects that do not appear on an invoice. K
 
 Make a one-page timeline using the date, source, and event. Include the intersection or property address, the first available photo or video, when you noticed symptoms, and when your schedule changed. Label estimates and any missing dates. Save witness contact information and the time and place they saw the event. A shared folder can hold copies while you retain the original files and their timestamps separately. If an item broke during ordinary use, see [what to preserve for a California defective product claim](/blogs/california-defective-product-injury-claims).
 
-Then circle the point the other side disputes. If it is the driver’s path, look for the minutes before the crash from another camera or witness. If it is whether you lost wages, ask payroll for the schedule and pay period that changed. If both sides agree what happened but differ about fault percentages, see the [California comparative fault guide](/blogs/california-comparative-fault-personal-injury). A specific question helps you prioritize the work while records are still readily available.
+Then circle the point the other side disputes. If it is the driver’s path, look for the minutes before the crash from another camera or witness. If it is whether you lost wages, ask payroll for the schedule and pay period that changed. If both sides agree about what happened but disagree about their share of responsibility, write down which actions each side says contributed to the injury. A specific question helps you prioritize the work while records are still readily available.
 
 ## How to identify which part of your case needs more evidence
 

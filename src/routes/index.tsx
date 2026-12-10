@@ -2,10 +2,12 @@ import { createFileRoute } from "@tanstack/react-router";
 import ApprovedHomepage from "@/components/home/ApprovedHomepage";
 import { absoluteUrl, buildSeo } from "@/lib/seo";
 
+const homepageTitle = "Buena Park Personal Injury Lawyer | Free Consultation";
+
 export const Route = createFileRoute("/")({
   head: () => {
     const seo = buildSeo({
-      title: "Buena Park Personal Injury & Car Accident Lawyer | Free Consultation",
+      title: homepageTitle,
       description: "Buena Park injury lawyer Howard Choi helps with accident claims across Orange and Los Angeles counties. Direct attorney communication. Free consultation.",
       path: "/",
       alternatePath: "/ko",
@@ -21,7 +23,7 @@ export const Route = createFileRoute("/")({
           "@type": "WebPage",
           "@id": `${absoluteUrl("/")}#webpage`,
           url: absoluteUrl("/"),
-          name: "Buena Park Personal Injury & Car Accident Lawyer | Free Consultation",
+          name: homepageTitle,
           inLanguage: "en-US",
           isPartOf: { "@id": `${absoluteUrl("/")}#website` },
           about: { "@id": `${absoluteUrl("/")}#legal-service` },

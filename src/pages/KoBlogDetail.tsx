@@ -1,6 +1,7 @@
 import { DeskIllustration } from "@/components/editorial/DeskIllustration";
 import { PageReadingNote } from "@/components/editorial/PageReadingNote";
 import readingNotes from "../../content/learning/page-reading-notes/articles-ko.json";
+import { ArticleOpeningLink } from "@/components/blog/ArticleOpeningLink";
 import { ArticleParagraph } from "@/components/blog/ArticleParagraph";
 import { ArticleAuthorBio } from "@/components/blog/ArticleAuthor";
 import { ARTICLE_READING_LAYOUT, ArticleHero, ArticleReadingSidebar } from "@/components/blog/ArticleReadingLayout";
@@ -142,6 +143,8 @@ const KoBlogDetail = () => {
                   <a href="https://apps.calbar.ca.gov/attorney/Licensee/Detail/284364" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">캘리포니아 변호사 등록번호 284364 확인</a>
                 </div>
                 <motion.div initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.68 }}><div className="mb-5 flex items-center gap-3 text-[11px] text-foreground/42 lg:hidden"><span>{post.category}</span><span>·</span><span>{post.readingTime}</span></div><p style={koSerif} className="text-[clamp(1.5rem,2vw,2rem)] font-medium leading-[1.55] tracking-[-0.035em] text-foreground/94">{post.intro}</p></motion.div>
+
+                <ArticleOpeningLink slug={post.slug} locale="ko" />
 
                 {post.leadParagraphs?.map((paragraph) => <ArticleParagraph key={paragraph} text={paragraph} className="mb-6 text-[17px] leading-8 text-foreground/80" />)}
 
