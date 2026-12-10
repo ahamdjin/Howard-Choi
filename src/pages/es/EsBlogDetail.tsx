@@ -94,6 +94,7 @@ const EsBlogDetail = () => {
       </div>
     );
   }
+  const rolloverGuide = getSpanishBlogBySlug("volcadura-suv-california");
 
   const related = esBlogPosts.find((item) => item.slug !== post.slug);
   const support = articleSupport[post.slug];
@@ -160,6 +161,8 @@ const EsBlogDetail = () => {
                       <h2 className="editorial-serif max-w-[700px] text-[clamp(2.05rem,3vw,3.15rem)] leading-[0.98] tracking-[-0.022em] text-foreground">{section.heading}</h2>
                       <div className="mt-6 max-w-[730px] space-y-6 text-[17px] leading-[1.75] text-foreground/84 md:text-[18px]">
                         {section.paragraphs.map((paragraph, paragraphIndex) => <ArticleParagraph key={paragraph} text={paragraph} className={index === 0 && paragraphIndex === 0 ? "first-letter:float-left first-letter:mr-2 first-letter:mt-1 first-letter:font-serif first-letter:text-[4.1rem] first-letter:leading-[0.72] first-letter:text-foreground" : undefined} />)}
+                        {rolloverGuide && post.slug === "california-personal-injury-deadlines" && section.heading === "La evidencia tiene un plazo que nadie escribe" && <ArticleParagraph text="Si el depósito anuncia una subasta, vea [qué preguntar antes de autorizar el traslado de la SUV](/es/blogs/volcadura-suv-california)." />}
+                        {rolloverGuide && post.slug === "what-to-do-after-a-car-accident-in-california" && section.heading === "Fotografía más de lo que cree necesitar" && <ArticleParagraph text="Si la SUV volcó, vea [qué fotografiar antes de trasladarla](/es/blogs/volcadura-suv-california)." />}
                       </div>
                     </motion.section>
                   ))}

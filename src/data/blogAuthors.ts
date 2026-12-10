@@ -13,6 +13,16 @@ export type BlogAuthor = {
 };
 
 export const blogAuthors: Record<string, BlogAuthor> = {
+  "shouse-law-group": {
+    id: "shouse-law-group",
+    name: "Shouse Law Group",
+    profilePath: "https://www.shouselaw.com/",
+    image: "",
+    role: { en: "Original publisher", es: "Editorial original", ko: "원문 출판사" },
+    bio: { en: "Original guide reproduced with permission.", es: "Guía original reproducida con permiso.", ko: "허가를 받아 게재한 원문입니다." },
+    credentials: [],
+    sameAs: [],
+  },
   "neil-shouse": {
     id: "neil-shouse",
     name: "Neil Shouse",
@@ -43,6 +53,8 @@ export const DEFAULT_BLOG_AUTHOR_ID = "howard-choi";
 // Assign a different registered author by article slug here. Translations inherit
 // the same identity. Never infer authorship or review from an update timestamp.
 export const articleAuthorIds: Record<string, string> = {
+  "california-suv-rollover-accident": "shouse-law-group",
+  "volcadura-suv-california": "shouse-law-group",
   "california-construction-accident-claims": "neil-shouse",
   "medical-liens-california-injury-settlements": "neil-shouse",
   "california-defective-product-injury-claims": "neil-shouse",

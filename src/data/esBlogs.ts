@@ -1,3 +1,4 @@
+import rolloverGuide from "./volcadura-suv-california.json";
 import type { Translation } from "./fullBlogTranslations";
 import { additionalBlogLocales } from "./additionalBlogLocales";
 import { fullBlogTranslation, localizedBlogTiming } from "./fullBlogTranslations";
@@ -108,6 +109,6 @@ const baseesBlogPosts: Omit<SpanishBlogPost, "intro" | "takeaway" | "sections">[
 
 const translationModules = import.meta.glob("./blog-translations/*.es.json", { eager: true, import: "default" }) as Record<string, Translation>;
 
-export const esBlogPosts = baseesBlogPosts.map((post) => ({ ...post, ...fullBlogTranslation(post.slug, "es", translationModules), ...localizedBlogTiming(post.slug, "es") })).concat(additionalBlogLocales("es", translationModules));
+export const esBlogPosts = baseesBlogPosts.map((post) => ({ ...post, ...fullBlogTranslation(post.slug, "es", translationModules), ...localizedBlogTiming(post.slug, "es") })).concat(additionalBlogLocales("es", translationModules)).concat(rolloverGuide);
 
 export const getSpanishBlogBySlug = (slug: string) => esBlogPosts.find((post) => post.slug === slug);

@@ -333,6 +333,7 @@ const BlogDetail = () => {
       </div>
     );
   }
+  const rolloverGuide = getBlogBySlug("california-suv-rollover-accident");
 
   const related = contextualOnlyArticles.has(post.slug) ? undefined : (
     getBlogBySlug(nextGuideBySlug[post.slug])
@@ -470,6 +471,8 @@ const BlogDetail = () => {
                       <div className="article-reading-width mt-6 max-w-[730px] space-y-6 text-[17px] leading-[1.75] text-foreground/84 md:text-[18px]">
                         <ContentBlocks paragraphs={section.paragraphs} presentation={claimGuidanceSections[section.heading] === "steps" ? "steps" : claimGuidanceSections[section.heading] === "questions" ? "questions" : undefined} />
                         {publishedContextualLink?.heading === section.heading && <ArticleParagraph text={publishedContextualLink.paragraph} />}
+                        {rolloverGuide && post.slug === "california-personal-injury-deadlines" && section.heading === "Evidence has a deadline nobody writes down" && <ArticleParagraph text="If the tow yard has scheduled an auction, see [what to ask before releasing an SUV after a rollover](/blogs/california-suv-rollover-accident)." />}
+                        {rolloverGuide && post.slug === "what-to-do-after-a-car-accident-in-california" && section.heading === "Photograph more than you think you need" && <ArticleParagraph text="If your SUV rolled over, see [what to photograph before the vehicle is moved](/blogs/california-suv-rollover-accident)." />}
                         {index === 1 && <ClaimVisualStory subject={post.slug} />}
                         {pageVisualAfter(`/blogs/${post.slug}`, index) && <TopicVisual pagePath={`/blogs/${post.slug}`} />}
                         {index === 7 && <ContentPhoto subject={post.slug} />}

@@ -210,7 +210,7 @@ export const articleJsonLd = ({
     const author = getBlogAuthor(path.split("/").filter(Boolean).at(-1));
     const language = locale.startsWith("ko") ? "ko" : locale.startsWith("es") ? "es" : "en";
     return {
-      "@type": "Person",
+      "@type": author.id === "shouse-law-group" ? "Organization" : "Person",
       "@id": `${SITE_URL}/#${author.id}`,
       name: author.name,
       url: absoluteUrl(authorProfilePath(author, language)),
