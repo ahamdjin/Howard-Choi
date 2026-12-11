@@ -134,11 +134,6 @@ const contextualArticleLinks: Record<string, { heading: string; target: string; 
     target: "intentional-infliction-of-emotional-distress-california",
     paragraph: "If the claim concerns severe distress caused by deliberate conduct, the [California guide to intentional infliction of emotional distress](/blogs/intentional-infliction-of-emotional-distress-california) explains what you would need to document and which dates to save.",
   },
-  "california-defamation-libel-slander-basics": {
-    heading: "Libel vs. slander: What counts as defamation in California?",
-    target: "invasion-of-privacy-california",
-    paragraph: "If the issue is that someone obtained or disclosed private material, see the [California invasion of privacy guide](/blogs/invasion-of-privacy-california) for the records that can help distinguish the different claims.",
-  },
   "blunt-force-trauma-determining-liability-in-blunt-trauma-lawsuits": {
     heading: "Identifying the responsible parties",
     target: "intentional-torts-california",

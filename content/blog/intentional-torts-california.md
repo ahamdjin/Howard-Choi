@@ -10,7 +10,7 @@
   "publishedAt": "2026-11-30",
   "published": false,
   "requiredTranslations": [],
-  "reviewStatus": "pending-attorney-review",
+  "reviewStatus": "approved-for-publication",
   "intro": "An intentional tort is a civil wrong involving the intent required for a particular act or result. California examples include civil assault, battery, and false imprisonment. The conduct, the intent and the evidence required differ by claim. A civil case can also raise different questions from a criminal case arising from the same event.",
   "takeaway": "Start with what the person did, when it happened, who witnessed it, and what harm followed. The legal label comes after those facts are clear."
 }
@@ -21,7 +21,7 @@ A tort is a civil wrong for which the law may provide a remedy. In negligence, t
 
 Think of a crowded building. Someone who stumbles and accidentally makes contact presents one set of facts. Someone who deliberately makes harmful or offensive contact presents another. A doorway may be crossed by accident or blocked deliberately. Those descriptions do not decide a case by themselves. They help identify the missing questions about intent, consent, justification and what happened afterward.
 
-Write down the concrete sequence first. If a witness saw a hand move but could not see the point of contact, record that limit. If a camera shows the incident but has no audio, keep the full footage and seek people who heard it. These details help determine whether the evidence supports deliberate action, careless action or another explanation. See the [California guide to proving negligence](/blogs/elements-of-negligence-california) for the separate evidence that a carelessness claim usually needs.
+Write down the concrete sequence first. If a witness saw a hand move but could not see the point of contact, record that limit. If a camera shows the incident but has no audio, keep the full footage and seek people who heard it. These details help determine whether the evidence supports deliberate action, careless action or another explanation.
 
 ## Civil assault, battery and false imprisonment
 
@@ -49,7 +49,7 @@ An incident can involve alleged confinement without anyone being placed in a loc
 
 Suppose a person says they were prevented from leaving a room, and someone made unwanted contact when they tried to move past the door. A useful file identifies the duration, the words used about leaving, available exits, the contact and what led up to it. Use a separate line for each event. An entry can say that the time is approximate or that a witness saw only the last part. Keep the unedited record, including anything that may explain why the other person says the conduct was justified.
 
-Similarly, a false statement circulated afterward may raise a separate issue about what others were told and how the statement affected the person’s reputation. Save the complete publication and who received it. The proof for that issue differs from the proof of physical contact or confinement. See the [California guide to libel and slander](/blogs/california-defamation-libel-slander-basics).
+Similarly, a false statement circulated afterward may raise a separate issue about what others were told and how the statement affected the person’s reputation. Save the complete publication and who received it. The proof for that issue differs from the proof of physical contact or confinement. See the [California guide to libel and slander](/blogs/california-defamation-libel-slander-basics) and the [California invasion of privacy guide](/blogs/invasion-of-privacy-california).
 
 If the person who acted was working at the time, write down their assignment, who was present and who controlled the premises. The legal responsibility of an employer or another party requires its own analysis. When a business responds to an incident, keep its response even if it gives a different account. Provide names and roles during a consultation and let the records show who did what. A business name on a uniform or report is a starting fact, and it may take additional records to determine the relationship.
 

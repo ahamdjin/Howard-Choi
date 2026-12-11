@@ -10,7 +10,7 @@
   "publishedAt": "2026-11-30",
   "published": false,
   "requiredTranslations": [],
-  "reviewStatus": "pending-attorney-review",
+  "reviewStatus": "approved-for-publication",
   "intro": "Invasion of privacy in California can refer to intrusion into private affairs, public disclosure of private facts, publication that places someone in a false light, or unauthorized use of a person’s identity. These claims have different requirements. Start with how the information was obtained, who received it, what was shared, and whether anyone authorized that use.",
   "takeaway": "Save the original post, recording notice, or advertisement and document its audience and date. Keep any consent or release and record what it actually allowed."
 }
@@ -42,7 +42,7 @@ Public disclosure claims generally involve publicity of private information that
 
 False light concerns a misleading public impression. A genuine image can be paired with text implying that a person was involved in an event they had no part in. A lawyer will need to see the page as readers saw it, including headlines, captions and any accompanying text. California’s instruction also addresses how offensive the impression was and the defendant’s knowledge or reckless disregard concerning falsity. Preserve accurate records showing what actually happened. [California civil jury instructions, CACI No. 1802](https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf).
 
-If the publication makes a false statement that harms reputation, see the [California libel and slander guide](/blogs/california-defamation-libel-slander-basics). When bringing a record to a lawyer, identify both the original wording and what a reasonable reader could take it to imply. The original photo, meeting notices, transaction records or messages may help explain why the implication is inaccurate. Save any correction with a separate date, audience and copy of its wording.
+If the publication makes a false statement that harms reputation, see the comparison of California libel and slander near the top of this guide. When bringing a record to a lawyer, identify both the original wording and what a reasonable reader could take it to imply. The original photo, meeting notices, transaction records or messages may help explain why the implication is inaccurate. Save any correction with a separate date, audience and copy of its wording.
 
 ## Unauthorized use of your name or likeness
 

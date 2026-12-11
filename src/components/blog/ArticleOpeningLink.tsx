@@ -1,4 +1,5 @@
 import { ArticleParagraph } from "@/components/blog/ArticleParagraph";
+import { getBlogBySlug } from "@/data/blogs";
 import type { SiteLocale } from "@/data/injurySite";
 import { localizedContentHref } from "@/lib/localized-path";
 
@@ -47,10 +48,30 @@ const topicBySlug: Record<string, Topic> = {
   "california-defective-product-injury-claims": "evidence",
   "california-defamation-libel-slander-basics": "evidence",
   "intentional-infliction-of-emotional-distress-california": "evidence",
+  "intentional-torts-california": "evidence",
   "invasion-of-privacy-california": "evidence",
   "medical-liens-california-injury-settlements": "bills",
   "medical-payments-coverage-medpay-california": "bills",
   "volcadura-suv-california": "car",
+};
+
+const relatedLegalOpenings: Record<string, { target: string; text: string }> = {
+  "elements-of-negligence-california": {
+    target: "intentional-torts-california",
+    text: "If the conduct may have been deliberate, see [how California distinguishes intentional torts from negligence](/blogs/intentional-torts-california).",
+  },
+  "california-defamation-libel-slander-basics": {
+    target: "invasion-of-privacy-california",
+    text: "If the dispute is about how someone obtained or disclosed private information, see [which California privacy claims may apply and what evidence to keep](/blogs/invasion-of-privacy-california).",
+  },
+  "intentional-torts-california": {
+    target: "elements-of-negligence-california",
+    text: "If the evidence points to carelessness, see [what you need to show in a California negligence claim](/blogs/elements-of-negligence-california).",
+  },
+  "invasion-of-privacy-california": {
+    target: "california-defamation-libel-slander-basics",
+    text: "If someone published a false statement that harmed your reputation, [compare California libel and slander claims](/blogs/california-defamation-libel-slander-basics).",
+  },
 };
 
 function openingTopic(slug: string): Topic {
@@ -72,6 +93,7 @@ function openingTopic(slug: string): Topic {
 }
 
 export function ArticleOpeningLink({ slug, locale }: { slug: string; locale: SiteLocale }) {
+  const legalOpening = locale === "en" ? relatedLegalOpenings[slug] : undefined;
   const [path, en, es, ko] = destinations[openingTopic(slug)];
   const href = localizedContentHref(path, locale);
   const englishOnly = locale !== "en" && href === path && path !== "/blogs";
@@ -79,6 +101,8 @@ export function ArticleOpeningLink({ slug, locale }: { slug: string; locale: Sit
     ? `Si necesita orientación, puede [${es}](${href})${englishOnly ? " (en inglés)" : ""}.`
     : locale === "ko"
       ? `관련 안내: [${ko}](${href})${englishOnly ? " (영어)" : ""}.`
+    : legalOpening && getBlogBySlug(legalOpening.target)
+      ? legalOpening.text
       : `For the next step, [${en}](${href}).`;
   return <div data-article-opening-link className="mt-4 max-w-[730px] text-sm leading-6 text-foreground/80">
     <ArticleParagraph text={text} />
