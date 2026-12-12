@@ -171,6 +171,74 @@ const contextualArticleLinks: Record<string, { heading: string; target: string; 
   },
 };
 
+const californiaClaimArticleLinks: typeof contextualArticleLinks = {
+  "what-to-do-if-someone-hits-your-parked-car-california": {
+    "heading": "What if you hit someone else’s parked car?",
+    "target": "hit-parked-car-california-what-to-do",
+    "paragraph": "If you were driving the moving car, the [California guide to hitting a parked car](/blogs/hit-parked-car-california-what-to-do) walks through what to save, what to do when the owner is absent and how to document your report."
+  },
+  "notify-the-california-dmv-about-an-accident": {
+    "heading": "When California Requires an SR-1",
+    "target": "hit-parked-car-california-what-to-do",
+    "paragraph": "For a parking-lot collision, our [guide for drivers who hit a parked car](/blogs/hit-parked-car-california-what-to-do) distinguishes the steps at the scene from the DMV filing decision."
+  },
+  "what-to-do-after-a-car-accident-in-california": {
+    "heading": "Get looked at, even if you feel fine",
+    "target": "hit-parked-car-california-what-to-do",
+    "paragraph": "If the impact involves an unattended vehicle, see [what to do after hitting a parked car in California](/blogs/hit-parked-car-california-what-to-do) for the owner-contact and documentation steps."
+  },
+  "car-insurance-claim-without-police-report-california": {
+    "heading": "Give the insurer a record it can actually use",
+    "target": "hit-parked-car-california-what-to-do",
+    "paragraph": "If the other car was empty, the [parked-car reporting guide](/blogs/hit-parked-car-california-what-to-do) explains what to record at the scene and what to send the insurer later."
+  },
+  "what-doctor-to-see-after-car-accident-california": {
+    "heading": "What if symptoms start after you get home?",
+    "target": "prove-whiplash-car-accident-california",
+    "paragraph": "If neck stiffness appears later, use the [California whiplash evidence guide](/blogs/prove-whiplash-car-accident-california) to organize when it started, how it changed and which treatment notes document it."
+  },
+  "car-accident-pre-existing-injury-california": {
+    "heading": "Build a short before-and-after record",
+    "target": "prove-whiplash-car-accident-california",
+    "paragraph": "If the crash aggravated earlier neck symptoms, the [whiplash documentation guide](/blogs/prove-whiplash-car-accident-california) has a chronology you can use to compare symptoms and activity before and after impact."
+  },
+  "california-rear-end-collision-fault-evidence": {
+    "heading": "Which evidence should you collect first?",
+    "target": "prove-whiplash-car-accident-california",
+    "paragraph": "Keep the collision evidence separate from your treatment records. The [whiplash guide](/blogs/prove-whiplash-car-accident-california) explains what to document if the crash is followed by neck pain or stiffness."
+  },
+  "prove-lost-wages-after-car-accident-california": {
+    "heading": "What you need to show when you miss work",
+    "target": "prove-whiplash-car-accident-california",
+    "paragraph": "If neck symptoms changed your duties or schedule, our [guide to documenting whiplash](/blogs/prove-whiplash-car-accident-california) explains how to pair clinician restrictions with the hours you missed."
+  },
+  "how-long-car-accident-settlement-takes-california": {
+    "heading": "After the offer is accepted: release, disbursement and net payment",
+    "target": "release-of-all-claims-california-car-accident",
+    "paragraph": "Before returning signed paperwork, check the parties, claims and payment terms with our [California release of all claims guide](/blogs/release-of-all-claims-california-car-accident)."
+  },
+  "what-happens-when-car-is-totaled-california": {
+    "heading": "How to check the valuation line by line",
+    "target": "release-of-all-claims-california-car-accident",
+    "paragraph": "If the insurer sends a release with its vehicle offer, see [how to check what a release covers](/blogs/release-of-all-claims-california-car-accident) while any injury claim is still open."
+  },
+  "medical-liens-california-injury-settlements": {
+    "heading": "3. Who can claim part of my settlement?",
+    "target": "release-of-all-claims-california-car-accident",
+    "paragraph": "When comparing the settlement and what you may receive, use the [release review checklist](/blogs/release-of-all-claims-california-car-accident) to identify which amounts might still come out of the proceeds."
+  },
+  "uber-lyft-accident-insurance-california": {
+    "heading": "What if the platform and the insurer give different answers?",
+    "target": "release-of-all-claims-california-car-accident",
+    "paragraph": "The [California release of all claims guide](/blogs/release-of-all-claims-california-car-accident) shows how to compare the parties and claim numbers on the release with the written offer."
+  },
+  "third-party-car-insurance-claim-california": {
+    "heading": "Decide what needs attention first",
+    "target": "release-of-all-claims-california-car-accident",
+    "paragraph": "When the other driver's carrier sends an offer, check the claim and parties it would close against our [California release guide](/blogs/release-of-all-claims-california-car-accident)."
+  }
+};
+
 const contextualOnlyArticles = new Set(Object.values(contextualArticleLinks).map(({ target }) => target));
 
 const claimGuidanceSections: Record<string, "steps" | "questions" | "note"> = {
@@ -337,8 +405,8 @@ const BlogDetail = () => {
     ?? blogPosts.find((item) => item.slug !== post.slug && !contextualOnlyArticles.has(item.slug))
   );
   const support = articleSupport[post.slug];
-  const contextualLink = contextualArticleLinks[post.slug];
-  const publishedContextualLink = contextualLink && getBlogBySlug(contextualLink.target) ? contextualLink : undefined;
+  const publishedContextualLinks = [contextualArticleLinks[post.slug], californiaClaimArticleLinks[post.slug]]
+    .filter((link) => link && getBlogBySlug(link.target));
 
   const skid = post.slug === "car-accidents-what-is-a-skid-and-how-can-you-avoid-them";
   const usedArt = new Set<string>();
@@ -468,7 +536,9 @@ const BlogDetail = () => {
                       {skid && section.heading === "Use the approach to a curve to set your margin" && <img src={post.image} alt={post.alt} width="1200" height="630" loading="lazy" className="my-6 w-full max-w-2xl" />}
                       <div className="article-reading-width mt-6 max-w-[730px] space-y-6 text-[17px] leading-[1.75] text-foreground/84 md:text-[18px]">
                         <ContentBlocks paragraphs={section.paragraphs} presentation={claimGuidanceSections[section.heading] === "steps" ? "steps" : claimGuidanceSections[section.heading] === "questions" ? "questions" : undefined} />
-                        {publishedContextualLink?.heading === section.heading && <ArticleParagraph text={publishedContextualLink.paragraph} />}
+                        {publishedContextualLinks.filter((link) => link.heading === section.heading).map((link) => (
+                          <ArticleParagraph key={link.target} text={link.paragraph} />
+                        ))}
                         {rolloverGuide && post.slug === "california-personal-injury-deadlines" && section.heading === "Evidence has a deadline nobody writes down" && <ArticleParagraph text="If the tow yard has scheduled an auction, see [what to ask before releasing an SUV after a rollover](/blogs/california-suv-rollover-accident)." />}
                         {rolloverGuide && post.slug === "what-to-do-after-a-car-accident-in-california" && section.heading === "Photograph more than you think you need" && <ArticleParagraph text="If your SUV rolled over, see [what to photograph before the vehicle is moved](/blogs/california-suv-rollover-accident)." />}
                         {index === 1 && <ClaimVisualStory subject={post.slug} />}
