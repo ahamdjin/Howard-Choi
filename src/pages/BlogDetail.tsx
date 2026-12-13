@@ -239,6 +239,99 @@ const californiaClaimArticleLinks: typeof contextualArticleLinks = {
   }
 };
 
+const nextAccidentArticleLinks: typeof contextualArticleLinks = {
+  "uber-lyft-accident-insurance-california": {
+    "heading": "What if the platform and the insurer give different answers?",
+    "target": "uber-accident-settlement-offer-california",
+    "paragraph": "If the carrier has sent a dollar amount or release, use the [Uber accident settlement checklist](/blogs/uber-accident-settlement-offer-california) to match the offer to the right claim and identify outstanding expenses."
+  },
+  "fullerton-uber-lyft-accident-lawyer": {
+    "heading": "Compensation that may be available",
+    "target": "uber-accident-settlement-offer-california",
+    "paragraph": "If an adjuster makes an offer while your treatment is ongoing, compare the release and the losses listed in our [California Uber settlement checklist](/blogs/uber-accident-settlement-offer-california)."
+  },
+  "california-rideshare-accidents-guide": {
+    "heading": "Overview",
+    "target": "uber-accident-settlement-offer-california",
+    "paragraph": "If a rideshare insurer has already made an offer, the [Uber accident settlement guide](/blogs/uber-accident-settlement-offer-california) explains how to check which claim it would close."
+  },
+  "how-long-car-accident-settlement-takes-california": {
+    "heading": "After the offer is accepted: release, disbursement and net payment",
+    "target": "uber-accident-settlement-offer-california",
+    "paragraph": "For a rideshare claim, use the [Uber settlement checklist](/blogs/uber-accident-settlement-offer-california) to compare the trip details, the identity of the carrier and the scope of the release before an agreement."
+  },
+  "medical-liens-california-injury-settlements": {
+    "heading": "5. Are liens negotiable?",
+    "target": "uber-accident-settlement-offer-california",
+    "paragraph": "If a rideshare insurer has made an offer, the [Uber settlement worksheet](/blogs/uber-accident-settlement-offer-california) helps put medical balances and outstanding treatment beside the proposed payment."
+  },
+  "prove-lost-wages-after-car-accident-california": {
+    "heading": "What you need to show when you miss work",
+    "target": "uber-accident-settlement-offer-california",
+    "paragraph": "If a rideshare carrier has already made an offer, use your payroll records with the [Uber settlement checklist](/blogs/uber-accident-settlement-offer-california) to see whether the written amount accounts for the time you missed."
+  },
+  "car-accidents-what-is-a-skid-and-how-can-you-avoid-them": {
+    "heading": "What different skids feel like",
+    "target": "hydroplaning-accident-fault-california",
+    "paragraph": "If the skid ended in a collision, our [California hydroplaning fault guide](/blogs/hydroplaning-accident-fault-california) explains how to preserve road, tire and dashcam evidence."
+  },
+  "california-basic-speed-law-driving-too-fast-for-conditions": {
+    "heading": "Rain, glare and the road around the next bend",
+    "target": "hydroplaning-accident-fault-california",
+    "paragraph": "For a wet-road crash with a loss of traction, use the [hydroplaning fault guide](/blogs/hydroplaning-accident-fault-california) to connect the conditions, speed and collision sequence to specific records."
+  },
+  "california-rear-end-collision-fault-evidence": {
+    "heading": "What California’s following-distance rule asks",
+    "target": "hydroplaning-accident-fault-california",
+    "paragraph": "If the first car had already skidded before it was struck, the [hydroplaning crash guide](/blogs/hydroplaning-accident-fault-california) shows how to document the skid and later impact as separate events."
+  },
+  "california-comparative-fault-personal-injury": {
+    "heading": "The evidence that moves it",
+    "target": "hydroplaning-accident-fault-california",
+    "paragraph": "For a crash on a wet road, see [how to document fault after hydroplaning](/blogs/hydroplaning-accident-fault-california) for evidence about what each driver could see and how much time they had to respond."
+  },
+  "correct-inaccurate-car-accident-police-report-california": {
+    "heading": "Obtain the report from the agency that prepared it",
+    "target": "hydroplaning-accident-fault-california",
+    "paragraph": "If a report describes a wet-road crash without pinpointing where the car lost traction, the [hydroplaning guide](/blogs/hydroplaning-accident-fault-california) lists records that may clarify the location and sequence."
+  },
+  "car-insurance-claim-without-police-report-california": {
+    "heading": "Give the insurer a record it can actually use",
+    "target": "hydroplaning-accident-fault-california",
+    "paragraph": "After a wet-road collision, see the [hydroplaning evidence checklist](/blogs/hydroplaning-accident-fault-california) for records you can collect even while the report is pending."
+  },
+  "california-defective-product-injury-claims": {
+    "heading": "Is it worth reporting an incident if there is no recall?",
+    "target": "recalled-car-part-caused-crash-california",
+    "paragraph": "If the suspected defect involves a car or tire, our [vehicle recall crash guide](/blogs/recalled-car-part-caused-crash-california) explains how to match recall records to the vehicle and preserve the part."
+  },
+  "what-happens-when-car-is-totaled-california": {
+    "heading": "How to check the valuation line by line",
+    "target": "recalled-car-part-caused-crash-california",
+    "paragraph": "If you suspect a recalled part contributed to the crash, consult the [vehicle recall evidence guide](/blogs/recalled-car-part-caused-crash-california) before a salvage transfer changes access to the car."
+  },
+  "california-suv-rollover-accident": {
+    "heading": "If you suspect a tire problem, what should you document?",
+    "target": "recalled-car-part-caused-crash-california",
+    "paragraph": "The [recalled-part crash guide](/blogs/recalled-car-part-caused-crash-california) covers equipment lookup, markings and prior repairs if a tire or another component may have failed."
+  },
+  "the-safest-cars-to-drive-in-the-us": {
+    "heading": "What safety ratings tell you",
+    "target": "recalled-car-part-caused-crash-california",
+    "paragraph": "To check a specific car after a crash, use the VIN and service-history steps in our [recalled vehicle part guide](/blogs/recalled-car-part-caused-crash-california)."
+  },
+  "elements-of-negligence-california": {
+    "heading": "Causation connects the conduct to the injury",
+    "target": "recalled-car-part-caused-crash-california",
+    "paragraph": "A [crash involving a recalled vehicle part](/blogs/recalled-car-part-caused-crash-california) shows why the recall record, crash sequence and condition of the part each answer a different question."
+  },
+  "release-of-all-claims-california-car-accident": {
+    "heading": "California guidance from Buena Park Injury Lawyer",
+    "target": "uber-accident-settlement-offer-california",
+    "paragraph": "If the offer follows a rideshare crash, check whether the trip receipt, claim number and release match using the [California Uber settlement offer guide](/blogs/uber-accident-settlement-offer-california)."
+  }
+};
+
 const contextualOnlyArticles = new Set(Object.values(contextualArticleLinks).map(({ target }) => target));
 
 const claimGuidanceSections: Record<string, "steps" | "questions" | "note"> = {
@@ -405,7 +498,11 @@ const BlogDetail = () => {
     ?? blogPosts.find((item) => item.slug !== post.slug && !contextualOnlyArticles.has(item.slug))
   );
   const support = articleSupport[post.slug];
-  const publishedContextualLinks = [contextualArticleLinks[post.slug], californiaClaimArticleLinks[post.slug]]
+  const publishedContextualLinks = [
+    contextualArticleLinks[post.slug],
+    californiaClaimArticleLinks[post.slug],
+    nextAccidentArticleLinks[post.slug],
+  ]
     .filter((link) => link && getBlogBySlug(link.target));
 
   const skid = post.slug === "car-accidents-what-is-a-skid-and-how-can-you-avoid-them";
