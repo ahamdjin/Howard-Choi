@@ -332,6 +332,79 @@ const nextAccidentArticleLinks: typeof contextualArticleLinks = {
   }
 };
 
+const vehicleClaimArticleLinks: typeof contextualArticleLinks = {
+  "california-uninsured-driver-hit-and-run-injury-claims": {
+    "heading": "What California uninsured and underinsured motorist coverage does",
+    "target": "uninsured-motorist-arbitration-california",
+    "paragraph": "If your own insurer and you disagree about fault or damages, see the [California uninsured motorist arbitration guide](/blogs/uninsured-motorist-arbitration-california) for the records and dates to keep."
+  },
+  "car-insurance-claim-denied-california": {
+    "heading": "Start with the decision the insurer actually made",
+    "target": "uninsured-motorist-arbitration-california",
+    "paragraph": "For an uninsured motorist claim, a policy denial and a disagreement about damages can raise different issues. Our [uninsured motorist arbitration guide](/blogs/uninsured-motorist-arbitration-california) explains how to distinguish them."
+  },
+  "california-personal-injury-deadlines": {
+    "heading": "The general rule",
+    "target": "uninsured-motorist-arbitration-california",
+    "paragraph": "If your claim is against your own insurer for uninsured motorist benefits, check the [California arbitration guide](/blogs/uninsured-motorist-arbitration-california) before assuming the ordinary lawsuit deadline answers every timing question."
+  },
+  "how-long-car-accident-settlement-takes-california": {
+    "heading": "Coverage limits and uninsured drivers can change the path",
+    "target": "uninsured-motorist-arbitration-california",
+    "paragraph": "If an uninsured motorist claim is stalled over fault or damages, the [arbitration guide](/blogs/uninsured-motorist-arbitration-california) explains how to organize the policy, demand and insurer correspondence."
+  },
+  "california-proposition-213-uninsured-car-accident": {
+    "heading": "What to put in the claim file even if coverage is disputed",
+    "target": "uninsured-motorist-arbitration-california",
+    "paragraph": "If your own policy may provide uninsured motorist benefits, see [what to document before an arbitration demand](/blogs/uninsured-motorist-arbitration-california)."
+  },
+  "what-is-impaired-driving-in-california": {
+    "heading": "After a crash, separate what you saw from what you suspect",
+    "target": "injury-claim-drunk-driver-crash-california",
+    "paragraph": "If another driver is suspected of impairment, the [California drunk-driving injury claim guide](/blogs/injury-claim-drunk-driver-crash-california) explains how to track the investigation separately from the insurance claim."
+  },
+  "what-to-do-after-a-car-accident-in-california": {
+    "heading": "Know which evidence has a clock on it",
+    "target": "injury-claim-drunk-driver-crash-california",
+    "paragraph": "If impairment may have contributed to the collision, use the [drunk-driving injury guide](/blogs/injury-claim-drunk-driver-crash-california) to track the agency’s incident number, witness evidence and claim deadlines."
+  },
+  "california-comparative-fault-personal-injury": {
+    "heading": "The evidence that moves it",
+    "target": "injury-claim-drunk-driver-crash-california",
+    "paragraph": "When impaired driving is suspected, our [guide to injury claims after a drunk-driving crash](/blogs/injury-claim-drunk-driver-crash-california) explains which crash records can help establish the sequence of events."
+  },
+  "elements-of-negligence-california": {
+    "heading": "Causation connects the conduct to the injury",
+    "target": "injury-claim-drunk-driver-crash-california",
+    "paragraph": "The [drunk-driving crash guide](/blogs/injury-claim-drunk-driver-crash-california) shows why an investigation into impairment and the evidence that connects the collision to your injuries serve different purposes."
+  },
+  "california-rear-end-collision-fault-evidence": {
+    "heading": "Which evidence should you collect first?",
+    "target": "injury-claim-drunk-driver-crash-california",
+    "paragraph": "If you suspect the following driver was impaired, our [drunk-driving claim guide](/blogs/injury-claim-drunk-driver-crash-california) identifies records that can support a separate investigation into impairment."
+  },
+  "california-truck-accident-guide": {
+    "heading": "Who Is at Fault for Truck Accidents?",
+    "target": "company-vehicle-crash-california-who-pays",
+    "paragraph": "If the driver was working, our [California company-vehicle crash guide](/blogs/company-vehicle-crash-california-who-pays) explains how to identify the employer, vehicle owner and purpose of the trip."
+  },
+  "truck-accident-evidence-eld-records-california": {
+    "heading": "Hours-of-service records are only one part of the company file",
+    "target": "company-vehicle-crash-california-who-pays",
+    "paragraph": "Dispatch and route records can show what work a driver was assigned. See [how those records fit into a company-vehicle claim](/blogs/company-vehicle-crash-california-who-pays)."
+  },
+  "does-car-insurance-follow-the-car-or-driver-california": {
+    "heading": "Start with the car, then ask about the driver",
+    "target": "company-vehicle-crash-california-who-pays",
+    "paragraph": "If the driver was using a company vehicle, the [company-vehicle crash guide](/blogs/company-vehicle-crash-california-who-pays) explains how ownership, permission and the purpose of the trip can affect the claim."
+  },
+  "third-party-car-insurance-claim-california": {
+    "heading": "Open the claim with the facts you have",
+    "target": "company-vehicle-crash-california-who-pays",
+    "paragraph": "If a company vehicle was involved, the [California company-vehicle guide](/blogs/company-vehicle-crash-california-who-pays) lists details that can help the adjuster identify the right operator and carrier."
+  }
+};
+
 const contextualOnlyArticles = new Set(Object.values(contextualArticleLinks).map(({ target }) => target));
 
 const claimGuidanceSections: Record<string, "steps" | "questions" | "note"> = {
@@ -502,6 +575,7 @@ const BlogDetail = () => {
     contextualArticleLinks[post.slug],
     californiaClaimArticleLinks[post.slug],
     nextAccidentArticleLinks[post.slug],
+    vehicleClaimArticleLinks[post.slug],
   ]
     .filter((link) => link && getBlogBySlug(link.target));
 
