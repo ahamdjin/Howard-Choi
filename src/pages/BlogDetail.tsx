@@ -405,6 +405,54 @@ const vehicleClaimArticleLinks: typeof contextualArticleLinks = {
   }
 };
 
+const injuryEvidenceArticleLinks: typeof contextualArticleLinks = {
+  "california-personal-injury-deadlines": {
+    "heading": "Government claims run on months, not years",
+    "target": "california-city-road-hazard-crash-claim",
+    "paragraph": "If a pothole or missing sign contributed to the crash, see [how to identify the public entity responsible for the road](/blogs/california-city-road-hazard-crash-claim) and track when it received your claim."
+  },
+  "elements-of-negligence-california": {
+    "heading": "Duty of care starts with who controlled the risk",
+    "target": "california-city-road-hazard-crash-claim",
+    "paragraph": "A damaged roadway raises a separate question about public property. See [what evidence can show a city knew about a road hazard](/blogs/california-city-road-hazard-crash-claim)."
+  },
+  "hydroplaning-accident-fault-california": {
+    "heading": "If water keeps pooling in the same location",
+    "target": "california-city-road-hazard-crash-claim",
+    "paragraph": "Earlier drainage complaints may help establish when the agency learned about the flooding. See [how to document a dangerous road condition](/blogs/california-city-road-hazard-crash-claim)."
+  },
+  "caltrans-quickmap-work-zone-lane-closures": {
+    "heading": "If a crash happens near the work zone",
+    "target": "california-city-road-hazard-crash-claim",
+    "paragraph": "If temporary markings directed you into an unsafe lane, the [California road hazard claim guide](/blogs/california-city-road-hazard-crash-claim) explains how to trace responsibility for that stretch of road."
+  },
+  "california-comparative-fault-personal-injury": {
+    "heading": "What that looks like in practice",
+    "target": "elements-of-negligence-california",
+    "paragraph": "Before assigning a percentage of fault, look at [which evidence supports each element of negligence](/blogs/elements-of-negligence-california)."
+  },
+  "california-rear-end-collision-fault-evidence": {
+    "heading": "If you were the middle car in a chain reaction",
+    "target": "elements-of-negligence-california",
+    "paragraph": "If the drivers disagree about which impact caused your injury, see [how to connect a driver’s actions to the harm you suffered](/blogs/elements-of-negligence-california)."
+  },
+  "how-long-car-accident-settlement-takes-california": {
+    "heading": "The short answer: there is no California settlement countdown",
+    "target": "california-personal-injury-deadlines",
+    "paragraph": "While the adjuster reviews your claim, check [California’s deadline for filing an injury lawsuit](/blogs/california-personal-injury-deadlines) against the date of the crash."
+  },
+  "car-insurance-claim-without-police-report-california": {
+    "heading": "Three records serve three different purposes",
+    "target": "california-personal-injury-deadlines",
+    "paragraph": "If the police report is still pending, track [the deadlines for an injury claim](/blogs/california-personal-injury-deadlines) alongside your insurance and DMV paperwork."
+  },
+  "unsafe-lane-change-accident-fault-california": {
+    "heading": "Draw the road before drawing conclusions",
+    "target": "california-city-road-hazard-crash-claim",
+    "paragraph": "If a driver swerved around a pothole, mark its position on the diagram. See [what to document before the road is repaired](/blogs/california-city-road-hazard-crash-claim)."
+  }
+};
+
 const contextualOnlyArticles = new Set(Object.values(contextualArticleLinks).map(({ target }) => target));
 
 const claimGuidanceSections: Record<string, "steps" | "questions" | "note"> = {
@@ -576,6 +624,7 @@ const BlogDetail = () => {
     californiaClaimArticleLinks[post.slug],
     nextAccidentArticleLinks[post.slug],
     vehicleClaimArticleLinks[post.slug],
+    injuryEvidenceArticleLinks[post.slug],
   ]
     .filter((link) => link && getBlogBySlug(link.target));
 

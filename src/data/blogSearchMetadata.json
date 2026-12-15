@@ -127,10 +127,6 @@
     "title": "Does Car Insurance Follow the Car or the Driver in California?",
     "description": "When someone crashes a borrowed car, permission and policy terms matter. See which insurance to check first and what details to gather about the trip."
   },
-  "elements-of-negligence-california": {
-    "title": "What Are the Four Elements of Negligence in California?",
-    "description": "Duty, breach, causation and damages each answer a different question. See what evidence can support each part of a California injury claim."
-  },
   "exotic-animal-laws-by-state": {
     "title": "Exotic Pet Laws by State: How to Check if an Animal Is Legal",
     "description": "Use the species name and the place the animal will live to check possession, permits and transport rules before buying an exotic pet or crossing state lines."
@@ -230,5 +226,11 @@
   "what-to-do-if-someone-hits-your-parked-car-california": {
     "title": "Someone Hit My Parked Car and Drove Off in California. What Now?",
     "description": "See what to photograph, where to look for witnesses or video and which insurance coverage to check when the other driver leaves without a note."
+  },
+  "california-personal-injury-deadlines": {
+    "heading": "What Is the Statute of Limitations for Personal Injury in California?",
+    "title": "California Personal Injury Statute of Limitations",
+    "description": "California generally gives you two years to sue for a personal injury. See when the deadline changes and why a government claim may be due in six months.",
+    "updatedAt": "2026-12-15"
   }
 }

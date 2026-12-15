@@ -13,7 +13,7 @@ import heroLawOffice from "@/assets/law-firm/hero-law-office.webp";
 import heroJusticeLibrary from "@/assets/law-firm/hero-justice-library.webp";
 import heroCourthouse from "@/assets/law-firm/hero-courthouse.webp";
 
-const englishSearchMetadata: Partial<Record<string, { title: string; description: string }>> = searchMetadata;
+const englishSearchMetadata: Partial<Record<string, { title: string; description: string; heading?: string; updatedAt?: string }>> = searchMetadata;
 
 export type BlogSection = { heading: string; paragraphs: string[] };
 export type BlogPost = {
@@ -152,7 +152,7 @@ const parseBlog = (raw: string): BlogPost | null => {
 
   return {
     slug: data.slug,
-    title: englishSearchMetadata[data.slug]?.title || data.title,
+    title: englishSearchMetadata[data.slug]?.heading || englishSearchMetadata[data.slug]?.title || data.title,
     metaTitle: englishSearchMetadata[data.slug]?.title || data.metaTitle?.trim() || undefined,
     metaDescription: englishSearchMetadata[data.slug]?.description || data.metaDescription?.trim() || undefined,
     reviewStatus: data.reviewStatus,
@@ -161,7 +161,7 @@ const parseBlog = (raw: string): BlogPost | null => {
     category: data.category,
     date: formatPublishedDate(data.publishedAt),
     publishedAt: data.publishedAt,
-    updatedAt: data.updatedAt || data.publishedAt,
+    updatedAt: englishSearchMetadata[data.slug]?.updatedAt || data.updatedAt || data.publishedAt,
     readingTime: data.readingTime?.trim() || estimateReadingTime(data.intro, body),
     image,
     alt: data.alt?.trim() || data.title,
