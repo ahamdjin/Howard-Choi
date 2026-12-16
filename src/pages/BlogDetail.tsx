@@ -453,6 +453,54 @@ const injuryEvidenceArticleLinks: typeof contextualArticleLinks = {
   }
 };
 
+const insuranceClaimLinks: typeof contextualArticleLinks = {
+  "california-comparative-fault-personal-injury": {
+    "heading": "The adjuster's number is an opening position",
+    "target": "third-party-car-insurance-claim-california",
+    "paragraph": "If a fault dispute is delaying repairs, [compare filing with your insurer and the other driver’s carrier](/blogs/third-party-car-insurance-claim-california) before storage charges build up."
+  },
+  "what-is-subrogation-car-insurance-california": {
+    "heading": "Why a claim may take time",
+    "target": "what-to-do-if-someone-hits-your-parked-car-california",
+    "paragraph": "If another driver damaged your parked car and left, [save the camera footage and witness details](/blogs/what-to-do-if-someone-hits-your-parked-car-california) that may help identify who was involved."
+  },
+  "california-uninsured-driver-hit-and-run-injury-claims": {
+    "heading": "Police reports, DMV reporting and time-sensitive video",
+    "target": "car-insurance-claim-without-police-report-california",
+    "paragraph": "If the agency gave you only a dispatch number, see [what evidence to send while you wait for a written report](/blogs/car-insurance-claim-without-police-report-california)."
+  },
+  "what-is-an-insurance-adjuster-car-accident": {
+    "heading": "A practical example of one crash and two files",
+    "target": "third-party-car-insurance-claim-california",
+    "paragraph": "If both companies assign an adjuster, [compare what each insurer can pay](/blogs/third-party-car-insurance-claim-california) before authorizing repairs."
+  },
+  "car-insurance-deductible-after-accident-california": {
+    "heading": "Which deductibles are relevant after a crash?",
+    "target": "what-to-do-if-someone-hits-your-parked-car-california",
+    "paragraph": "If you found damage after returning to your car, see [what to save when a driver hits a parked vehicle and leaves](/blogs/what-to-do-if-someone-hits-your-parked-car-california)."
+  },
+  "what-happens-when-car-is-totaled-california": {
+    "heading": "How to check the valuation line by line",
+    "target": "car-insurance-claim-without-police-report-california",
+    "paragraph": "If the adjuster is still waiting for a collision report, see [which records you can send while the report is pending](/blogs/car-insurance-claim-without-police-report-california)."
+  },
+  "rental-car-reimbursement-after-accident-california": {
+    "heading": "What happens when repairs take longer?",
+    "target": "what-to-do-if-someone-hits-your-parked-car-california",
+    "paragraph": "If your rental was struck while parked, [document the parking space and nearby cameras](/blogs/what-to-do-if-someone-hits-your-parked-car-california) before returning it to the rental company."
+  },
+  "california-rear-end-collision-fault-evidence": {
+    "heading": "If you were stopped at a red light or in traffic",
+    "target": "car-insurance-claim-without-police-report-california",
+    "paragraph": "If no officer came to the intersection, see [how to give the insurer a record of the crash without a police report](/blogs/car-insurance-claim-without-police-report-california)."
+  },
+  "correct-inaccurate-car-accident-police-report-california": {
+    "heading": "Keep the insurer and other records updated separately",
+    "target": "third-party-car-insurance-claim-california",
+    "paragraph": "When both insurers have a file, [identify which adjuster is handling each part of the claim](/blogs/third-party-car-insurance-claim-california) and send the correction with the matching claim number."
+  }
+};
+
 const contextualOnlyArticles = new Set(Object.values(contextualArticleLinks).map(({ target }) => target));
 
 const claimGuidanceSections: Record<string, "steps" | "questions" | "note"> = {
@@ -625,6 +673,7 @@ const BlogDetail = () => {
     nextAccidentArticleLinks[post.slug],
     vehicleClaimArticleLinks[post.slug],
     injuryEvidenceArticleLinks[post.slug],
+    insuranceClaimLinks[post.slug],
   ]
     .filter((link) => link && getBlogBySlug(link.target));
 
