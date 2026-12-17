@@ -1448,28 +1448,28 @@
   },
   "/about": {
     "layout": "conversation",
-    "title": "The firm’s story should lead to a clear conversation.",
-    "caption": "Connect what you read here with the questions that matter to you.",
+    "title": "What to ask Howard on your first call",
+    "caption": "Start with the problem that brought you here. These questions can help you decide whether to work together.",
     "notes": [
       {
-        "title": "Your circumstances",
+        "title": "Your accident",
         "items": [
-          "Explain what happened and what concerns you.",
-          "Identify the help you are looking for."
+          "Which photos or records would help you understand what happened?",
+          "Can we go over the letter I received from the insurer?"
         ]
       },
       {
-        "title": "The office’s role",
+        "title": "Communication",
         "items": [
-          "Ask how your information will be reviewed.",
-          "Understand who will communicate with you."
+          "Who will update me as my case moves forward?",
+          "How can I reach you if an offer comes in?"
         ]
       },
       {
-        "title": "The fit",
+        "title": "Fees and next steps",
         "items": [
-          "Review the proposed next steps.",
-          "Decide after your questions are answered."
+          "How would fees and expenses affect what I receive?",
+          "What would you work on first if I hire you?"
         ]
       }
     ],

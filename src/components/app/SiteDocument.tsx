@@ -41,6 +41,7 @@ export default function SiteDocument({ children }: { children: ReactNode }) {
   const externalFormPage = [
     "/",
     "/ko",
+    "/about",
     "/contact",
     "/ko/contact",
     "/case-value-calculator",

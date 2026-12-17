@@ -501,6 +501,69 @@ const insuranceClaimLinks: typeof contextualArticleLinks = {
   }
 };
 
+const coverageGuideLinks: typeof contextualArticleLinks = {
+  "car-insurance-claim-without-police-report-california": {
+    "heading": "What to send when there is no report",
+    "target": "minor-car-accident-california",
+    "paragraph": "When both cars look fine, use this [minor crash checklist](/blogs/minor-car-accident-california) to record the contact points and track any damage the shop discovers later."
+  },
+  "what-to-do-if-someone-hits-your-parked-car-california": {
+    "heading": "What to do before leaving the parking spot",
+    "target": "minor-car-accident-california",
+    "paragraph": "If the first estimate only covers paint, see [how a revised bumper estimate can affect DMV reporting](/blogs/minor-car-accident-california) before closing the repair file."
+  },
+  "notify-the-california-dmv-about-an-accident": {
+    "heading": "When California Requires an SR-1",
+    "target": "minor-car-accident-california",
+    "paragraph": "See a [worked example of a fender bender](/blogs/minor-car-accident-california) where a second estimate takes the repair bill above $1,000."
+  },
+  "third-party-car-insurance-claim-california": {
+    "heading": "Decide what needs attention first",
+    "target": "excluded-driver-car-insurance-california",
+    "paragraph": "If the carrier says the driver was excluded, ask for the [named driver exclusion and its effective date](/blogs/excluded-driver-car-insurance-california) before assuming the owner’s permission settles the issue."
+  },
+  "does-car-insurance-follow-the-car-or-driver-california": {
+    "heading": "What permissive use means in practice",
+    "target": "excluded-driver-car-insurance-california",
+    "paragraph": "When an adjuster says a family member was removed, check [how a named exclusion differs from an unlisted driver](/blogs/excluded-driver-car-insurance-california) against the policy for the crash date."
+  },
+  "car-insurance-claim-denied-california": {
+    "heading": "Match the response to the reason given",
+    "target": "excluded-driver-car-insurance-california",
+    "paragraph": "For a denial involving a borrowed car, use this [sample request for the driver exclusion](/blogs/excluded-driver-car-insurance-california) to ask which agreement the carrier applied."
+  },
+  "what-is-auto-liability-insurance-california": {
+    "heading": "How the numbers work in a multi-person crash",
+    "target": "bodily-injury-liability-limits-california",
+    "paragraph": "For a crash with several injured people, see [how three claims can share a $60,000 limit](/blogs/bodily-injury-liability-limits-california) even when two fall below the individual cap."
+  },
+  "medical-payments-coverage-medpay-california": {
+    "heading": "A two-passenger example",
+    "target": "bodily-injury-liability-limits-california",
+    "paragraph": "If several passengers are waiting for payment, check [how the other driver’s injury limits work](/blogs/bodily-injury-liability-limits-california) before estimating how much of each bill remains."
+  },
+  "release-of-all-claims-california-car-accident": {
+    "heading": "California guidance from Buena Park Injury Lawyer",
+    "target": "bodily-injury-liability-limits-california",
+    "paragraph": "Before signing a limits release, ask whether the offer reflects [one person’s limit or the amount left for the entire accident](/blogs/bodily-injury-liability-limits-california)."
+  },
+  "california-rear-end-collision-fault-evidence": {
+    "heading": "What California’s following-distance rule asks",
+    "target": "minor-car-accident-california",
+    "paragraph": "If the bump left no obvious mark, see [what to photograph after a minor collision](/blogs/minor-car-accident-california) before the cars are repaired."
+  },
+  "company-vehicle-crash-california-who-pays": {
+    "heading": "Identify the driver, employer and vehicle owner",
+    "target": "excluded-driver-car-insurance-california",
+    "paragraph": "If the insurer says an employee was excluded, check [which document names the driver](/blogs/excluded-driver-car-insurance-california) and when it took effect."
+  },
+  "medical-liens-california-injury-settlements": {
+    "heading": "Practical guide from Buena Park Injury Lawyer",
+    "target": "bodily-injury-liability-limits-california",
+    "paragraph": "When several people were injured, check [how much liability coverage they share](/blogs/bodily-injury-liability-limits-california) before comparing the offer with your outstanding bills."
+  }
+};
+
 const contextualOnlyArticles = new Set(Object.values(contextualArticleLinks).map(({ target }) => target));
 
 const claimGuidanceSections: Record<string, "steps" | "questions" | "note"> = {
@@ -674,6 +737,7 @@ const BlogDetail = () => {
     vehicleClaimArticleLinks[post.slug],
     injuryEvidenceArticleLinks[post.slug],
     insuranceClaimLinks[post.slug],
+    coverageGuideLinks[post.slug],
   ]
     .filter((link) => link && getBlogBySlug(link.target));
 

@@ -1,7 +1,7 @@
 import { DeskIllustration } from "@/components/editorial/DeskIllustration";
 import { PageReadingNote } from "@/components/editorial/PageReadingNote";
 import readingNotes from "../../../content/learning/page-reading-notes/site.json";
-import { TopicVisual } from "@/components/editorial/TopicVisual";
+import { AboutLanding } from "./AboutLanding";
 import SiteDepthSection from "@/components/SiteDepthSection";
 import { responsiveImageProps } from "@/lib/responsive-images";
 import { ArrowRight, MessageSquareText, Scale, ShieldCheck } from "lucide-react";
@@ -26,6 +26,7 @@ import {
 export const AboutFirmPage = ({ locale }: { locale: SiteLocale }) => (
   <EditorialFrame locale={locale}>
     <main>
+      {locale === "en" ? <AboutLanding /> : <>
       <EditorialHero
         locale={locale}
         eyebrow={isKo(locale) ? "로펌 소개" : isEs(locale) ? "Acerca del bufete" : "About the firm"}
@@ -37,22 +38,6 @@ export const AboutFirmPage = ({ locale }: { locale: SiteLocale }) => (
             : "Howard Choi opened his own practice in 2015 after several years handling cases for other lawyers. He wanted more control over how injury cases were handled and, more importantly, how clients were treated. The goal was simple: direct communication, consistent updates, and a client who never feels like just another file number."}
         image={heroBoardroom}
       />
-
-      {locale === "en" && <section aria-labelledby="about-howard-heading" className="border-y border-black/15 bg-[#eee7dd]">
-        <div className="site-shell grid items-center gap-6 py-9 md:grid-cols-[1fr_1.2fr] md:gap-12 md:py-12">
-          <div>
-            <h2 id="about-howard-heading" className="editorial-serif text-4xl leading-tight">Who will handle your injury case?</h2>
-            <a className="editorial-inline-link mt-4 inline-flex min-h-11 items-center" href="https://apps.calbar.ca.gov/attorney/Licensee/Detail/284364">Howard Choi · California State Bar No. 284364</a>
-          </div>
-          <div className="border-t border-black/20 pt-5 md:border-l md:border-t-0 md:pl-8 md:pt-0">
-            <p className="max-w-prose text-base leading-7">When the firm accepts your case, <a href="/#approach" className="underline underline-offset-4">Howard handles it personally</a>. If an injury has cut into your earnings, his accounting background helps him look beyond a single pay stub, especially if you work for yourself.</p>
-            <div className="mt-3 flex flex-wrap gap-x-6">
-              <a href="/contact" className="editorial-inline-link inline-flex min-h-11 items-center">Arrange a consultation</a>
-              <a href="#process" className="editorial-inline-link inline-flex min-h-11 items-center">How Howard reviews lost income</a>
-            </div>
-          </div>
-        </div>
-      </section>}
 
       <ReadingLayout
         locale={locale}
@@ -231,9 +216,13 @@ export const AboutFirmPage = ({ locale }: { locale: SiteLocale }) => (
           <img {...responsiveImageProps(suburbanPalms)} src={suburbanPalms} alt={isKo(locale) ? "북부 오렌지카운티 주택가" : isEs(locale) ? "Techos residenciales y palmeras en el norte del Condado de Orange" : "Residential rooftops and palms in north Orange County"} width={1400} height={1050} loading="lazy" decoding="async" className="aspect-[16/9] w-full rounded-md object-cover" />
           <a href={`${localePrefix(locale)}/locations`} className="editorial-inline-link mt-8"><span>{isKo(locale) ? "지역별 사고·상해 가이드 보기" : isEs(locale) ? "Ver guías locales de accidentes" : "See the local accident guides"}</span><ArrowRight className="h-4 w-4" /></a>
         </ReadingSectionBlock>
-        {locale === "en" && <TopicVisual pagePath="/about" />}
+
       </ReadingLayout>
 
+      <SiteDepthSection locale={locale} topic="about" />
+      <PageReadingNote notes={readingNotes} />
+      <ConsultationCta locale={locale} />
+      </>}
       <div className="site-shell pb-5 pt-1">
         <div
           aria-label="Credits. Website, automation, AI systems, and backend: Ahmad Yar"
@@ -252,17 +241,6 @@ export const AboutFirmPage = ({ locale }: { locale: SiteLocale }) => (
         </div>
       </div>
 
-      {locale === "en" && (
-        <nav aria-label="About the firm" className="site-shell flex flex-wrap gap-6 py-8">
-          <a className="editorial-inline-link" href="/about/our-difference">Our Difference</a>
-          <a className="editorial-inline-link" href="/about/what-to-expect">What to Expect</a>
-          <a className="editorial-inline-link" href="/faqs">FAQs</a>
-          <a className="editorial-inline-link" href="/about/zero-fee-guarantee">Zero Fee Guarantee</a>
-        </nav>
-      )}
-      <SiteDepthSection locale={locale} topic="about" />
-      <PageReadingNote notes={readingNotes} />
-      <ConsultationCta locale={locale} />
     </main>
   </EditorialFrame>
 );

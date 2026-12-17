@@ -18,7 +18,11 @@ const cityPage = read("src/pages/EditorialLocationPages.tsx");
 const headings = read("src/pages/editorial/AttorneyPage.tsx");
 const directory = read("src/routes/practice-areas.index.tsx");
 
-check(/title: "Buena Park Personal Injury(?: & Car Accident)? Lawyer/.test(homepage), "Homepage must target the Semrush Buena Park personal injury lawyer cluster");
+const homeTitle = homepage.match(/title:\s*"([^"]+)"/)?.[1] ??
+  (/title:\s*homepageTitle\b/.test(homepage)
+    ? homepage.match(/const homepageTitle\s*=\s*"([^"]+)"/)?.[1]
+    : undefined);
+check(/^Buena Park Personal Injury(?: & Car Accident)? Lawyer\b/.test(homeTitle ?? ""), "Homepage must target the Semrush Buena Park personal injury lawyer cluster");
 check(!/Car Accident Attorney/i.test(homepage), "Homepage must not target Car Accident Attorney");
 check(/title: "Howard Choi \| Buena Park Personal Injury Lawyer"/.test(profile), "Lawyer profile needs keyword-aligned title");
 check(/attorneys: "Lawyer"/.test(navigation), "English navigation must label profile Lawyer");
