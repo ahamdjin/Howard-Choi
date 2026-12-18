@@ -564,6 +564,99 @@ const coverageGuideLinks: typeof contextualArticleLinks = {
   }
 };
 
+const claimDecisionLinks: typeof contextualArticleLinks = {
+  "bodily-injury-liability-limits-california": {
+    "heading": "What to ask before accepting a limits offer",
+    "paragraph": "Compare [three California UIM payment examples](/blogs/underinsured-motorist-settlement-calculation-california) to see how the same liability check can leave different amounts unpaid.",
+    "target": "underinsured-motorist-settlement-calculation-california"
+  },
+  "california-uninsured-driver-hit-and-run-injury-claims": {
+    "heading": "When the other driver is identified but carries too little insurance",
+    "paragraph": "Use the [underinsured motorist settlement calculation](/blogs/underinsured-motorist-settlement-calculation-california) to compare the applicable limits with the amount already paid to you.",
+    "target": "underinsured-motorist-settlement-calculation-california"
+  },
+  "car-insurance-claim-denied-california": {
+    "heading": "Match the response to the reason given",
+    "paragraph": "When the letter cites a license problem, [check whether the driver had permission to borrow the car](/blogs/unlicensed-driver-hit-my-car-california) and ask which policy provision the carrier applied.",
+    "target": "unlicensed-driver-hit-my-car-california"
+  },
+  "car-insurance-deductible-after-accident-california": {
+    "heading": "Which deductibles are relevant after a crash?",
+    "paragraph": "Keeping a totaled car can reduce the check again. Compare [the salvage deduction and the cost of rebuilding](/blogs/can-you-drive-a-salvage-car-california) separately from the collision deductible.",
+    "target": "can-you-drive-a-salvage-car-california"
+  },
+  "diminished-value-claim-california": {
+    "heading": "What diminished value means",
+    "paragraph": "If the insurer instead declared a total loss and you kept the vehicle, [check the salvage paperwork and rebuilding costs](/blogs/can-you-drive-a-salvage-car-california) before comparing resale prices.",
+    "target": "can-you-drive-a-salvage-car-california"
+  },
+  "does-car-insurance-follow-the-car-or-driver-california": {
+    "heading": "What permissive use means in practice",
+    "paragraph": "If the borrower couldn’t produce a valid license, here’s [what to ask the owner’s insurer after a crash with an unlicensed driver](/blogs/unlicensed-driver-hit-my-car-california).",
+    "target": "unlicensed-driver-hit-my-car-california"
+  },
+  "excluded-driver-car-insurance-california": {
+    "heading": "Is an unlisted driver the same as an excluded driver?",
+    "paragraph": "If the adjuster mentions an expired license, check [how an unlicensed driver’s status affects the claim](/blogs/unlicensed-driver-hit-my-car-california) before assuming a named exclusion applies.",
+    "target": "unlicensed-driver-hit-my-car-california"
+  },
+  "insurance-how-does-gap-insurance-work": {
+    "heading": "What to do after a total loss or theft",
+    "paragraph": "If the adjuster offers a smaller check so you can keep the vehicle, [compare the cost of retaining salvage](/blogs/can-you-drive-a-salvage-car-california) before agreeing to the deduction.",
+    "target": "can-you-drive-a-salvage-car-california"
+  },
+  "minor-car-accident-california": {
+    "heading": "Should you use your own insurance?",
+    "paragraph": "If the person behind the wheel handed you a relative’s insurance card, use these [questions about the driver, owner and insurance policy](/blogs/unlicensed-driver-hit-my-car-california).",
+    "target": "unlicensed-driver-hit-my-car-california"
+  },
+  "recalled-car-part-caused-crash-california": {
+    "heading": "What to save before towing, repairs or a total-loss transfer",
+    "paragraph": "If the insurer proposes an auction while a part still needs inspection, [compare the options for preserving a totaled vehicle](/blogs/can-you-drive-a-salvage-car-california) before agreeing to the transfer.",
+    "target": "can-you-drive-a-salvage-car-california"
+  },
+  "release-of-all-claims-california-car-accident": {
+    "heading": "California guidance from Buena Park Injury Lawyer",
+    "paragraph": "If you expect to claim underinsured motorist benefits, check [what your UIM insurer needs as proof of payment](/blogs/underinsured-motorist-settlement-calculation-california) before accepting less than the available liability limit.",
+    "target": "underinsured-motorist-settlement-calculation-california"
+  },
+  "rental-car-reimbursement-after-accident-california": {
+    "heading": "What changes if the car is totaled?",
+    "paragraph": "If you plan to keep the car, allow time for [revived salvage inspections and registration](/blogs/can-you-drive-a-salvage-car-california) when estimating your transportation expenses.",
+    "target": "can-you-drive-a-salvage-car-california"
+  },
+  "third-party-car-insurance-claim-california": {
+    "heading": "Open the claim with the facts you have",
+    "paragraph": "If the driver showed you an insurance card in someone else’s name and couldn’t produce a license, [check which driver and vehicle the insurer is investigating](/blogs/unlicensed-driver-hit-my-car-california).",
+    "target": "unlicensed-driver-hit-my-car-california"
+  },
+  "uninsured-motorist-arbitration-california": {
+    "heading": "Handle low limits and disputed injuries",
+    "paragraph": "Before disputing the insurer’s calculation, check [how a liability payment affects the UIM ceiling](/blogs/underinsured-motorist-settlement-calculation-california) and ask which payments the insurer credited.",
+    "target": "underinsured-motorist-settlement-calculation-california"
+  },
+  "what-happens-if-you-drive-without-a-license-california": {
+    "heading": "When Driving Without a License Becomes a Bigger Problem",
+    "paragraph": "If the other driver was the one without a license, [check whose insurance might cover the crash](/blogs/unlicensed-driver-hit-my-car-california) before relying on the name printed on the insurance card.",
+    "target": "unlicensed-driver-hit-my-car-california"
+  },
+  "what-happens-when-car-is-totaled-california": {
+    "heading": "What happens to the car, the rental, and the title?",
+    "paragraph": "If you’re considering keeping the vehicle, compare [California salvage registration requirements and rebuilding costs](/blogs/can-you-drive-a-salvage-car-california) with the payment for surrendering it.",
+    "target": "can-you-drive-a-salvage-car-california"
+  },
+  "what-is-auto-liability-insurance-california": {
+    "heading": "What to check before accepting a policy-limits offer",
+    "paragraph": "If the offer falls short of your documented losses, [compare the liability payment with your own underinsured motorist limit](/blogs/underinsured-motorist-settlement-calculation-california) before signing.",
+    "target": "underinsured-motorist-settlement-calculation-california"
+  },
+  "what-is-subrogation-car-insurance-california": {
+    "heading": "Keep the property and injury recovery files separate",
+    "paragraph": "If the other driver paid the liability limit, [work through the UIM payment calculation](/blogs/underinsured-motorist-settlement-calculation-california) before comparing that amount with a health plan’s reimbursement request.",
+    "target": "underinsured-motorist-settlement-calculation-california"
+  }
+};
+
 const contextualOnlyArticles = new Set(Object.values(contextualArticleLinks).map(({ target }) => target));
 
 const claimGuidanceSections: Record<string, "steps" | "questions" | "note"> = {
@@ -738,6 +831,7 @@ const BlogDetail = () => {
     injuryEvidenceArticleLinks[post.slug],
     insuranceClaimLinks[post.slug],
     coverageGuideLinks[post.slug],
+    claimDecisionLinks[post.slug],
   ]
     .filter((link) => link && getBlogBySlug(link.target));
 
